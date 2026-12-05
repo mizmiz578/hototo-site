@@ -2938,3 +2938,30 @@ nav .brand-tag, nav .lang, nav .join { white-space: nowrap; }
 .rc-photos img:nth-child(2) { width: 60%; height: 46%; }
 @media (max-width: 1600px) { nav { gap: 28px; padding-left: 32px; padding-right: 32px; } nav .menu { gap: 16px !important; } nav .menu a { letter-spacing: .08em; } }
 .rc-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+/* ---- RECRUIT：VISION ---- */
+.rc-vision { background: var(--ink); color: var(--paper); padding: 110px 0 120px; position: relative; overflow: hidden; }
+.rc-vision::before { content: "FUTURE"; position: absolute; left: -1vw; bottom: -2vw; font-family: var(--serif); font-weight: 600; font-size: clamp(140px, 22vw, 340px); line-height: .8; color: transparent; -webkit-text-stroke: 1px rgba(244,238,224,.08); pointer-events: none; }
+.rc-vision .rc-label { color: rgba(244,238,224,.55); }
+.rc-vh { font-family: var(--jp-serif); font-size: clamp(32px, 4.6vw, 64px); line-height: 1.35; margin: 18px 0 28px; }
+.rc-vh .shu { color: var(--shu-soft); }
+.rc-vlead { max-width: 720px; font-size: 17px; color: rgba(244,238,224,.78); }
+.rc-vgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: rgba(244,238,224,.14); margin-top: 64px; border: 1px solid rgba(244,238,224,.14); position: relative; }
+.rc-vcard { background: var(--ink); padding: 36px 34px 40px; transition: background .35s ease; }
+.rc-vcard:hover { background: #26211c; }
+.rc-vcard .no { font-family: var(--serif); font-size: 44px; line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--shu-soft); margin-bottom: 18px; }
+.rc-vcard h3 { font-family: var(--jp-serif); font-size: 22px; line-height: 1.45; margin-bottom: 12px; }
+.rc-vcard p { font-size: 14px; color: rgba(244,238,224,.72); }
+.rc-quote { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; margin: 90px 0 0; position: relative; }
+.rc-quote img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; filter: saturate(.9); }
+.rc-quote blockquote p { font-family: var(--jp-serif); font-size: clamp(26px, 3.2vw, 44px); line-height: 1.5; }
+.rc-quote blockquote .shu { color: var(--shu-soft); }
+.rc-quote .rc-qby { margin-top: 18px; font-size: 13px; color: rgba(244,238,224,.6); }
+.rc-quote .rc-qby a, .rc-notes a { color: rgba(244,238,224,.85); }
+.rc-notes { margin-top: 26px; padding: 0; list-style: none; border-top: 1px solid rgba(244,238,224,.16); }
+.rc-notes li { padding: 12px 0; border-bottom: 1px solid rgba(244,238,224,.16); font-size: 14px; }
+.rc-notes li::before { content: "note ↗"; font-family: var(--mono); font-size: 10px; letter-spacing: .14em; color: var(--shu-soft); margin-right: 12px; }
+@media (max-width: 900px) {
+  .rc-vision { padding: 72px 0 80px; }
+  .rc-quote { grid-template-columns: 1fr; gap: 28px; margin-top: 60px; }
+}
