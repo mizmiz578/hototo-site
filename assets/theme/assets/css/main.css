@@ -2937,3 +2937,4 @@ nav .brand-tag, nav .lang, nav .join { white-space: nowrap; }
 .rc-photos img:nth-child(1) { width: 86%; height: 70%; }
 .rc-photos img:nth-child(2) { width: 60%; height: 46%; }
 @media (max-width: 1600px) { nav { gap: 28px; padding-left: 32px; padding-right: 32px; } nav .menu { gap: 16px !important; } nav .menu a { letter-spacing: .08em; } }
+.rc-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }

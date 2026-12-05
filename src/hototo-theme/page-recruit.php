@@ -36,7 +36,7 @@ $img = home_url( '/wp-content/uploads' );
   <div class="rc">
     <div class="rc-big" aria-hidden="true">01</div>
     <div class="rc-label"><b>01</b> &nbsp; WHERE YOU WORK</div>
-    <h2 class="rc-h2">働く場所は、<span class="shu">3つ</span>あります。</h2>
+    <h2 class="rc-h2">働く場所は、<span class="shu">4つ</span>あります。</h2>
     <div class="rc-grid">
       <div class="rc-card">
         <img src="<?php echo esc_url( $img . '/2022/06/W1024Q75_DSC_0051-2.jpg' ); ?>" alt="完熟屋の店内" loading="lazy">
@@ -49,6 +49,10 @@ $img = home_url( '/wp-content/uploads' );
       <div class="rc-card">
         <img src="<?php echo esc_url( $img . '/2021/05/img_8328-768x1024.jpg' ); ?>" alt="ぶどう園" loading="lazy">
         <div class="in"><span class="rc-tag">FARM</span><h3>ツチと実（ぶどう園）</h3><p>山梨市牧丘のぶどう園。夏は栽培、秋は収穫とぶどう狩りの受付。季節アルバイトは寮があります。</p></div>
+      </div>
+      <div class="rc-card">
+        <img src="<?php echo esc_url( $img . '/2019/05/60175543_2241906415888978_3746383346758844416_o.jpg' ); ?>" alt="解体した資材をトラックで運ぶ" loading="lazy">
+        <div class="in"><span class="rc-tag">BUILD</span><h3>建築・古民家再生</h3><p>古民家の改修、店舗の内装、倉庫や小屋づくり。解体から運搬、仕上げまで自分たちでやります。元大工・元職人の腕が生きる現場です。</p></div>
       </div>
     </div>
   </div>
@@ -78,6 +82,16 @@ $img = home_url( '/wp-content/uploads' );
           <dt>報酬</dt><dd>月35万円〜100万円。売上と成果に応じて決まります</dd>
           <dt>契約</dt><dd>個人事業主としての業務委託契約</dd>
           <dt>支え</dt><dd>発注やシフトの計算は、本部の仕組みが受け持ちます。任された場所を回すことに集中できます</dd>
+        </dl>
+      </div>
+
+      <div class="rc-job">
+        <div><span class="rc-tag">CRAFTSMAN</span><h3>職人<br>（元大工・元職人）</h3><div class="wage">420,000<span>円 / 月</span></div></div>
+        <dl>
+          <dt>仕事</dt><dd>古民家の改修、店舗の内装と造作、倉庫・小屋づくり、解体と運搬</dd>
+          <dt>報酬</dt><dd>月42万円</dd>
+          <dt>契約</dt><dd>個人事業主としての業務委託契約</dd>
+          <dt>こんな方</dt><dd>大工や職人の経験がある方。一度現場を離れた方も歓迎します</dd>
         </dl>
       </div>
 
