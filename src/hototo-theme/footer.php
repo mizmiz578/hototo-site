@@ -172,8 +172,9 @@
         <?php wp_nav_menu( array( 'theme_location' => 'footer_join', 'container' => false, 'depth' => 1 ) ); ?>
       <?php else : ?>
         <ul>
-          <li><a href="<?php echo esc_url( home_url( '/#join' ) ); ?>">アルバイト・正社員</a></li>
-          <li><a href="<?php echo esc_url( home_url( '/#join' ) ); ?>">研修生・インターン</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>">アルバイト・正社員・業務委託</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>">研修生・インターン</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/lab/' ) ); ?>">牧丘再生ラボ（見学・参加）</a></li>
           <li><a href="<?php echo esc_url( home_url( '/#join' ) ); ?>">セルフビルド参加</a></li>
           <li><a href="<?php echo esc_url( home_url( '/#join' ) ); ?>">パートナーシップ</a></li>
           <li><a href="<?php echo esc_url( home_url( '/#join' ) ); ?>">講演・取材依頼</a></li>

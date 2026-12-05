@@ -2818,3 +2818,66 @@ nav .menu a { white-space: nowrap; }
 @media (max-width: 1280px) { nav .menu { gap: 18px; } }
 nav .brand-tag, nav .lang, nav .join { white-space: nowrap; }
 @media (max-width: 1500px) { nav .brand-tag { display: none; } }
+
+/* ============================================================
+   RECRUIT / INTERN（募集ページ 2026-12）
+   ============================================================ */
+.rc { max-width: 1180px; margin: 0 auto; padding: 0 40px; }
+.rc-hero { padding: 110px 0 80px; border-bottom: 1px solid var(--line); }
+.rc-eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: .22em; color: var(--ink-light); display: flex; align-items: center; gap: 12px; }
+.rc-eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--shu); }
+.rc-h1 { font-family: var(--jp-serif); font-weight: 700; font-size: clamp(38px, 6vw, 76px); line-height: 1.25; margin: 28px 0 0; letter-spacing: -.01em; }
+.rc-h1 .shu { color: var(--shu); }
+.rc-lead { max-width: 640px; margin-top: 28px; font-size: 16px; color: var(--ink-soft); }
+.rc-pay { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 44px; }
+.rc-pay div { background: var(--ink); color: var(--paper); padding: 20px 28px; border-radius: 4px; min-width: 240px; }
+.rc-pay small { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .18em; opacity: .7; }
+.rc-pay strong { font-family: var(--serif); font-size: 34px; font-weight: 500; }
+.rc-pay strong span { font-family: var(--jp-sans); font-size: 14px; margin-left: 6px; }
+.rc-sec { padding: 96px 0; border-bottom: 1px solid var(--line); }
+.rc-label { font-family: var(--mono); font-size: 11px; letter-spacing: .22em; color: var(--ink-light); }
+.rc-label b { color: var(--shu); font-weight: 500; }
+.rc-h2 { font-family: var(--jp-serif); font-size: clamp(26px, 3.4vw, 40px); line-height: 1.45; margin: 14px 0 44px; }
+.rc-h2 .shu { color: var(--shu); }
+.rc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.rc-card { background: var(--paper-soft); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+.rc-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.rc-card .in { padding: 24px 26px 28px; }
+.rc-card h3 { font-family: var(--jp-serif); font-size: 21px; margin-bottom: 8px; }
+.rc-card p { font-size: 14px; color: var(--ink-soft); }
+.rc-tag { display: inline-block; font-family: var(--mono); font-size: 10px; letter-spacing: .16em; color: var(--shu); border: 1px solid var(--shu); border-radius: 99px; padding: 2px 10px; margin-bottom: 12px; }
+.rc-jobs { display: grid; gap: 20px; }
+.rc-job { display: grid; grid-template-columns: 260px 1fr; gap: 32px; background: var(--paper-soft); border: 1px solid var(--line); border-radius: 6px; padding: 32px 36px; }
+.rc-job h3 { font-family: var(--jp-serif); font-size: 24px; line-height: 1.4; }
+.rc-job .wage { font-family: var(--serif); font-size: 30px; color: var(--shu); margin-top: 10px; }
+.rc-job .wage span { font-family: var(--jp-sans); font-size: 13px; color: var(--ink-light); margin-left: 4px; }
+.rc-job dl { display: grid; grid-template-columns: 120px 1fr; border-top: 1px solid var(--line); }
+.rc-job dt, .rc-job dd { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.rc-job dt { color: var(--ink-light); }
+.rc-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 36px; counter-reset: pt; }
+.rc-points li { list-style: none; border-top: 2px solid var(--ink); padding-top: 20px; counter-increment: pt; }
+.rc-points li::before { content: "0" counter(pt); font-family: var(--mono); font-size: 12px; color: var(--shu); display: block; margin-bottom: 10px; }
+.rc-points h3 { font-family: var(--jp-serif); font-size: 20px; margin-bottom: 8px; }
+.rc-points p { font-size: 14px; color: var(--ink-soft); }
+.rc-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.rc-table th, .rc-table td { text-align: left; padding: 16px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.rc-table th { width: 200px; color: var(--ink-light); font-weight: 500; }
+.rc-table .big { font-family: var(--serif); font-size: 22px; color: var(--shu); }
+.rc-cta { background: var(--ink); color: var(--paper); padding: 96px 0; }
+.rc-cta .rc-h2 { color: var(--paper); margin-bottom: 20px; }
+.rc-cta p { color: rgba(244, 238, 224, .75); max-width: 620px; }
+.rc-cta .mail { display: inline-block; margin-top: 32px; background: var(--shu); color: var(--paper); text-decoration: none; padding: 18px 34px; border-radius: 4px; font-weight: 700; letter-spacing: .04em; }
+.rc-cta .mail:hover { background: var(--shu-soft); }
+.rc-cta .sub { margin-top: 24px; font-size: 13px; }
+.rc-cta .sub a { color: var(--paper); }
+.rc-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 40px; }
+.rc-steps div { border: 1px solid rgba(244, 238, 224, .25); border-radius: 6px; padding: 20px 22px; }
+.rc-steps b { font-family: var(--mono); color: var(--shu-soft); font-size: 12px; display: block; margin-bottom: 6px; }
+@media (max-width: 760px) {
+  .rc { padding: 0 20px; }
+  .rc-hero { padding: 64px 0 56px; }
+  .rc-sec { padding: 64px 0; }
+  .rc-job { grid-template-columns: 1fr; gap: 16px; padding: 26px 22px; }
+  .rc-job dl { grid-template-columns: 96px 1fr; }
+  .rc-table th { width: 110px; }
+}

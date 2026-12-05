@@ -16,7 +16,6 @@ uploads/2018/09/k003.jpg
 uploads/2018/09/k004.jpg
 uploads/2018/09/k005.jpg
 uploads/2018/09/ken001.jpg
-uploads/2018/09/ken002.jpg
 uploads/2018/09/ken003.jpg
 uploads/2018/09/logo.jpg
 uploads/2018/09/mizukamiatsushi.jpg

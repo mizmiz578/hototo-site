@@ -1,0 +1,148 @@
+<?php
+/**
+ * Template Name: アルバイト・正社員募集 (Recruit)
+ */
+get_header();
+$img = home_url( '/wp-content/uploads' );
+?>
+
+<main class="recruit">
+
+<section class="rc-hero">
+  <div class="rc">
+    <div class="rc-eyebrow"><span class="dot"></span>RECRUIT · アルバイト・正社員募集</div>
+    <h1 class="rc-h1">山梨で、<br><span class="shu">ちゃんと稼げる</span>仕事を。</h1>
+    <p class="rc-lead">予約、レジ、シフト、仕込みの段取り。ホトトは手間のかかる仕事を自分たちの仕組みで減らし、その分を給料に回しています。経験がなくても大丈夫です。</p>
+    <div class="rc-pay">
+      <div><small>FULL-TIME · 正社員</small><strong>300,000<span>円〜 / 月</span></strong></div>
+      <div><small>PARTNER · 業務委託</small><strong>350,000<span>円〜 / 月</span></strong></div>
+      <div><small>PART-TIME · アルバイト</small><strong>1,500<span>円〜 / 時</span></strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="rc-sec">
+  <div class="rc">
+    <div class="rc-label"><b>01</b> &nbsp; WHERE YOU WORK</div>
+    <h2 class="rc-h2">働く場所は、<span class="shu">3つ</span>あります。</h2>
+    <div class="rc-grid">
+      <div class="rc-card">
+        <img src="<?php echo esc_url( $img . '/2019/05/P1200339.jpg' ); ?>" alt="完熟屋の店内" loading="lazy">
+        <div class="in"><span class="rc-tag">SHOP</span><h3>完熟屋（ほうとう店）</h3><p>甲州・百間・河口湖の3店舗。古民家のお店で、ほうとうを出します。料理の仕込みは加工場で済ませてあるので、店では温めて出すのが中心です。</p></div>
+      </div>
+      <div class="rc-card">
+        <img src="<?php echo esc_url( $img . '/2019/05/satuma002.jpg' ); ?>" alt="加工場での作業" loading="lazy">
+        <div class="in"><span class="rc-tag">KITCHEN</span><h3>まっさと加工場</h3><p>店で使う料理の仕込みと冷凍、配送の準備をします。接客はありません。作業は手順書どおりに進められます。</p></div>
+      </div>
+      <div class="rc-card">
+        <img src="<?php echo esc_url( $img . '/2021/05/img_8328-768x1024.jpg' ); ?>" alt="ぶどう園" loading="lazy">
+        <div class="in"><span class="rc-tag">FARM</span><h3>ツチと実（ぶどう園）</h3><p>山梨市牧丘のぶどう園。夏は栽培、秋は収穫とぶどう狩りの受付。季節アルバイトは寮があります。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rc-sec">
+  <div class="rc">
+    <div class="rc-label"><b>02</b> &nbsp; POSITIONS</div>
+    <h2 class="rc-h2">募集している<span class="shu">仕事</span>。</h2>
+    <div class="rc-jobs">
+
+      <div class="rc-job">
+        <div><span class="rc-tag">FULL-TIME</span><h3>正社員</h3><div class="wage">300,000<span>円〜 / 月</span></div></div>
+        <dl>
+          <dt>仕事</dt><dd>店舗の運営、加工場の仕込み、農業生産のいずれか。経験と希望で決めます。</dd>
+          <dt>給与</dt><dd>月給30万円から（経験により優遇）</dd>
+          <dt>賞与</dt><dd>あり（業績による）</dd>
+          <dt>経験</dt><dd>未経験でも大丈夫です</dd>
+        </dl>
+      </div>
+
+      <div class="rc-job">
+        <div><span class="rc-tag">PARTNER</span><h3>業務委託<br>（個人事業主）</h3><div class="wage">35万〜100万<span>円 / 月</span></div></div>
+        <dl>
+          <dt>仕事</dt><dd>お店の運営、または加工場をまるごと任せます</dd>
+          <dt>報酬</dt><dd>月35万円〜100万円。売上と成果に応じて決まります</dd>
+          <dt>契約</dt><dd>個人事業主としての業務委託契約</dd>
+          <dt>支え</dt><dd>発注やシフトの計算は、本部の仕組みが受け持ちます。任された場所を回すことに集中できます</dd>
+        </dl>
+      </div>
+
+      <div class="rc-job">
+        <div><span class="rc-tag">PART-TIME</span><h3>アルバイト<br>（お店）</h3><div class="wage">1,500<span>円〜 / 時</span></div></div>
+        <dl>
+          <dt>場所</dt><dd>完熟屋（甲州・百間・河口湖）</dd>
+          <dt>勤務</dt><dd>週2日・1日4時間から。営業時間は11:00〜20:00</dd>
+          <dt>待遇</dt><dd>制服貸与、まかない付き</dd>
+          <dt>交通費</dt><dd>支給なし</dd>
+        </dl>
+      </div>
+
+      <div class="rc-job">
+        <div><span class="rc-tag">PART-TIME</span><h3>アルバイト<br>（加工場）</h3><div class="wage">1,500<span>円〜 / 時</span></div></div>
+        <dl>
+          <dt>場所</dt><dd>まっさと加工場</dd>
+          <dt>仕事</dt><dd>料理の仕込み、冷凍、配送の準備。接客なし</dd>
+          <dt>勤務</dt><dd>日中の勤務。曜日と時間は相談して決めます</dd>
+        </dl>
+      </div>
+
+      <div class="rc-job">
+        <div><span class="rc-tag">SEASONAL</span><h3>季節アルバイト<br>（ぶどう園）</h3></div>
+        <dl>
+          <dt>場所</dt><dd>ツチと実（山梨市牧丘町）</dd>
+          <dt>期間</dt><dd>6月中旬〜7月末（栽培）／9月〜10月中旬（収穫・販売）</dd>
+          <dt>住まい</dt><dd>寮あり（光熱費・食事は自己負担）</dd>
+          <dt>給与</dt><dd>応募のときにご案内します</dd>
+        </dl>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="rc-sec">
+  <div class="rc">
+    <div class="rc-label"><b>03</b> &nbsp; WHO WE WANT</div>
+    <h2 class="rc-h2">こんな人と、<span class="shu">一緒に働きたい</span>。</h2>
+    <ul class="rc-points">
+      <li><h3>言われる前に動く人</h3><p>改善案を言うだけでなく、自分の手で試してみる人。現場では、動いた人の案が一番強いです。</p></li>
+      <li><h3>道具を大切にする人</h3><p>機械も道具も、直して長く使うのがホトトのやり方です。借りたものは、借りたとき以上にきれいにして返す。</p></li>
+      <li><h3>数字で話せる人</h3><p>感覚ではなく数字で考え、数字で提案する人。数字で言われたら、こちらも数字で全力で応えます。</p></li>
+      <li><h3>約束を残せる人</h3><p>「言った・言わない」はなし。決めたことは書いて残し、返事は早く。それだけで仕事はずっと楽になります。</p></li>
+      <li><h3>捨てられたものに価値を見つける人</h3><p>使われなくなった機械、古い家、余った作物。みんながあきらめたものを、もう一度動かすのが好きな人。</p></li>
+      <li><h3>山梨で、自分を試したい人</h3><p>農業、飲食、建築、仕組みづくり。ここでは全部がつながっています。代表の考え方は <a href="<?php echo esc_url( home_url( '/hototo/' ) ); ?>">hototoについて</a> と <a href="https://note.com/hototomizukami" target="_blank" rel="noopener">note</a> に書いています。</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="rc-sec">
+  <div class="rc">
+    <div class="rc-label"><b>04</b> &nbsp; WHY HOTOTO</div>
+    <h2 class="rc-h2">なぜ、この<span class="shu">給料</span>が出せるのか。</h2>
+    <ul class="rc-points">
+      <li><h3>面倒な仕事は仕組みに</h3><p>予約、レジ、シフト、在庫の計算は、自分たちで作ったシステムが受け持っています。人がやるのは、人にしかできない仕事だけです。</p></li>
+      <li><h3>覚え方が決まっている</h3><p>仕事は作業指示書と動画で覚えられます。誰かに聞かないと分からない、ということを減らしています。</p></li>
+      <li><h3>浮いた分は給料へ</h3><p>仕組みで手間が減った分を、時給と月給に回しています。山梨で働きながら、しっかり稼げる会社を目指しています。</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="rc-cta">
+  <div class="rc">
+    <div class="rc-label" style="color: rgba(244,238,224,.6)"><b>05</b> &nbsp; HOW TO APPLY</div>
+    <h2 class="rc-h2">まずは、<span class="shu">メール</span>でどうぞ。</h2>
+    <p>お名前、希望する仕事、働ける曜日と時間を書いて送ってください。確認して折り返しご連絡します。</p>
+    <div class="rc-steps">
+      <div><b>STEP 1</b>メールで応募</div>
+      <div><b>STEP 2</b>面接・職場の見学</div>
+      <div><b>STEP 3</b>採用・勤務スタート</div>
+    </div>
+    <a class="mail" href="mailto:info@hototo.jp?subject=%E6%B1%82%E4%BA%BA%E3%81%B8%E3%81%AE%E5%BF%9C%E5%8B%9F">info@hototo.jp に応募する →</a>
+    <p class="sub">農業を学びたい方は <a href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>">研修生・インターン募集</a> もご覧ください。</p>
+  </div>
+</section>
+
+</main>
+
+<?php get_footer(); ?>

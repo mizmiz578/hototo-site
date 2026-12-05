@@ -44,6 +44,9 @@ foreach ($WP['pages'] as $p) {
         render('page-about.php', '/hototo/', 'hototoについて ｜ hototo', '株式会社ホトトについて。', 'page');
         continue;
     }
+    // 新しくデザインし直したページは専用テンプレートを使う
+    $custom = ['/アルバイト・正社員募集/' => 'page-recruit.php', '/研修生・インターン募集/' => 'page-intern.php'];
+    if (isset($custom[$p['path']])) { render($custom[$p['path']], $p['path'], $p['title'] . ' ｜ hototo', $p['title'] . '。株式会社ホトト（山梨）', 'page'); continue; }
     if (trim($p['content']) === '') continue;
     render('page.php', $p['path'], $p['title'] . ' ｜ hototo', wp_trim_words($p['content'], 60), 'page', [$p]);
 }
