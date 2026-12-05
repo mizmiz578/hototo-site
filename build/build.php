@@ -93,6 +93,12 @@ render('page.php', '/404/', 'ページが見つかりません｜hototo（ホト
     'content' => '<p>URLが変わったか、ページがなくなった可能性があります。</p><p><a href="' . home_url('/') . '">トップへ戻る</a> ／ <a href="' . home_url('/lab/') . '">見学・牧丘再生ラボ</a> ／ <a href="' . home_url('/アルバイト・正社員募集/') . '">採用</a></p>']]);
 rename("$root/404/index.html", "$root/404.html"); @rmdir("$root/404");
 
+// 見学・再生ラボのページに、インスタの動画を差し込む（data/instagram.txt）
+$lab = file_get_contents("$root/lab/index.html");
+$ig = hototo_ig_urls();
+$igh = $ig ? '<section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 28px"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px"><div><div style="font-family: \'JetBrains Mono\', monospace; font-size: 13px; color: #ff8a3d; letter-spacing: 0.12em">FIELD FILM ／ 現場の様子</div><h2 style="margin: 8px 0 0; font-size: 32px; font-weight: 900">見に来る前に、少しだけ。</h2></div><a href="https://www.instagram.com/atsushi_mizukami_hototo/" target="_blank" rel="noopener" style="color: #b9b8b2; font-size: 14px">Instagram でもっと見る →</a></div><div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; align-items: start">' . str_replace('class="ig-cell"', 'style="background:#fff;border-radius:8px;overflow:hidden"', hototo_ig_embeds(array_slice($ig, 0, 3))) . '</div></section>' : '';
+file_put_contents("$root/lab/index.html", preg_replace('#<!-- IG:START -->.*?<!-- IG:END -->#s', '<!-- IG:START -->' . $igh . '<!-- IG:END -->', $lab));
+
 // サイトマップ（見学・再生ラボは手書きのページなので足す）
 $SITEMAP['/lab/'] = '0.9';
 seo_sitemap($root, $SITEMAP);

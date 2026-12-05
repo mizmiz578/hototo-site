@@ -60,6 +60,27 @@ function hototo_mobile_menu() {
     echo '<a href="' . esc_url(home_url('/お問い合わせ・アクセス/')) . '"><span>' . sprintf('%02d', $n + 1) . "</span>お問い合わせ・アクセス</a>\n";
 }
 
+// インスタの動画・投稿（data/instagram.txt）
+function hototo_ig_urls($max = 6) {
+    $f = dirname(__DIR__) . '/data/instagram.txt';
+    if (!is_file($f)) return [];
+    $u = array_filter(array_map('trim', file($f)), fn($l) => preg_match('#^https://(www\.)?instagram\.com/(p|reel|reels|tv)/[\w-]+#', $l));
+    return array_slice(array_values(array_map(fn($l) => preg_replace('#[?].*$#', '', rtrim($l, '/')) . '/', $u)), 0, $max);
+}
+function hototo_ig_embeds($urls) {
+    $h = '';
+    foreach ($urls as $u) $h .= '<div class="ig-cell"><blockquote class="instagram-media" data-instgrm-permalink="' . esc_attr($u) . '?utm_source=ig_embed" data-instgrm-version="14" data-instgrm-captioned style="margin:0;max-width:540px;min-width:0;width:100%;border:0;border-radius:10px"><a href="' . esc_attr($u) . '" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>';
+    return $h . '<script async src="https://www.instagram.com/embed.js"></script>';
+}
+function hototo_ig_section() {
+    $urls = hototo_ig_urls();
+    if (!$urls) return;
+    echo '<section class="ig-sec" id="film"><div class="ig-head reveal"><div class="label"><span class="num">—</span> &nbsp; FIELD FILM</div>'
+       . '<h2 class="h-display">現場は、<span class="shu">動いている。</span><em>From Atsushi Mizukami\'s Instagram.</em></h2>'
+       . '<a class="view-all" href="https://www.instagram.com/atsushi_mizukami_hototo/" target="_blank" rel="noopener">INSTAGRAM でもっと見る →</a></div>'
+       . '<div class="ig-grid">' . hototo_ig_embeds($urls) . "</div></section>\n";
+}
+
 function wp_get_theme() { return new class { function get($k) { return '2.5.1'; } }; }
 function wp_head() {
     hototo_output_favicons();

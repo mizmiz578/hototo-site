@@ -35,7 +35,7 @@ function seo_person() {
         'jobTitle' => '株式会社hototo 代表取締役',
         'affiliation' => ['@type' => 'CollegeOrUniversity', 'name' => '山梨県立大学', 'url' => 'https://makers.yamanashi-ken.ac.jp/'],
         'description' => '山梨県山梨市出身。C+A、Rafael Viñoly Architects（ニューヨーク）を経て帰郷。山梨県立大学 メイカーズ学科 客員教授。著書『農FIRE』（かんき出版）。',
-        'sameAs' => ['https://note.com/hototomizukami'],
+        'sameAs' => ['https://note.com/hototomizukami', 'https://www.instagram.com/atsushi_mizukami_hototo/'],
     ];
 }
 

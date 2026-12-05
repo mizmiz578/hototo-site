@@ -520,6 +520,8 @@ $theme_uri   = get_template_directory_uri();
   </div>
 </section>
 
+<?php if ( function_exists( 'hototo_ig_section' ) ) hototo_ig_section(); ?>
+
 <!-- WORDS (note.com RSS) -->
 <section class="words" id="words">
   <div class="words-head">

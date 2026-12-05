@@ -3056,3 +3056,14 @@ body.nav-open nav { background: var(--paper); }
 @media (max-width: 560px) { nav .nav-contact span { display: none; } nav .nav-contact { padding: 0; width: 44px; height: 44px; justify-content: center; } nav .nav-contact i { background: transparent; width: auto; } }
 @media (prefers-reduced-motion: reduce) { .nav-sheet-list a { animation: none; } }
 @media (max-width: 1440px) { nav .menu .m-item.m-lab { padding: 10px 16px 10px 14px; } nav .menu .m-item sup { right: -6px; top: -2px; } }
+
+/* ---- FIELD FILM（インスタの動画）---- */
+.ig-sec { padding: 120px 48px; background: var(--ink); color: var(--paper); }
+.ig-head { max-width: 1320px; margin: 0 auto 48px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; }
+.ig-head .label { width: 100%; color: rgba(244,238,224,.55); }
+.ig-head .h-display { color: var(--paper); margin: 0; }
+.ig-head .h-display em { color: rgba(244,238,224,.5); }
+.ig-head .view-all { color: var(--paper); border-color: rgba(244,238,224,.4); }
+.ig-grid { max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; align-items: start; }
+.ig-cell { background: #fff; border-radius: 10px; overflow: hidden; min-height: 200px; }
+@media (max-width: 900px) { .ig-sec { padding: 80px 20px; } }
