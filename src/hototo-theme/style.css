@@ -1,0 +1,17 @@
+/*
+Theme Name: hototo
+Theme URI: https://hototo.jp
+Author: hototo
+Author URI: https://hototo.jp
+Description: 農業生産法人 株式会社ホトト公式テーマ。山梨で「つくる、育てる、教える」を実践する場のためのカスタムテーマ。Editorial Studio × Hands-on Practice デザイン。
+Version: 2.5.1
+Requires at least: 6.0
+Requires PHP: 7.4
+License: All Rights Reserved
+License URI: https://hototo.jp
+Text Domain: hototo
+Tags: editorial, custom, japanese, agricultural, philosophical
+*/
+
+/* このファイルはWordPressがテーマを認識するためのヘッダーのみ。
+   実際のスタイルは assets/css/main.css に集約しています。 */
