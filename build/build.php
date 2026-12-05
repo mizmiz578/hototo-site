@@ -72,7 +72,7 @@ foreach ($WP['pages'] as $p) {
     if (isset($custom[$p['path']])) { [$t, $d, $ld] = $SEO[$p['path']]; render($custom[$p['path']], $p['path'], $t, $d, 'page', [], $ld, $p['path'] === '/研修生・インターン募集/' ? '/wp-content/uploads/2021/05/img_8328-768x1024.jpg' : ''); continue; }
     if (trim($p['content']) === '') continue;
     if ($p['path'] === '/お問い合わせ・アクセス/') {
-        $p['content'] = '<p><a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSelZURBNqEjUpeC2rEVk9EZcH2DMYqiTGZFu5hr68k0C4zdHg/viewform" target="_blank" rel="noopener" style="display:inline-block;background:#D85A1F;color:#F4EEE0;padding:16px 30px;border-radius:4px;text-decoration:none;font-weight:700">お問い合わせフォームへ進む →</a></p>' . "\n\n" . $p['content'];
+        $p['content'] = '<p><a class="cta-btn contact-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSelZURBNqEjUpeC2rEVk9EZcH2DMYqiTGZFu5hr68k0C4zdHg/viewform" target="_blank" rel="noopener"><span>お問い合わせフォームへ進む</span><i aria-hidden="true">→</i></a></p>' . "\n\n" . $p['content'];
     }
     [$t, $d, $ld] = $SEO[$p['path']] ?? [$p['title'] . '｜hototo（ホトト）山梨', wp_trim_words($p['content'], 60), []];
     render('page.php', $p['path'], $t, $d, 'page', [$p], $ld);
