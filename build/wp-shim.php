@@ -20,9 +20,18 @@ function language_attributes() { echo 'lang="ja"'; }
 function bloginfo($k = '') { echo $k === 'charset' ? 'UTF-8' : 'hototo'; }
 function body_class() { echo 'class="' . esc_attr($GLOBALS['BODY_CLASS'] ?? '') . '"'; }
 function wp_body_open() {}
-function has_nav_menu($l) { return false; }
-function wp_nav_menu($a = []) {}
-function get_posts($a = []) { return []; }
+function has_nav_menu($l) { return $l === 'primary'; }
+// ヘッダーのメニュー（旧サイトの WordPress のメニューと同じ並び）
+$GLOBALS['PRIMARY_MENU'] = [
+  ['TOP', '/'], ['事業内容・PJ', '/経営方針-2/'], ['hototoについて', '/hototo/'], ['掲載コラム', '/掲載コラム（農業ビジネスなど）/'],
+  ['アルバイト・正社員募集', '/アルバイト・正社員募集/'], ['研修生・インターン募集', '/研修生・インターン募集/'],
+  ['会社情報', '/会社情報/'], ['お問い合わせ', '/お問い合わせ・アクセス/'],
+];
+function wp_nav_menu($a = []) {
+    if (($a['theme_location'] ?? '') !== 'primary') return;
+    foreach ($GLOBALS['PRIMARY_MENU'] as [$t, $u]) echo '<a href="' . esc_url(home_url($u)) . '">' . esc_html($t) . "</a>\n";
+}
+
 function wp_get_theme() { return new class { function get($k) { return '2.5.1'; } }; }
 function wp_head() {
     hototo_output_favicons();
@@ -41,4 +50,46 @@ function hototo_fetch_note_rss($u = '', $n = 6) {
     if (!is_file($f)) return false;
     $items = json_decode(file_get_contents($f), true);
     return $items ? array_slice($items, 0, $n) : false;
+}
+
+// ---- 記事・固定ページ（data/wp.json：WordPress のエクスポートから作ったデータ）----
+$GLOBALS['WP'] = json_decode(file_get_contents(dirname(__DIR__) . '/data/wp.json'), true);
+$GLOBALS['BY_ID'] = [];
+foreach (['pages', 'posts'] as $k) foreach ($GLOBALS['WP'][$k] as $p) $GLOBALS['BY_ID'][$p['id']] = $p;
+$GLOBALS['CUR'] = null; $GLOBALS['LOOP'] = [];
+function _p($id = null) { return $id === null ? $GLOBALS['CUR'] : ($GLOBALS['BY_ID'][is_object($id) ? $id->ID : $id] ?? null); }
+function _wpobj($p) { $o = new stdClass; $o->ID = $p['id']; $o->post_title = $p['title']; return $o; }
+function get_posts($a = []) {
+    $n = $a['numberposts'] ?? 5; $need_thumb = !empty($a['meta_query']);
+    $r = [];
+    foreach ($GLOBALS['WP']['posts'] as $p) { if ($need_thumb && !$p['thumb']) continue; $r[] = _wpobj($p); if (count($r) >= $n) break; }
+    return $r;
+}
+function get_the_title($id = null) { return _p($id)['title'] ?? ''; }
+function the_title() { echo esc_html(get_the_title()); }
+function get_permalink($id = null) { return $GLOBALS['HB'] . (_p($id)['path'] ?? '/'); }
+function the_permalink() { echo esc_url(get_permalink()); }
+function get_the_date($f = 'Y.m.d', $id = null) { $d = _p($id)['date'] ?? ''; return $d ? date($f, strtotime($d)) : ''; }
+function get_the_post_thumbnail_url($id = null, $size = '') { return _p($id)['thumb'] ?? ''; }
+function has_post_thumbnail($id = null) { return !empty(_p($id)['thumb']); }
+function the_post_thumbnail($size = '') { $u = get_the_post_thumbnail_url(); if ($u) echo '<img src="' . esc_url($u) . '" alt="' . esc_attr(get_the_title()) . '">'; }
+function get_the_excerpt($id = null) { $p = _p($id); if (!$p) return ''; return $p['excerpt'] ?: wp_strip_all_tags($p['content']); }
+function wp_strip_all_tags($s) { return trim(preg_replace('/\s+/u', ' ', strip_tags($s))); }
+function wp_trim_words($s, $n = 55) { $s = wp_strip_all_tags($s); return mb_strlen($s) > $n * 2 ? mb_substr($s, 0, $n * 2) . '…' : $s; }
+function get_the_category($id = null) { return array_map(fn($c) => (object)$c, _p($id)['cats'] ?? []); }
+function get_the_tags($id = null) { $t = _p($id)['tags'] ?? []; return $t ? array_map(fn($c) => (object)($c + ['term_id' => 0]), $t) : false; }
+function get_tag_link($id) { return '#'; }
+function previous_post_link(...$a) {} function next_post_link(...$a) {}
+function have_posts() { return !empty($GLOBALS['LOOP']); }
+function the_post() { $GLOBALS['CUR'] = array_shift($GLOBALS['LOOP']); }
+function the_content() { echo wpautop_lite(_p()['content'] ?? ''); }
+function wpautop_lite($s) {
+    // 段落タグのない文章を <p> で包む（WordPress の自動整形の簡易版）
+    $blocks = preg_split("/\n\s*\n/u", trim($s));
+    return implode("\n", array_map(function ($b) {
+        $b = trim($b);
+        if ($b === '' ) return '';
+        if (preg_match('/^<(h\d|figure|img|ul|ol|table|div|p|blockquote|iframe|hr|section)/i', $b)) return $b;
+        return '<p>' . nl2br($b) . '</p>';
+    }, $blocks));
 }
