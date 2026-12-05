@@ -69,7 +69,7 @@ function hototo_ig_urls($max = 6) {
 }
 function hototo_ig_embeds($urls) {
     $h = '';
-    foreach ($urls as $u) $h .= '<div class="ig-cell"><blockquote class="instagram-media" data-instgrm-permalink="' . esc_attr($u) . '?utm_source=ig_embed" data-instgrm-version="14" data-instgrm-captioned style="margin:0;max-width:540px;min-width:0;width:100%;border:0;border-radius:10px"><a href="' . esc_attr($u) . '" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>';
+    foreach ($urls as $u) $h .= '<div class="ig-cell"><blockquote class="instagram-media" data-instgrm-permalink="' . esc_attr($u) . '?utm_source=ig_embed" data-instgrm-version="14" style="margin:0;max-width:540px;min-width:0;width:100%;border:0;border-radius:10px"><a href="' . esc_attr($u) . '" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>';
     return $h . '<script async src="https://www.instagram.com/embed.js"></script>';
 }
 function hototo_ig_section() {
