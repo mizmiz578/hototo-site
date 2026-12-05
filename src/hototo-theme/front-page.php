@@ -370,42 +370,42 @@ $theme_uri   = get_template_directory_uri();
   </div>
 
   <div class="practices-list">
-    <a href="#" class="pr-row reveal">
+    <a href="https://budou-nashi.com/" class="pr-row reveal" target="_blank" rel="noopener">
       <div class="pr-num">i.</div>
       <div class="pr-name">葡萄園「ツチと実」<span class="en">Tsuchi to Mi — Vineyard</span></div>
       <div class="pr-desc">山梨の土と気候を活かした葡萄栽培。年間2万人が訪れる、地域の人が集まる畑。</div>
       <div class="pr-tag">AGRI · FARM</div>
       <div class="pr-arrow">↗</div>
     </a>
-    <a href="#" class="pr-row reveal">
+    <a href="https://kanjyukuya.jp/" class="pr-row reveal" target="_blank" rel="noopener">
       <div class="pr-num">ii.</div>
       <div class="pr-name">農場直営の店<span class="en">Farm-to-table eateries</span></div>
       <div class="pr-desc">甲州完熟屋・甲州百間・かき氷など、つくった人がそのまま売る、4店舗。</div>
       <div class="pr-tag">CRAFT · FOOD</div>
       <div class="pr-arrow">↗</div>
     </a>
-    <a href="#" class="pr-row reveal">
+    <a href="https://schoomy.com/" class="pr-row reveal" target="_blank" rel="noopener">
       <div class="pr-num">iii.</div>
       <div class="pr-name">IoTスクール「Schoomy」<span class="role-badge">役員として参画</span><span class="en">Tech meets soil — Director role</span></div>
       <div class="pr-desc">テクノロジーと農業を結ぶIoT実践プログラム。ホトトは役員として、教育設計と現場実装を担当。</div>
       <div class="pr-tag">TECH · LEARN</div>
       <div class="pr-arrow">↗</div>
     </a>
-    <a href="#" class="pr-row reveal">
+    <a href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>" class="pr-row reveal">
       <div class="pr-num">iv.</div>
       <div class="pr-name">農業実践スクール<span class="en">Hands-on school</span></div>
       <div class="pr-desc">就農を志す人のための、土に触れる実践型スクール。労働と学びを分けない。</div>
       <div class="pr-tag">EDUCATION</div>
       <div class="pr-arrow">↗</div>
     </a>
-    <a href="#" class="pr-row reveal">
+    <a href="<?php echo esc_url( home_url( '/lab/' ) ); ?>" class="pr-row reveal">
       <div class="pr-num">v.</div>
       <div class="pr-name">セルフビルド・建築<span class="en">Self-build &amp; Architecture</span></div>
       <div class="pr-desc">BASHIKA村など、地域に必要な空間を自分たちの手でつくる。建築事務所出身ならではの設計力で。</div>
       <div class="pr-tag">CRAFT · BUILD</div>
       <div class="pr-arrow">↗</div>
     </a>
-    <a href="#" class="pr-row reveal">
+    <a href="<?php echo esc_url( home_url( '/農業コンサルタント事業/' ) ); ?>" class="pr-row reveal">
       <div class="pr-num">vi.</div>
       <div class="pr-name">農業コンサルティング<span class="en">Advisory</span></div>
       <div class="pr-desc">15年の現場の知見を、これから挑戦する事業者・自治体・企業に手渡す。</div>
@@ -443,10 +443,10 @@ $theme_uri   = get_template_directory_uri();
   </div>
 
   <div class="ws-grid">
-    <a class="ws-card reveal" href="#"><img src="https://hototo.jp/wp-content/uploads/2022/06/286759843_10224150157040125_8916737148559761288_n-485x323.jpg" alt=""><div class="body"><div class="tag">— GATHER</div><h4>BASHIKA Day</h4><div class="where">プロカメラマン撮影付きの一日</div></div></a>
-    <a class="ws-card reveal" href="#"><img src="https://hototo.jp/wp-content/uploads/2021/05/img_8328-scaled.jpg" alt=""><div class="body"><div class="tag">— FIELD CRAFT</div><h4>ぶどう狩り農園</h4><div class="where">畑の現場をひらく</div></div></a>
-    <a class="ws-card reveal" href="#"><img src="https://hototo.jp/wp-content/uploads/2019/05/satuma002.jpg" alt=""><div class="body"><div class="tag">— SEASON</div><h4>季節のバイト</h4><div class="where">短期で土に触れる</div></div></a>
-    <a class="ws-card reveal" href="#"><img src="https://hototo.jp/wp-content/uploads/2022/07/294131015_411025811058069_7235639710901027327_n-485x364.jpg" alt=""><div class="body"><div class="tag">— TEACH</div><h4>講演・ワークショップ</h4><div class="where">高校・大学・地域へ</div></div></a>
+    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/lab/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2022/06/286759843_10224150157040125_8916737148559761288_n-485x323.jpg" alt=""><div class="body"><div class="tag">— GATHER</div><h4>BASHIKA Day</h4><div class="where">プロカメラマン撮影付きの一日</div></div></a>
+    <a class="ws-card reveal" href="https://budou-nashi.com/" target="_blank" rel="noopener"><img src="https://hototo.jp/wp-content/uploads/2021/05/img_8328-scaled.jpg" alt=""><div class="body"><div class="tag">— FIELD CRAFT</div><h4>ぶどう狩り農園</h4><div class="where">畑の現場をひらく</div></div></a>
+    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2019/05/satuma002.jpg" alt=""><div class="body"><div class="tag">— SEASON</div><h4>季節のバイト</h4><div class="where">短期で土に触れる</div></div></a>
+    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2022/07/294131015_411025811058069_7235639710901027327_n-485x364.jpg" alt=""><div class="body"><div class="tag">— TEACH</div><h4>講演・ワークショップ</h4><div class="where">高校・大学・地域へ</div></div></a>
   </div>
 </section>
 
@@ -581,8 +581,8 @@ $theme_uri   = get_template_directory_uri();
         else :
         ?>
         <a class="word reveal" href="<?php echo esc_url( $note_url ); ?>" target="_blank"><div class="meta"><span class="src">NOTE.COM</span><span>2025</span></div><h3>「生き方」を問い直す時代へ — 田舎が都市を支える未来</h3><p>山梨の畑から考える、これからの暮らしの輪郭。</p></a>
-        <a class="word reveal" href="#"><div class="meta"><span class="src">BOOK</span><span>2023</span></div><h3>『農FIRE』— 土と自由のあいだで生きる</h3><p>かんき出版より刊行。</p></a>
-        <a class="word reveal" href="#"><div class="meta"><span class="src">COLUMN</span><span>2024</span></div><h3>地方は、まだまだこれからですよ。</h3><p>20年の現場から。</p></a>
+        <a class="word reveal" href="https://amzn.asia/d/8S5gcBj" target="_blank" rel="noopener"><div class="meta"><span class="src">BOOK</span><span>2023</span></div><h3>『農FIRE』— 土と自由のあいだで生きる</h3><p>かんき出版より刊行。</p></a>
+        <a class="word reveal" href="https://note.com/hototomizukami" target="_blank" rel="noopener"><div class="meta"><span class="src">COLUMN</span><span>2024</span></div><h3>地方は、まだまだこれからですよ。</h3><p>20年の現場から。</p></a>
         <?php
         endif;
     endif;
@@ -602,11 +602,11 @@ $theme_uri   = get_template_directory_uri();
     </div>
 
     <div class="join-paths reveal">
-      <a href="#" class="path"><div class="path-info"><div class="ttl">アルバイト・正社員</div><div class="desc">Full-time &amp; part-time positions</div></div><div class="path-arr">↗</div></a>
-      <a href="#" class="path"><div class="path-info"><div class="ttl">研修生・インターン</div><div class="desc">Trainee &amp; internship — learn by doing</div></div><div class="path-arr">↗</div></a>
-      <a href="#" class="path"><div class="path-info"><div class="ttl">セルフビルド・ものづくり参加</div><div class="desc">Join us at the building site</div></div><div class="path-arr">↗</div></a>
-      <a href="#" class="path"><div class="path-info"><div class="ttl">パートナーシップ・連携</div><div class="desc">Partner with us — projects &amp; advisory</div></div><div class="path-arr">↗</div></a>
-      <a href="#" class="path"><div class="path-info"><div class="ttl">講演・取材のご依頼</div><div class="desc">Talks, interviews, media</div></div><div class="path-arr">↗</div></a>
+      <a href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>" class="path"><div class="path-info"><div class="ttl">アルバイト・正社員</div><div class="desc">Full-time &amp; part-time positions</div></div><div class="path-arr">↗</div></a>
+      <a href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>" class="path"><div class="path-info"><div class="ttl">研修生・インターン</div><div class="desc">Trainee &amp; internship — learn by doing</div></div><div class="path-arr">↗</div></a>
+      <a href="<?php echo esc_url( home_url( '/lab/' ) ); ?>" class="path"><div class="path-info"><div class="ttl">セルフビルド・ものづくり参加</div><div class="desc">Join us at the building site</div></div><div class="path-arr">↗</div></a>
+      <a href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>" class="path"><div class="path-info"><div class="ttl">パートナーシップ・連携</div><div class="desc">Partner with us — projects &amp; advisory</div></div><div class="path-arr">↗</div></a>
+      <a href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>" class="path"><div class="path-info"><div class="ttl">講演・取材のご依頼</div><div class="desc">Talks, interviews, media</div></div><div class="path-arr">↗</div></a>
     </div>
   </div>
 </section>
