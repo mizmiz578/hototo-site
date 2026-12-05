@@ -7,6 +7,11 @@
  *  3. 上の関数の選択で「setup」を選んで「実行」→ 許可の画面で「許可」
  *  4. 実行ログに出る2つのフォームのURLを Claude に渡す（ホームページのボタンにつなぐ）
  *
+ * 牧丘再生ラボの申し込みフォームを足すとき（setup を実行したあとで、1回だけ）
+ *  - このファイルに貼り替えて保存し、関数の選択で「setupLab」を選んで「実行」
+ *  - 実行ログに出るURLを Claude に渡す
+ *  - setup はもう一度実行しない（フォームが二重にできるため）
+ *
  * 動き
  *  - 応募・お問い合わせは、このスプレッドシートの「応募」「お問い合わせ」シートにたまる
  *  - 送ってきた人に、受付の返信メールを自動で送る
@@ -73,6 +78,61 @@ function setup() {
   Logger.log('お問い合わせフォーム: ' + contact.getPublishedUrl());
 }
 
+// ---- 牧丘再生ラボ 申し込みフォーム ----
+const LAB_COURSES = [
+  '見学（半日・8,000円）',
+  '参加（1日・20,000円／『とらのまき』付き）',
+  '年間メンバー（250,000円）',
+  '個別日程（空いている日から選ぶ・料金は別途ご案内）',
+];
+
+function setupLab() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const lab = FormApp.create('hototo 牧丘再生ラボ 申し込みフォーム');
+  lab.setDescription(
+    '牧丘再生ラボへのお申し込みフォームです。\n' +
+    '送信後、受付メールが届きます。開催日の確定とお支払い方法は、あらためてメールでご案内します。' +
+    'お支払いの確認をもって予約確定です。定員になり次第締め切ります。'
+  );
+  lab.addTextItem().setTitle('お名前').setRequired(true);
+  lab.addTextItem().setTitle('ふりがな').setRequired(true);
+  lab.addTextItem().setTitle('メールアドレス').setRequired(true)
+    .setValidation(FormApp.createTextValidation().requireTextIsEmail().build());
+  lab.addTextItem().setTitle('電話番号').setRequired(true);
+  lab.addMultipleChoiceItem().setTitle('参加するコース').setChoiceValues(LAB_COURSES).setRequired(true);
+  lab.addTextItem().setTitle('希望の開催日（第2希望まであれば）')
+    .setHelpText('ページに出ている開催日から選んでください。年間メンバーの方は「年間」で大丈夫です。').setRequired(true);
+  lab.addMultipleChoiceItem().setTitle('参加人数').setChoiceValues(['1人', '2人', '3人', '4人以上']).setRequired(true);
+  lab.addTextItem().setTitle('会社名・屋号（あれば）');
+  lab.addCheckboxItem().setTitle('当てはまるもの')
+    .setChoiceValues([
+      '地方への移住・独立を考えている',
+      '農園・飲食店・宿などを経営している',
+      '手を動かして、直す技術を身につけたい',
+      '古民家や空き家の再生に興味がある',
+      '『農FIRE』や note を読んで来た',
+    ])
+    .showOtherOption(true);
+  lab.addParagraphTextItem().setTitle('当日、見たいこと・聞きたいこと');
+  lab.addMultipleChoiceItem().setTitle('普通自動車免許').setChoiceValues(['あり', 'なし']);
+  lab.addCheckboxItem()
+    .setTitle('取扱説明書への同意')
+    .setHelpText(
+      '01 申し込みはフォームのみ。料金は前払いです（お支払いの確認をもって予約確定）\n' +
+      '02 「取扱説明書」に同意した方だけ参加できます\n' +
+      '03 キャンセル時の返金はありません\n' +
+      '04 終了後のフォロー・個別相談はありません\n' +
+      '05 道具は丁寧に。壊したら弁償です\n' +
+      '06 作業中の割り込みは禁止。質問は最後にまとめて\n' +
+      '07 口だけで動かない方は、次回以降お断りします'
+    )
+    .setChoiceValues(['取扱説明書と7つのルールを読み、同意します'])
+    .setRequired(true);
+  linkForm_(ss, lab, '再生ラボ');
+  // 送信時のメールは、setup で作った仕組み（onSubmit）がそのまま動く
+  Logger.log('再生ラボ 申し込みフォーム: ' + lab.getPublishedUrl());
+}
+
 // フォームの回答先をこのスプレッドシートにして、シート名を付ける
 function linkForm_(ss, form, name) {
   form.setDestination(FormApp.DestinationType.SPREADSHEET, ss.getId());
@@ -92,6 +152,7 @@ function onSubmit(e) {
   const name = v['お名前'] || '';
   const email = (v['メールアドレス'] || '').trim();
   const isApply = sheetName === '応募';
+  const isLab = sheetName === '再生ラボ';
 
   // 内容をまとめた文章
   const body = Object.keys(v)
@@ -100,7 +161,9 @@ function onSubmit(e) {
     .join('\n\n');
 
   // 1. 水上さんへ転送
-  const subject = isApply
+  const subject = isLab
+    ? '【再生ラボ申し込み】' + name + '／' + (v['参加するコース'] || '') + '／' + (v['参加人数'] || '')
+    : isApply
     ? '【応募】' + name + '／' + (v['希望する仕事'] || '')
     : '【お問い合わせ】' + name + '／' + (v['お問い合わせの種類'] || '');
   GmailApp.sendEmail(NOTIFY_TO, subject, body + '\n\n― スプレッドシート ―\n' + e.source.getUrl(), {
@@ -110,14 +173,20 @@ function onSubmit(e) {
 
   // 2. 送ってきた人へ受付の返信
   if (!email) return;
-  const reply = isApply
+  const reply = isLab
+    ? name + ' 様\n\n牧丘再生ラボにお申し込みいただき、ありがとうございます。\n' +
+      'まだ予約は確定していません。開催日とお支払い方法を、担当よりあらためてメールでご案内します。' +
+      'お支払いの確認をもって予約確定となります。\n' +
+      '数日たっても連絡がない場合は、このメールにご返信ください。\n\n'
+    : isApply
     ? name + ' 様\n\nこのたびは hototo（ホトト）の募集にご応募いただき、ありがとうございます。\n' +
       '内容を確認のうえ、担当より折り返しご連絡いたします。数日たっても連絡がない場合は、このメールにご返信ください。\n\n'
     : name + ' 様\n\nhototo（ホトト）へのお問い合わせ、ありがとうございます。\n' +
       '内容を確認のうえ、折り返しご連絡いたします。\n\n';
   GmailApp.sendEmail(
     email,
-    isApply ? '【hototo】ご応募を受け付けました' : '【hototo】お問い合わせを受け付けました',
+    isLab ? '【hototo】牧丘再生ラボのお申し込みを受け付けました'
+      : isApply ? '【hototo】ご応募を受け付けました' : '【hototo】お問い合わせを受け付けました',
     reply + '― 送っていただいた内容 ―\n\n' + body +
       '\n\n────────────\n農業生産法人 株式会社hototo（ホトト）\n山梨県山梨市牧丘町杣口1010\nhttps://hototo.jp',
     { name: FROM_NAME, replyTo: NOTIFY_TO }
