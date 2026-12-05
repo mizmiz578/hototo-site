@@ -386,8 +386,8 @@ $theme_uri   = get_template_directory_uri();
     </a>
     <a href="https://schoomy.com/" class="pr-row reveal" target="_blank" rel="noopener">
       <div class="pr-num">iii.</div>
-      <div class="pr-name">IoTスクール「Schoomy」<span class="role-badge">役員として参画</span><span class="en">Tech meets soil — Director role</span></div>
-      <div class="pr-desc">テクノロジーと農業を結ぶIoT実践プログラム。ホトトは役員として、教育設計と現場実装を担当。</div>
+      <div class="pr-name">IoTボード「Schoomy」<span class="role-badge">役員として参画</span><span class="en">Tech meets soil — Director role</span></div>
+      <div class="pr-desc">高校の授業などで使われる、IoTを学ぶためのボード。ホトトは役員として、教育設計と現場での実装を担当。</div>
       <div class="pr-tag">TECH · LEARN</div>
       <div class="pr-arrow">↗</div>
     </a>
@@ -505,7 +505,7 @@ $theme_uri   = get_template_directory_uri();
       <div class="role">— EDUCATION <span class="shu">/ 講演</span></div>
     </div>
     <div class="partner-cell reveal">
-      <div class="name">IoTスクール Schoomy</div>
+      <div class="name">IoTボード Schoomy</div>
       <div class="role">— TECH EDU <span class="shu">/ 役員参画</span></div>
     </div>
     <div class="partner-cell reveal">
