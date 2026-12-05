@@ -2965,3 +2965,4 @@ nav .brand-tag, nav .lang, nav .join { white-space: nowrap; }
   .rc-vision { padding: 72px 0 80px; }
   .rc-quote { grid-template-columns: 1fr; gap: 28px; margin-top: 60px; }
 }
+.rc-vgrid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
