@@ -2,3 +2,4 @@
 # 1行に1つ、リール・投稿のURL（https://www.instagram.com/reel/… や /p/…）を書く。上から順に表示（最大6つ）
 # 行の先頭に # をつけると表示しない
 https://www.instagram.com/reel/DcCSnD8Tzl9/
+https://www.instagram.com/reel/DZuSeT2S7h8/
