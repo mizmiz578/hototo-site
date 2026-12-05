@@ -48,6 +48,9 @@ foreach ($WP['pages'] as $p) {
     $custom = ['/アルバイト・正社員募集/' => 'page-recruit.php', '/研修生・インターン募集/' => 'page-intern.php'];
     if (isset($custom[$p['path']])) { render($custom[$p['path']], $p['path'], $p['title'] . ' ｜ hototo', $p['title'] . '。株式会社ホトト（山梨）', 'page'); continue; }
     if (trim($p['content']) === '') continue;
+    if ($p['path'] === '/お問い合わせ・アクセス/') {
+        $p['content'] = '<p><a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSelZURBNqEjUpeC2rEVk9EZcH2DMYqiTGZFu5hr68k0C4zdHg/viewform" target="_blank" rel="noopener" style="display:inline-block;background:#D85A1F;color:#F4EEE0;padding:16px 30px;border-radius:4px;text-decoration:none;font-weight:700">お問い合わせフォームへ進む →</a></p>' . "\n\n" . $p['content'];
+    }
     render('page.php', $p['path'], $p['title'] . ' ｜ hototo', wp_trim_words($p['content'], 60), 'page', [$p]);
 }
 
