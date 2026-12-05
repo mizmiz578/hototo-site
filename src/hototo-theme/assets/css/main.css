@@ -2812,3 +2812,9 @@ a:focus-visible, button:focus-visible {
     aspect-ratio: 16/10;
   }
 }
+
+/* 静的サイト化：日本語メニューを折り返さない */
+nav .menu a { white-space: nowrap; }
+@media (max-width: 1280px) { nav .menu { gap: 18px; } }
+nav .brand-tag, nav .lang, nav .join { white-space: nowrap; }
+@media (max-width: 1500px) { nav .brand-tag { display: none; } }
