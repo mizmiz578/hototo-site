@@ -29,7 +29,7 @@ $GLOBALS['PRIMARY_MENU'] = [
     ['アルバイト・正社員募集', '/アルバイト・正社員募集/', '正社員 月給30万円〜・業務委託・アルバイト'],
     ['研修生・インターン募集', '/研修生・インターン募集/', '15日〜1年・寮費無料'],
   ], 'JOIN'],
-  ['再生ラボ', '/lab/', 'LAB'], ['会社情報', '/会社情報/', 'COMPANY'],
+  ['見学・再生ラボ', '/lab/', 'LAB'], ['会社情報', '/会社情報/', 'COMPANY'],
 ];
 function hototo_is_cur($u) { return trim($GLOBALS['OUT_PATH'] ?? '', '/') === trim($u, '/'); }
 function wp_nav_menu($a = []) {

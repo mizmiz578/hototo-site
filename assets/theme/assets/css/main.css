@@ -3055,3 +3055,4 @@ body.nav-open nav { background: var(--paper); }
 @media (max-width: 1180px) { nav .menu, nav .brand-tag { display: none !important; } nav .nav-burger { display: inline-block; } nav { grid-template-columns: 1fr auto !important; } }
 @media (max-width: 560px) { nav .nav-contact span { display: none; } nav .nav-contact { padding: 0; width: 44px; height: 44px; justify-content: center; } nav .nav-contact i { background: transparent; width: auto; } }
 @media (prefers-reduced-motion: reduce) { .nav-sheet-list a { animation: none; } }
+@media (max-width: 1440px) { nav .menu .m-item.m-lab { padding: 10px 16px 10px 14px; } nav .menu .m-item sup { right: -6px; top: -2px; } }
