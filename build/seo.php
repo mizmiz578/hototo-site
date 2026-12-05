@@ -51,9 +51,10 @@ function seo_breadcrumb($path, $title) {
 // 求人（Google しごと検索に載せるための情報）
 function seo_jobs() {
     $org = ['@type' => 'Organization', 'name' => '株式会社hototo', 'sameAs' => SITE . '/', 'logo' => SITE . '/assets/theme/assets/images/logo_horizontal.png'];
-    $loc = fn($city, $street = '') => ['@type' => 'Place', 'address' => array_filter(['@type' => 'PostalAddress', 'streetAddress' => $street, 'addressLocality' => $city, 'addressRegion' => '山梨県', 'addressCountry' => 'JP'])];
+    $loc = fn($city, $street = '', $zip = '') => ['@type' => 'Place', 'address' => array_filter(['@type' => 'PostalAddress', 'streetAddress' => $street, 'addressLocality' => $city, 'addressRegion' => '山梨県', 'postalCode' => $zip, 'addressCountry' => 'JP'])];
     $hq = ['@type' => 'Place', 'address' => HQ];
-    $stores = [$loc('甲州市'), $loc('笛吹市', '春日居町小松'), $loc('南都留郡富士河口湖町', '河口')];
+    // 完熟屋 本店・百間店・河口湖店（kanjyukuya.jp の店舗一覧より）
+    $stores = [$loc('甲州市', '塩山赤尾671', '404-0033'), $loc('笛吹市', '春日居町小松1169-2', '406-0004'), $loc('南都留郡富士河口湖町', '河口2866', '401-0304')];
     $pay = fn($min, $unit, $max = null) => ['@type' => 'MonetaryAmount', 'currency' => 'JPY', 'value' => array_filter(['@type' => 'QuantitativeValue', 'minValue' => $min, 'maxValue' => $max, 'unitText' => $unit])];
     $base = ['@context' => 'https://schema.org', '@type' => 'JobPosting', 'datePosted' => '2026-12-05', 'validThrough' => '2027-12-31T23:59', 'hiringOrganization' => $org, 'directApply' => false];
     $jobs = [
@@ -61,7 +62,7 @@ function seo_jobs() {
         ['業務委託（お店・加工場の運営を任せる個人事業主）', 'CONTRACTOR', $stores, $pay(350000, 'MONTH', 1000000), 'ほうとう店「完熟屋」や加工場の運営を、個人事業主として任せます。月35万円〜100万円。'],
         ['職人・元大工（業務委託・古民家再生や建築）', 'CONTRACTOR', [$hq], $pay(420000, 'MONTH'), '古民家の改修や店舗・倉庫づくりを担う職人さんを募集します。元大工・元職人の方歓迎。業務委託で月42万円〜。'],
         ['アルバイト（ほうとう店「完熟屋」）', 'PART_TIME', $stores, $pay(1200, 'HOUR'), 'ほうとう店「完熟屋」（甲州・百間・河口湖）のアルバイト。時給1,200円〜。仕込みは加工場で済ませてあるので、店では温めて出すのが中心です。'],
-        ['アルバイト（まっさと加工場）', 'PART_TIME', [$loc('')], $pay(1300, 'HOUR'), 'ほうとうの具材や味噌などをつくる加工場のアルバイト。時給1,300円〜。'],
+        ['アルバイト（まっさと加工場）', 'PART_TIME', [$loc('甲州市', '小屋敷')], $pay(1300, 'HOUR'), 'ほうとうの具材や味噌などをつくる加工場のアルバイト。時給1,300円〜。'],
         ['季節アルバイト（ぶどう園「ツチと実」）', ['PART_TIME', 'TEMPORARY'], [$hq], $pay(1500, 'HOUR'), '山梨市牧丘町のぶどう園「ツチと実」の季節アルバイト。時給1,500円〜。'],
     ];
     $out = [];

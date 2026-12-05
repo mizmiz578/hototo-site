@@ -142,7 +142,7 @@ $img = home_url( '/wp-content/uploads' );
       <div class="rc-job">
         <div><span class="rc-tag">PART-TIME</span><h3>アルバイト<br>（お店）</h3><div class="wage">1,200<span>円〜 / 時</span></div></div>
         <dl>
-          <dt>場所</dt><dd>完熟屋（甲州・百間・河口湖）</dd>
+          <dt>場所</dt><dd>完熟屋（甲州市塩山・笛吹市春日居町・富士河口湖町河口）</dd>
           <dt>給与</dt><dd>時給1,200円から</dd>
           <dt>勤務</dt><dd>週2日・1日4時間から。営業時間は11:00〜20:00</dd>
           <dt>待遇</dt><dd>制服貸与、まかない付き</dd>
@@ -153,7 +153,7 @@ $img = home_url( '/wp-content/uploads' );
       <div class="rc-job">
         <div><span class="rc-tag">PART-TIME</span><h3>アルバイト<br>（加工場）</h3><div class="wage">1,300<span>円〜 / 時</span></div></div>
         <dl>
-          <dt>場所</dt><dd>まっさと加工場</dd>
+          <dt>場所</dt><dd>まっさと加工場（甲州市小屋敷）</dd>
           <dt>仕事</dt><dd>料理の仕込み、冷凍、配送の準備。接客なし</dd>
           <dt>給与</dt><dd>時給1,300円から</dd>
           <dt>勤務</dt><dd>日中の勤務。曜日と時間は相談して決めます</dd>
