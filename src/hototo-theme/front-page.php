@@ -332,7 +332,8 @@ $theme_uri   = get_template_directory_uri();
         <div class="place-row"><div class="where">— 甲州市</div><div class="what">葡萄畑「ツチと実」／甲州完熟屋</div><div class="when">EST. 2010</div></div>
         <div class="place-row"><div class="where">— 河口湖</div><div class="what">ふじさん冷蔵 かき氷／河口湖店</div><div class="when">SUMMER</div></div>
         <div class="place-row"><div class="where">— 山梨県内</div><div class="what">BASHIKA村 セルフビルド・サイト</div><div class="when">2022 –</div></div>
-        <div class="place-row"><div class="where">— 甲府</div><div class="what">山梨県立大学・山梨大学／甲州百間</div><div class="when">教育・店舗</div></div>
+        <div class="place-row"><div class="where">— 笛吹市</div><div class="what">甲州百間</div><div class="when">店舗</div></div>
+        <div class="place-row"><div class="where">— 甲府</div><div class="what">山梨県立大学・山梨大学</div><div class="when">教育</div></div>
         <div class="place-row"><div class="where">— 山梨全域</div><div class="what">エネルギー・機械プロジェクト（次の領域）</div><div class="when">NEXT</div></div>
       </div>
     </div>

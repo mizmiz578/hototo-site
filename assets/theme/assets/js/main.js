@@ -130,3 +130,24 @@
   });
 
 })();
+
+/* スマホのメニュー開閉・採用メニュー（2026-12） */
+(function () {
+  var btn = document.querySelector('.nav-burger');
+  var sheet = document.getElementById('nav-sheet');
+  if (btn && sheet) {
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') !== 'true';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+      sheet.hidden = !open;
+      document.body.classList.toggle('nav-open', open);
+    });
+  }
+  document.querySelectorAll('.m-drop > button').forEach(function (b) {
+    b.addEventListener('click', function () { b.parentNode.classList.toggle('is-open'); });
+  });
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.m-drop.is-open').forEach(function (d) { if (!d.contains(e.target)) d.classList.remove('is-open'); });
+  });
+})();

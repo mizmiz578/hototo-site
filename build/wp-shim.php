@@ -23,13 +23,41 @@ function wp_body_open() {}
 function has_nav_menu($l) { return $l === 'primary'; }
 // ヘッダーのメニュー（旧サイトの WordPress のメニューと同じ並び）
 $GLOBALS['PRIMARY_MENU'] = [
-  ['TOP', '/'], ['事業内容・PJ', '/経営方針-2/'], ['hototoについて', '/hototo/'], ['掲載コラム', '/掲載コラム（農業ビジネスなど）/'],
-  ['アルバイト・正社員募集', '/アルバイト・正社員募集/'], ['研修生・インターン募集', '/研修生・インターン募集/'],
-  ['再生ラボ', '/lab/'], ['会社情報', '/会社情報/'], ['お問い合わせ', '/お問い合わせ・アクセス/'],
+  ['TOP', '/', 'HOME'], ['事業内容・PJ', '/経営方針-2/', 'BUSINESS'], ['hototoについて', '/hototo/', 'ABOUT'],
+  ['掲載コラム', '/掲載コラム（農業ビジネスなど）/', 'COLUMN'],
+  ['採用', [
+    ['アルバイト・正社員募集', '/アルバイト・正社員募集/', '正社員 月給30万円〜・業務委託・アルバイト'],
+    ['研修生・インターン募集', '/研修生・インターン募集/', '15日〜1年・寮費無料'],
+  ], 'JOIN'],
+  ['再生ラボ', '/lab/', 'LAB'], ['会社情報', '/会社情報/', 'COMPANY'],
 ];
+function hototo_is_cur($u) { return trim($GLOBALS['OUT_PATH'] ?? '', '/') === trim($u, '/'); }
 function wp_nav_menu($a = []) {
     if (($a['theme_location'] ?? '') !== 'primary') return;
-    foreach ($GLOBALS['PRIMARY_MENU'] as [$t, $u]) echo '<a href="' . esc_url(home_url($u)) . '">' . esc_html($t) . "</a>\n";
+    foreach ($GLOBALS['PRIMARY_MENU'] as $i => [$t, $u, $en]) {
+        $no = sprintf('%02d', $i + 1);
+        if (is_array($u)) {
+            $cur = array_filter($u, fn($c) => hototo_is_cur($c[1])) ? ' is-current' : '';
+            echo '<div class="m-drop' . $cur . '"><button class="m-item" type="button" aria-haspopup="true"><span class="m-no">' . $no . '</span><span class="m-t">' . esc_html($t) . '</span><i class="m-caret" aria-hidden="true"></i></button><div class="m-panel">';
+            foreach ($u as [$ct, $cu, $cd]) echo '<a href="' . esc_url(home_url($cu)) . '"' . (hototo_is_cur($cu) ? ' class="is-current"' : '') . '><b>' . esc_html($ct) . '</b><small>' . esc_html($cd) . '</small></a>';
+            echo "</div></div>\n";
+            continue;
+        }
+        $cls = 'm-item' . ($u === '/lab/' ? ' m-lab' : '') . (hototo_is_cur($u) ? ' is-current' : '');
+        echo '<a class="' . $cls . '" href="' . esc_url(home_url($u)) . '"><span class="m-no">' . $no . '</span><span class="m-t">' . esc_html($t) . '</span>' . ($u === '/lab/' ? '<sup>NEW</sup>' : '') . "</a>\n";
+    }
+}
+// スマホ用の全画面メニュー
+function hototo_mobile_menu() {
+    $n = 0;
+    foreach ($GLOBALS['PRIMARY_MENU'] as [$t, $u, $en]) {
+        $items = is_array($u) ? $u : [[$t, $u, '']];
+        foreach ($items as [$ct, $cu]) {
+            $n++;
+            echo '<a href="' . esc_url(home_url($cu)) . '"' . (hototo_is_cur($cu) ? ' class="is-current"' : '') . '><span>' . sprintf('%02d', $n) . '</span>' . esc_html($ct) . "</a>\n";
+        }
+    }
+    echo '<a href="' . esc_url(home_url('/お問い合わせ・アクセス/')) . '"><span>' . sprintf('%02d', $n + 1) . "</span>お問い合わせ・アクセス</a>\n";
 }
 
 function wp_get_theme() { return new class { function get($k) { return '2.5.1'; } }; }

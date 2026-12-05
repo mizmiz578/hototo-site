@@ -24,7 +24,7 @@ function fix_urls($html) {
 function render($tpl, $out, $title, $desc, $body, $loop = []) {
     global $root, $THEME_DIR;
     $GLOBALS['PAGE_TITLE'] = $title; $GLOBALS['PAGE_DESC'] = $desc; $GLOBALS['BODY_CLASS'] = $body;
-    $GLOBALS['LOOP'] = $loop; $GLOBALS['CUR'] = null;
+    $GLOBALS['LOOP'] = $loop; $GLOBALS['CUR'] = null; $GLOBALS['OUT_PATH'] = $out;
     ob_start(); include "$THEME_DIR/$tpl"; $html = fix_urls(ob_get_clean());
     $file = "$root/" . trim($out, '/') . '/index.html';
     if (trim($out, '/') === '') $file = "$root/index.html";

@@ -41,7 +41,15 @@
   </div>
 
   <div class="nav-side">
-    <span class="lang">JP / EN</span>
-    <a href="<?php echo esc_url( home_url( '/#join' ) ); ?>" class="join">Join Us →</a>
+    <a href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>" class="nav-contact"><span>お問い合わせ</span><i aria-hidden="true">→</i></a>
+    <button class="nav-burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav-sheet"><span></span><span></span></button>
   </div>
 </nav>
+
+<div class="nav-sheet" id="nav-sheet" hidden>
+  <div class="nav-sheet-in">
+    <div class="nav-sheet-label">MENU</div>
+    <div class="nav-sheet-list"><?php if ( function_exists( 'hototo_mobile_menu' ) ) hototo_mobile_menu(); ?></div>
+    <div class="nav-sheet-foot">hototo ／ 山梨県山梨市牧丘町</div>
+  </div>
+</div>
