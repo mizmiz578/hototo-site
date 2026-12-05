@@ -86,10 +86,10 @@ $img = home_url( '/wp-content/uploads' );
       </div>
 
       <div class="rc-job">
-        <div><span class="rc-tag">CRAFTSMAN</span><h3>職人<br>（元大工・元職人）</h3><div class="wage">420,000<span>円 / 月</span></div></div>
+        <div><span class="rc-tag">CRAFTSMAN</span><h3>職人<br>（元大工・元職人）</h3><div class="wage">420,000<span>円〜 / 月</span></div></div>
         <dl>
           <dt>仕事</dt><dd>古民家の改修、店舗の内装と造作、倉庫・小屋づくり、解体と運搬</dd>
-          <dt>報酬</dt><dd>月42万円</dd>
+          <dt>報酬</dt><dd>月42万円から</dd>
           <dt>契約</dt><dd>個人事業主としての業務委託契約</dd>
           <dt>こんな方</dt><dd>大工や職人の経験がある方。一度現場を離れた方も歓迎します</dd>
         </dl>
