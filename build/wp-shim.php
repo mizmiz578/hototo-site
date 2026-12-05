@@ -35,13 +35,14 @@ function wp_nav_menu($a = []) {
 function wp_get_theme() { return new class { function get($k) { return '2.5.1'; } }; }
 function wp_head() {
     hototo_output_favicons();
-    $v = '2.5.1';
+    // CSS が変わるたびに番号を変えて、ブラウザに古いデザインを使わせない
+    $v = substr(md5_file($GLOBALS['THEME_DIR'] . '/assets/css/main.css'), 0, 8);
     echo '<title>' . esc_html($GLOBALS['PAGE_TITLE']) . "</title>\n";
     echo '<meta name="description" content="' . esc_attr($GLOBALS['PAGE_DESC']) . "\">\n";
     echo '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&amp;family=Shippori+Mincho+B1:wght@400;500;600;700;800&amp;family=Zen+Kaku+Gothic+New:wght@300;400;500;700&amp;family=DM+Mono:wght@400;500&amp;display=swap">' . "\n";
     echo '<link rel="stylesheet" href="' . get_template_directory_uri() . "/assets/css/main.css?v=$v\">\n";
 }
-function wp_footer() { echo '<script src="' . get_template_directory_uri() . '/assets/js/main.js?v=2.5.1"></script>' . "\n"; }
+function wp_footer() { $v = substr(md5_file($GLOBALS['THEME_DIR'] . '/assets/js/main.js'), 0, 8); echo '<script src="' . get_template_directory_uri() . '/assets/js/main.js?v=' . $v . '"></script>' . "\n"; }
 function get_header() { include $GLOBALS['THEME_DIR'] . '/header.php'; }
 function get_footer() { include $GLOBALS['THEME_DIR'] . '/footer.php'; }
 // note.com の記事は data/note.json から読む（GitHub Actions が毎日更新）

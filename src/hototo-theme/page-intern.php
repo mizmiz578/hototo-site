@@ -8,25 +8,38 @@ $img = home_url( '/wp-content/uploads' );
 
 <main class="intern">
 
-<section class="rc-hero">
+<section class="rc-hero" data-word="INTERN">
   <div class="rc">
-    <div class="rc-eyebrow"><span class="dot"></span>INTERN · 研修生・インターン募集</div>
-    <h1 class="rc-h1">農業を、<br><span class="shu">ここから</span>始める。</h1>
-    <p class="rc-lead">15日から1年まで。寮は無料で使えます。研修生のほとんどが農業未経験で来ています。まずは汗をかいて、土と人の前で手を動かしてみてください。</p>
+    <div class="rc-hero-grid">
+      <div>
+        <div class="rc-eyebrow"><span class="dot"></span>INTERN · 研修生・インターン募集</div>
+        <h1 class="rc-h1">農業を、<br><span class="shu">ここから</span><br>始める。</h1>
+        <p class="rc-lead">15日から1年まで。寮は無料で使えます。研修生のほとんどが農業未経験で来ています。まずは汗をかいて、土と人の前で手を動かしてみてください。</p>
+      </div>
+      <div class="rc-photos" aria-hidden="true">
+        <img src="<?php echo esc_url( $img . '/2021/05/img_8328-768x1024.jpg' ); ?>" alt="">
+        <img src="<?php echo esc_url( $img . '/2022/06/20130828-6-scaled.jpg' ); ?>" alt="">
+        <div class="stamp">寮費<br>無料</div>
+      </div>
+    </div>
     <div class="rc-pay">
       <div><small>PERIOD · 研修期間</small><strong>15<span>日〜1年</span></strong></div>
       <div><small>ALLOWANCE · 研修手当</small><strong>〜70,000<span>円 / 月</span></strong></div>
+      <div><small>AFTER · 1年後</small><strong>正社員<span>登用あり</span></strong></div>
     </div>
   </div>
 </section>
 
+<div class="rc-marquee" aria-hidden="true"><span>LEARN BY DOING<i>／</i>手を動かして覚える<i>／</i>SOIL AND PEOPLE<i>／</i>土と人の前で<i>／</i>START HERE<i>／</i>ここから始める<i>／</i></span><span>LEARN BY DOING<i>／</i>手を動かして覚える<i>／</i>SOIL AND PEOPLE<i>／</i>土と人の前で<i>／</i>START HERE<i>／</i>ここから始める<i>／</i></span></div>
+
 <section class="rc-sec">
   <div class="rc">
+    <div class="rc-big" aria-hidden="true">01</div>
     <div class="rc-label"><b>01</b> &nbsp; WHAT YOU DO</div>
     <h2 class="rc-h2">研修で<span class="shu">できること</span>。</h2>
     <div class="rc-grid">
       <div class="rc-card">
-        <img src="<?php echo esc_url( $img . '/2021/06/img_8620-768x1024.jpg' ); ?>" alt="ぶどう棚の作業" loading="lazy">
+        <img src="<?php echo esc_url( $img . '/2022/06/286759843_10224150157040125_8916737148559761288_n.jpg' ); ?>" alt="ぶどう棚の下のスタッフ" loading="lazy">
         <div class="in"><span class="rc-tag">FIELD</span><h3>現場の仕事を一緒に</h3><p>ぶどうの栽培と販売、加工、お店の仕事。研修は、私たちの仕事を一緒にやりながら覚えていく形です。</p></div>
       </div>
       <div class="rc-card">
@@ -43,6 +56,7 @@ $img = home_url( '/wp-content/uploads' );
 
 <section class="rc-sec">
   <div class="rc">
+    <div class="rc-big" aria-hidden="true">02</div>
     <div class="rc-label"><b>02</b> &nbsp; CONDITIONS</div>
     <h2 class="rc-h2">研修の<span class="shu">条件</span>。</h2>
     <table class="rc-table">
@@ -61,8 +75,9 @@ $img = home_url( '/wp-content/uploads' );
   </div>
 </section>
 
-<section class="rc-sec">
+<section class="rc-sec rc-dark">
   <div class="rc">
+    <div class="rc-big" aria-hidden="true">03</div>
     <div class="rc-label"><b>03</b> &nbsp; FOR WHOM</div>
     <h2 class="rc-h2">こんな人に<span class="shu">向いています</span>。</h2>
     <ul class="rc-points">

@@ -8,11 +8,20 @@ $img = home_url( '/wp-content/uploads' );
 
 <main class="recruit">
 
-<section class="rc-hero">
+<section class="rc-hero" data-word="RECRUIT">
   <div class="rc">
-    <div class="rc-eyebrow"><span class="dot"></span>RECRUIT · アルバイト・正社員募集</div>
-    <h1 class="rc-h1">山梨で、<br><span class="shu">ちゃんと稼げる</span>仕事を。</h1>
-    <p class="rc-lead">予約、レジ、シフト、仕込みの段取り。ホトトは手間のかかる仕事を自分たちの仕組みで減らし、その分を給料に回しています。経験がなくても大丈夫です。</p>
+    <div class="rc-hero-grid">
+      <div>
+        <div class="rc-eyebrow"><span class="dot"></span>RECRUIT · アルバイト・正社員・業務委託</div>
+        <h1 class="rc-h1">山梨で、<br><span class="shu">ちゃんと稼げる</span><br>仕事を。</h1>
+        <p class="rc-lead">予約、レジ、シフト、仕込みの段取り。ホトトは手間のかかる仕事を自分たちの仕組みで減らし、その分を給料に回しています。経験がなくても大丈夫です。</p>
+      </div>
+      <div class="rc-photos" aria-hidden="true">
+        <img src="<?php echo esc_url( $img . '/2022/06/279129504_10223904943749946_8223422737211672901_n.jpg' ); ?>" alt="">
+        <img src="<?php echo esc_url( $img . '/2022/06/286759843_10224150157040125_8916737148559761288_n.jpg' ); ?>" alt="">
+        <div class="stamp">未経験<br>歓迎</div>
+      </div>
+    </div>
     <div class="rc-pay">
       <div><small>FULL-TIME · 正社員</small><strong>300,000<span>円〜 / 月</span></strong></div>
       <div><small>PARTNER · 業務委託</small><strong>350,000<span>円〜 / 月</span></strong></div>
@@ -21,13 +30,16 @@ $img = home_url( '/wp-content/uploads' );
   </div>
 </section>
 
+<div class="rc-marquee" aria-hidden="true"><span>WORK LOCAL<i>／</i>山梨で働く<i>／</i>EARN WELL<i>／</i>ちゃんと稼ぐ<i>／</i>BUILD THE SYSTEM<i>／</i>仕組みをつくる<i>／</i></span><span>WORK LOCAL<i>／</i>山梨で働く<i>／</i>EARN WELL<i>／</i>ちゃんと稼ぐ<i>／</i>BUILD THE SYSTEM<i>／</i>仕組みをつくる<i>／</i></span></div>
+
 <section class="rc-sec">
   <div class="rc">
+    <div class="rc-big" aria-hidden="true">01</div>
     <div class="rc-label"><b>01</b> &nbsp; WHERE YOU WORK</div>
     <h2 class="rc-h2">働く場所は、<span class="shu">3つ</span>あります。</h2>
     <div class="rc-grid">
       <div class="rc-card">
-        <img src="<?php echo esc_url( $img . '/2019/05/P1200339.jpg' ); ?>" alt="完熟屋の店内" loading="lazy">
+        <img src="<?php echo esc_url( $img . '/2022/06/W1024Q75_DSC_0051-2.jpg' ); ?>" alt="完熟屋の店内" loading="lazy">
         <div class="in"><span class="rc-tag">SHOP</span><h3>完熟屋（ほうとう店）</h3><p>甲州・百間・河口湖の3店舗。古民家のお店で、ほうとうを出します。料理の仕込みは加工場で済ませてあるので、店では温めて出すのが中心です。</p></div>
       </div>
       <div class="rc-card">
@@ -44,11 +56,12 @@ $img = home_url( '/wp-content/uploads' );
 
 <section class="rc-sec">
   <div class="rc">
+    <div class="rc-big" aria-hidden="true">02</div>
     <div class="rc-label"><b>02</b> &nbsp; POSITIONS</div>
     <h2 class="rc-h2">募集している<span class="shu">仕事</span>。</h2>
     <div class="rc-jobs">
 
-      <div class="rc-job">
+      <div class="rc-job feature">
         <div><span class="rc-tag">FULL-TIME</span><h3>正社員</h3><div class="wage">300,000<span>円〜 / 月</span></div></div>
         <dl>
           <dt>仕事</dt><dd>店舗の運営、加工場の仕込み、農業生産のいずれか。経験と希望で決めます。</dd>
@@ -102,8 +115,9 @@ $img = home_url( '/wp-content/uploads' );
   </div>
 </section>
 
-<section class="rc-sec">
+<section class="rc-sec rc-dark">
   <div class="rc">
+    <div class="rc-big" aria-hidden="true">03</div>
     <div class="rc-label"><b>03</b> &nbsp; WHO WE WANT</div>
     <h2 class="rc-h2">こんな人と、<span class="shu">一緒に働きたい</span>。</h2>
     <ul class="rc-points">
@@ -119,6 +133,7 @@ $img = home_url( '/wp-content/uploads' );
 
 <section class="rc-sec">
   <div class="rc">
+    <div class="rc-big" aria-hidden="true">04</div>
     <div class="rc-label"><b>04</b> &nbsp; WHY HOTOTO</div>
     <h2 class="rc-h2">なぜ、この<span class="shu">給料</span>が出せるのか。</h2>
     <ul class="rc-points">
