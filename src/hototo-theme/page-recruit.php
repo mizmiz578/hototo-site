@@ -16,7 +16,7 @@ $img = home_url( '/wp-content/uploads' );
     <div class="rc-pay">
       <div><small>FULL-TIME · 正社員</small><strong>300,000<span>円〜 / 月</span></strong></div>
       <div><small>PARTNER · 業務委託</small><strong>350,000<span>円〜 / 月</span></strong></div>
-      <div><small>PART-TIME · アルバイト</small><strong>1,500<span>円〜 / 時</span></strong></div>
+      <div><small>PART-TIME · アルバイト</small><strong>1,300<span>円〜 / 時</span></strong></div>
     </div>
   </div>
 </section>
@@ -79,21 +79,22 @@ $img = home_url( '/wp-content/uploads' );
       </div>
 
       <div class="rc-job">
-        <div><span class="rc-tag">PART-TIME</span><h3>アルバイト<br>（加工場）</h3><div class="wage">1,500<span>円〜 / 時</span></div></div>
+        <div><span class="rc-tag">PART-TIME</span><h3>アルバイト<br>（加工場）</h3><div class="wage">1,300<span>円〜 / 時</span></div></div>
         <dl>
           <dt>場所</dt><dd>まっさと加工場</dd>
           <dt>仕事</dt><dd>料理の仕込み、冷凍、配送の準備。接客なし</dd>
+          <dt>給与</dt><dd>時給1,300円から</dd>
           <dt>勤務</dt><dd>日中の勤務。曜日と時間は相談して決めます</dd>
         </dl>
       </div>
 
       <div class="rc-job">
-        <div><span class="rc-tag">SEASONAL</span><h3>季節アルバイト<br>（ぶどう園）</h3></div>
+        <div><span class="rc-tag">SEASONAL</span><h3>季節アルバイト<br>（ぶどう園）</h3><div class="wage">1,500<span>円〜 / 時</span></div></div>
         <dl>
           <dt>場所</dt><dd>ツチと実（山梨市牧丘町）</dd>
           <dt>期間</dt><dd>6月中旬〜7月末（栽培）／9月〜10月中旬（収穫・販売）</dd>
           <dt>住まい</dt><dd>寮あり（光熱費・食事は自己負担）</dd>
-          <dt>給与</dt><dd>応募のときにご案内します</dd>
+          <dt>給与</dt><dd>時給1,500円から</dd>
         </dl>
       </div>
 
