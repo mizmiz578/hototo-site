@@ -67,6 +67,7 @@ function wp_head() {
     $v = substr(md5_file($GLOBALS['THEME_DIR'] . '/assets/css/main.css'), 0, 8);
     echo '<title>' . esc_html($GLOBALS['PAGE_TITLE']) . "</title>\n";
     echo '<meta name="description" content="' . esc_attr($GLOBALS['PAGE_DESC']) . "\">\n";
+    if (function_exists('seo_head')) echo seo_head();
     echo '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&amp;family=Shippori+Mincho+B1:wght@400;500;600;700;800&amp;family=Zen+Kaku+Gothic+New:wght@300;400;500;700&amp;family=DM+Mono:wght@400;500&amp;display=swap">' . "\n";
     echo '<link rel="stylesheet" href="' . get_template_directory_uri() . "/assets/css/main.css?v=$v\">\n";
 }

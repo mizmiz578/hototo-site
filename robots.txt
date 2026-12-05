@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /src/
+Disallow: /build/
+Disallow: /tools/
+Disallow: /data/
+
+Sitemap: https://hototo.jp/sitemap.xml

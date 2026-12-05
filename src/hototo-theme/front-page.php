@@ -329,7 +329,8 @@ $theme_uri   = get_template_directory_uri();
       <p>「都会の出張所」ではありません。私たちは山梨の土地に住み、ここで畑を耕し、ここで建物を建て、ここで人と会っています。地域に対する責任が、すべての出発点です。</p>
 
       <div class="place-list">
-        <div class="place-row"><div class="where">— 甲州市</div><div class="what">葡萄畑「ツチと実」／甲州完熟屋</div><div class="when">EST. 2010</div></div>
+        <div class="place-row"><div class="where">— 山梨市牧丘町</div><div class="what">本社／葡萄畑「ツチと実」</div><div class="when">EST. 2010</div></div>
+        <div class="place-row"><div class="where">— 甲州市</div><div class="what">甲州完熟屋</div><div class="when">店舗</div></div>
         <div class="place-row"><div class="where">— 河口湖</div><div class="what">ふじさん冷蔵 かき氷／河口湖店</div><div class="when">SUMMER</div></div>
         <div class="place-row"><div class="where">— 山梨県内</div><div class="what">BASHIKA村 セルフビルド・サイト</div><div class="when">2022 –</div></div>
         <div class="place-row"><div class="where">— 笛吹市</div><div class="what">甲州百間</div><div class="when">店舗</div></div>
@@ -426,7 +427,7 @@ $theme_uri   = get_template_directory_uri();
   </div>
 
   <div class="ws-hero reveal">
-    <div class="pic"><img src="https://hototo.jp/wp-content/uploads/2022/06/284919908_5170463069699950_6641252930539302770_n.jpg" alt=""></div>
+    <div class="pic"><img src="https://hototo.jp/wp-content/uploads/2022/06/284919908_5170463069699950_6641252930539302770_n.jpg" alt="hototoのワークショップの様子"></div>
     <div class="info">
       <div>
         <div class="tag">— BUILT BY HAND, ON SITE</div>
@@ -443,10 +444,10 @@ $theme_uri   = get_template_directory_uri();
   </div>
 
   <div class="ws-grid">
-    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/lab/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2022/06/286759843_10224150157040125_8916737148559761288_n-485x323.jpg" alt=""><div class="body"><div class="tag">— GATHER</div><h4>BASHIKA Day</h4><div class="where">プロカメラマン撮影付きの一日</div></div></a>
-    <a class="ws-card reveal" href="https://budou-nashi.com/" target="_blank" rel="noopener"><img src="https://hototo.jp/wp-content/uploads/2021/05/img_8328-scaled.jpg" alt=""><div class="body"><div class="tag">— FIELD CRAFT</div><h4>ぶどう狩り農園</h4><div class="where">畑の現場をひらく</div></div></a>
-    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2019/05/satuma002.jpg" alt=""><div class="body"><div class="tag">— SEASON</div><h4>季節のバイト</h4><div class="where">短期で土に触れる</div></div></a>
-    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2022/07/294131015_411025811058069_7235639710901027327_n-485x364.jpg" alt=""><div class="body"><div class="tag">— TEACH</div><h4>講演・ワークショップ</h4><div class="where">高校・大学・地域へ</div></div></a>
+    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/lab/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2022/06/286759843_10224150157040125_8916737148559761288_n-485x323.jpg" alt="BASHIKA村に集まった人たち"><div class="body"><div class="tag">— GATHER</div><h4>BASHIKA Day</h4><div class="where">プロカメラマン撮影付きの一日</div></div></a>
+    <a class="ws-card reveal" href="https://budou-nashi.com/" target="_blank" rel="noopener"><img src="https://hototo.jp/wp-content/uploads/2021/05/img_8328-scaled.jpg" alt="ツチと実のぶどう棚"><div class="body"><div class="tag">— FIELD CRAFT</div><h4>ぶどう狩り農園</h4><div class="where">畑の現場をひらく</div></div></a>
+    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2019/05/satuma002.jpg" alt="畑での作業"><div class="body"><div class="tag">— SEASON</div><h4>季節のバイト</h4><div class="where">短期で土に触れる</div></div></a>
+    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2022/07/294131015_411025811058069_7235639710901027327_n-485x364.jpg" alt="講演・ワークショップの様子"><div class="body"><div class="tag">— TEACH</div><h4>講演・ワークショップ</h4><div class="where">高校・大学・地域へ</div></div></a>
   </div>
 </section>
 

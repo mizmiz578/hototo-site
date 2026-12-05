@@ -4,6 +4,7 @@
 $root = dirname(__DIR__);
 if (getenv('BASE') === false) putenv('BASE=' . (is_file("$root/CNAME") ? '' : '/hototo-site'));
 require __DIR__ . '/wp-shim.php';
+require __DIR__ . '/seo.php';
 
 // テーマの functions.php から必要な関数だけ読む（note-rss.php は読み込まない）
 $fn = file_get_contents("$THEME_DIR/functions.php");
@@ -21,11 +22,21 @@ function fix_urls($html) {
     return $html;
 }
 
-function render($tpl, $out, $title, $desc, $body, $loop = []) {
-    global $root, $THEME_DIR;
+function render($tpl, $out, $title, $desc, $body, $loop = [], $ld = [], $og = '') {
+    global $root, $THEME_DIR, $SITEMAP;
+    $GLOBALS['JSONLD'] = $ld; $GLOBALS['OG_IMAGE'] = $og ?: ($loop[0]['thumb'] ?? ''); $GLOBALS['NOINDEX'] = ($out === '/404/');
+    if ($out !== '/404/') $SITEMAP[$out] = $out === '/' ? '1.0' : ($body === 'single' ? '0.5' : '0.8');
     $GLOBALS['PAGE_TITLE'] = $title; $GLOBALS['PAGE_DESC'] = $desc; $GLOBALS['BODY_CLASS'] = $body;
     $GLOBALS['LOOP'] = $loop; $GLOBALS['CUR'] = null; $GLOBALS['OUT_PATH'] = $out;
     ob_start(); include "$THEME_DIR/$tpl"; $html = fix_urls(ob_get_clean());
+    // 本文中の説明のない写真に、ページ名から説明（alt）を入れる
+    if (in_array($tpl, ['page.php', 'single.php'])) {
+        $alt = esc_attr(preg_replace('/\s*｜.*$/u', '', $title));
+        $h2 = preg_replace('/(<img\b[^>]*?)\salt=""/', '$1 alt="' . $alt . '"', $html);
+        $h2 = $h2 === null ? $html : preg_replace('/<img\b(?![^>]*\salt=)/', '<img alt="' . $alt . '"', $h2);
+        if ($h2 !== null) $html = $h2;
+    }
+    $html = str_replace(SITE, SITE_REAL, $html);
     $file = "$root/" . trim($out, '/') . '/index.html';
     if (trim($out, '/') === '') $file = "$root/index.html";
     @mkdir(dirname($file), 0777, true);
@@ -33,31 +44,58 @@ function render($tpl, $out, $title, $desc, $body, $loop = []) {
     echo "書き出し: $out\n";
 }
 
-$desc_site = '山梨の農業生産法人 株式会社ホトト。食と農、ものづくり・建築、教育・人材、テクノロジー。地域にアジャストして、現場で実装するローカル・ソリューション・カンパニー。';
+$SITEMAP = [];
+$desc_site = '山梨県山梨市牧丘町の農業生産法人 株式会社hototo（ホトト）。ぶどう園「ツチと実」、ほうとうの「完熟屋」（甲州・百間・河口湖）、加工場、古民家再生・ものづくり、教育。代表は山梨県立大学 客員教授・『農FIRE』著者の水上篤。';
+
+// 主要ページの検索向けタイトルと説明
+$SEO = [
+  '/アルバイト・正社員募集/' => ['山梨の求人｜正社員・アルバイト・業務委託・職人 募集 ｜ hototo（ホトト）', '山梨県（山梨市・甲州市・笛吹市・富士河口湖町）で働く仲間を募集。正社員 月給30万円〜、業務委託 月35万〜100万円、職人 月42万円〜、アルバイト 時給1,200円〜。ぶどう園・ほうとう店・加工場・古民家再生の現場です。', seo_jobs()],
+  '/研修生・インターン募集/' => ['山梨で農業研修・インターン募集（寮費無料・15日〜1年）｜hototo（ホトト）', '山梨のぶどう園・加工場・お店で農業を学ぶ研修生・インターンを募集。15日から1年、寮は無料、研修手当は月3万〜7万円。農業未経験の方がほとんど。1年後に正社員登用あり。', [seo_intern()]],
+  '/会社情報/' => ['会社情報｜農業生産法人 株式会社hototo（山梨県山梨市牧丘町）', '株式会社hototo（ホトト）の会社情報。山梨県山梨市牧丘町杣口1010。ぶどう園、ほうとう店「完熟屋」、加工場、建築・古民家再生、教育事業。', [seo_org()]],
+  '/お問い合わせ・アクセス/' => ['お問い合わせ・アクセス｜hototo（ホトト）山梨市牧丘町', '株式会社hototo（ホトト）へのお問い合わせ・アクセス。取材・講演のご依頼、見学・牧丘再生ラボ、お取引のご相談はフォームから。', []],
+  '/hototo/' => ['hototoについて｜山梨の農業生産法人 ホトトの考え方', '株式会社hototo（ホトト）について。山梨県山梨市牧丘町で、農業・建築・飲食・教育をまたいで、捨てられたものを直し、地域で動く仕組みに変える会社です。', [seo_person()]],
+];
 
 // トップ
-render('front-page.php', '/', 'hototo ｜ ローカルにアジャストして、実装する。', $desc_site, 'home');
+render('front-page.php', '/', 'hototo（ホトト）｜山梨の農業生産法人 ― ぶどう園・ほうとう・ものづくり', $desc_site, 'home', [],
+    [seo_org(), ['@type' => 'WebSite', '@id' => SITE . '/#site', 'url' => SITE . '/', 'name' => SITE_NAME, 'inLanguage' => 'ja', 'publisher' => ['@id' => SITE . '/#org']], seo_person()]);
 
 // 固定ページ（/hototo/ はテーマの専用デザイン page-about.php を使う）
 foreach ($WP['pages'] as $p) {
     if ($p['path'] === '/hototo/') {
-        render('page-about.php', '/hototo/', 'hototoについて ｜ hototo', '株式会社ホトトについて。', 'page');
+        [$t, $d, $ld] = $SEO['/hototo/'];
+        render('page-about.php', '/hototo/', $t, $d, 'page', [], $ld);
         continue;
     }
     // 新しくデザインし直したページは専用テンプレートを使う
     $custom = ['/アルバイト・正社員募集/' => 'page-recruit.php', '/研修生・インターン募集/' => 'page-intern.php'];
-    if (isset($custom[$p['path']])) { render($custom[$p['path']], $p['path'], $p['title'] . ' ｜ hototo', $p['title'] . '。株式会社ホトト（山梨）', 'page'); continue; }
+    if (isset($custom[$p['path']])) { [$t, $d, $ld] = $SEO[$p['path']]; render($custom[$p['path']], $p['path'], $t, $d, 'page', [], $ld, $p['path'] === '/研修生・インターン募集/' ? '/wp-content/uploads/2021/05/img_8328-768x1024.jpg' : ''); continue; }
     if (trim($p['content']) === '') continue;
     if ($p['path'] === '/お問い合わせ・アクセス/') {
         $p['content'] = '<p><a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSelZURBNqEjUpeC2rEVk9EZcH2DMYqiTGZFu5hr68k0C4zdHg/viewform" target="_blank" rel="noopener" style="display:inline-block;background:#D85A1F;color:#F4EEE0;padding:16px 30px;border-radius:4px;text-decoration:none;font-weight:700">お問い合わせフォームへ進む →</a></p>' . "\n\n" . $p['content'];
     }
-    render('page.php', $p['path'], $p['title'] . ' ｜ hototo', wp_trim_words($p['content'], 60), 'page', [$p]);
+    [$t, $d, $ld] = $SEO[$p['path']] ?? [$p['title'] . '｜hototo（ホトト）山梨', wp_trim_words($p['content'], 60), []];
+    render('page.php', $p['path'], $t, $d, 'page', [$p], $ld);
 }
 
 // 投稿
 foreach ($WP['posts'] as $p) {
-    render('single.php', $p['path'], $p['title'] . ' ｜ hototo', wp_trim_words($p['excerpt'] ?: $p['content'], 60), 'single', [$p]);
+    $d = wp_trim_words($p['excerpt'] ?: $p['content'], 60);
+    render('single.php', $p['path'], $p['title'] . '｜hototo（ホトト）山梨', $d, 'single', [$p], [[
+        '@type' => 'BlogPosting', 'headline' => $p['title'], 'datePublished' => str_replace(' ', 'T', $p['date']) . '+09:00',
+        'image' => seo_img($p['thumb']), 'description' => $d, 'mainEntityOfPage' => seo_url($p['path']),
+        'author' => ['@id' => SITE . '/#mizukami', '@type' => 'Person', 'name' => '水上篤'], 'publisher' => ['@id' => SITE . '/#org', '@type' => 'Organization', 'name' => '株式会社hototo']]]);
 }
+
+// 見つからないページ（GitHub Pages は 404.html を出す）
+render('page.php', '/404/', 'ページが見つかりません｜hototo（ホトト）', 'お探しのページは見つかりませんでした。', 'page',
+  [['id' => 0, 'title' => 'ページが見つかりませんでした', 'path' => '/404/', 'date' => '', 'excerpt' => '', 'thumb' => '', 'cats' => [], 'tags' => [], 'parent' => 0,
+    'content' => '<p>URLが変わったか、ページがなくなった可能性があります。</p><p><a href="' . home_url('/') . '">トップへ戻る</a> ／ <a href="' . home_url('/lab/') . '">見学・牧丘再生ラボ</a> ／ <a href="' . home_url('/アルバイト・正社員募集/') . '">採用</a></p>']]);
+rename("$root/404/index.html", "$root/404.html"); @rmdir("$root/404");
+
+// サイトマップ（見学・再生ラボは手書きのページなので足す）
+$SITEMAP['/lab/'] = '0.9';
+seo_sitemap($root, $SITEMAP);
 
 // テーマの CSS・JS・画像を公開フォルダへコピー
 exec('rm -rf ' . escapeshellarg("$root/assets/theme") . ' && mkdir -p ' . escapeshellarg("$root/assets/theme")
