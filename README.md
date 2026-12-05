@@ -7,3 +7,4 @@ hototo.jp のホームページ（静的サイト）。Claude から更新して
 - `build/build.php` … テーマから `index.html` などを書き出す。`php build/build.php`
 - `lab/` … 牧丘再生ラボ
 - `data/note.json` … note.com の記事一覧（あればトップの WORDS に出る）
+- `build/seo.php` … 検索対策（正式URL・SNS用情報・構造化データ・サイトマップ）。主要ページのタイトルと説明は `build/build.php` の `$SEO`
