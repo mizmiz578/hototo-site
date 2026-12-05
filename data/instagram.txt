@@ -1,3 +1,4 @@
 # 水上篤のインスタの動画・投稿を、トップと「見学・再生ラボ」に並べるためのリスト
 # 1行に1つ、リール・投稿のURL（https://www.instagram.com/reel/… や /p/…）を書く。上から順に表示（最大6つ）
 # 行の先頭に # をつけると表示しない
+https://www.instagram.com/reel/DcCSnD8Tzl9/
