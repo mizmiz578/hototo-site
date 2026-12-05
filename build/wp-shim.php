@@ -65,7 +65,7 @@ function hototo_ig_urls($max = 6) {
     $f = dirname(__DIR__) . '/data/instagram.txt';
     if (!is_file($f)) return [];
     $u = array_filter(array_map('trim', file($f)), fn($l) => preg_match('#^https://(www\.)?instagram\.com/(p|reel|reels|tv)/[\w-]+#', $l));
-    return array_slice(array_values(array_map(fn($l) => preg_replace('#[?].*$#', '', rtrim($l, '/')) . '/', $u)), 0, $max);
+    return array_slice(array_values(array_map(fn($l) => rtrim(preg_replace('#[?\#].*$#', '', $l), '/') . '/', $u)), 0, $max);
 }
 function hototo_ig_embeds($urls) {
     $h = '';
