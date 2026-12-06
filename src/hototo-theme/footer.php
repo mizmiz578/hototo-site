@@ -125,6 +125,8 @@
         <ul>
           <li><a href="<?php echo esc_url( home_url( '/' ) ); ?>">トップ</a></li>
           <li><a href="<?php echo esc_url( home_url( '/hototo/' ) ); ?>">hototoについて</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/mizukami/' ) ); ?>">代表 水上篤</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/faq/' ) ); ?>">よくある質問</a></li>
           <li><a href="<?php echo esc_url( home_url( '/#manifesto' ) ); ?>">マニフェスト</a></li>
           <li><a href="<?php echo esc_url( home_url( '/#realism' ) ); ?>">6つの原則</a></li>
           <li><a href="<?php echo esc_url( home_url( '/#voice' ) ); ?>">代表メッセージ</a></li>

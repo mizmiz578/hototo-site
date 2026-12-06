@@ -91,6 +91,15 @@ foreach ($WP['posts'] as $p) {
 // キャリアマップ（WordPress にはないページ）
 render('page-career.php', '/career/', 'ホトトで学べること｜20代のキャリアマップ（山梨の農業・食・建築・仕組みづくり）｜hototo', '山梨の株式会社hototo（ホトト）で働いて身につくこと（農業・食と加工・お店の運営・建築と修理・仕組みづくり・小さな経営）と、20代からの将来マップ。社員として事業をつくる、業務委託で独立、提携して自分の事業、地元で独立。', 'page');
 
+// 水上篤のプロフィール
+render('page-mizukami.php', '/mizukami/', '水上篤（みずかみあつし）プロフィール｜hototo代表・山梨県立大学 客員教授・『農FIRE』著者', '水上篤のプロフィール。1978年山梨県山梨市生まれ。株式会社hototo代表取締役、山梨県立大学 メイカーズ学科 客員教授、著書『農FIRE』。C+A、Rafael Viñoly Architects（NY）を経て帰郷。講演・取材のご依頼、メディア向けプロフィール。', 'page', [], [seo_person()]);
+
+// よくある質問
+$faq = include "$THEME_DIR/inc/faq-data.php";
+$faq_ld = ['@type' => 'FAQPage', 'mainEntity' => []];
+foreach ($faq as $items) foreach ($items as [$q, $a]) $faq_ld['mainEntity'][] = ['@type' => 'Question', 'name' => $q, 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $a]];
+render('page-faq.php', '/faq/', 'よくある質問｜hototo（ホトト）採用・見学・講演について', '株式会社hototo（ホトト）によくある質問。未経験でも働けるか、給与と働き方、研修生の寮、独立、見学の料金と申し込み、会社・団体の見学、講演の依頼について。', 'page', [], [$faq_ld]);
+
 // 見つからないページ（GitHub Pages は 404.html を出す）
 render('page.php', '/404/', 'ページが見つかりません｜hototo（ホトト）', 'お探しのページは見つかりませんでした。', 'page',
   [['id' => 0, 'title' => 'ページが見つかりませんでした', 'path' => '/404/', 'date' => '', 'excerpt' => '', 'thumb' => '', 'cats' => [], 'tags' => [], 'parent' => 0,

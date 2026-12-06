@@ -57,7 +57,7 @@ $map = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode( '山�
     <div class="rc-big" aria-hidden="true">03</div>
     <div class="rc-label"><b>03</b> &nbsp; REPRESENTATIVE</div>
     <h2 class="rc-h2">代表プロフィール</h2>
-    <p class="co-note">メディアの方は、こちらのプロフィールをお使いください。</p>
+    <p class="co-note">メディアの方向けのプロフィール（コピーして使えます）は、<a href="<?php echo esc_url( home_url( '/mizukami/' ) ); ?>">水上篤のページ</a>にあります。</p>
     <div class="co-rep">
       <figure><img src="<?php echo esc_url( $img . '/2022/07/DSC8333-1024x683.jpg' ); ?>" alt="代表 水上篤" loading="lazy"></figure>
       <div class="co-rep-body">
