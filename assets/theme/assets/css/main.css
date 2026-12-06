@@ -3362,3 +3362,8 @@ nav .nav-lang::after { content: none !important; }
 .tr-why-grid h3 { font-family: var(--jp-serif); font-size: 20px; line-height: 1.5; margin: 14px 0 12px; }
 .tr-why-grid p { color: var(--ink-soft); font-size: 14px; line-height: 2; margin: 0; }
 @media (max-width: 900px) { .tr-why-grid { grid-template-columns: 1fr; } }
+
+.tr-motto { font-family: var(--jp-serif); font-size: clamp(20px, 2.4vw, 30px); color: var(--shu); margin: 28px 0 16px; }
+.tr-kw { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; max-width: 980px; }
+.tr-kw li { font-size: 12px; font-family: var(--mono); letter-spacing: .04em; color: var(--ink-soft); background: var(--paper-soft); border: 1px solid var(--line); border-radius: 4px; padding: 5px 10px; }
+.tr-kw li::before { content: '#'; color: var(--shu); margin-right: 2px; }

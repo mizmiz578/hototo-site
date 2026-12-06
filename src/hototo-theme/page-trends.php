@@ -5,19 +5,19 @@
 get_header();
 $img = home_url( '/wp-content/uploads' );
 $trends = array(
-	array( 'REPAIR', '修理する権利・循環型経済', 'Right to Repair / Circular Economy',
+	array( 'REPAIR', '修理する権利・循環型経済', 'Right to Repair ／ サーキュラーエコノミー',
 		'「買い替える」から「直して長く使う」へ。EUは2024年に修理する権利の指令を採択し、修理しやすいものづくりを求め始めました。',
 		'捨てられた機械を直す。古い家を再生する。余った作物を加工して商品にする。ホトトの事業は、まず「まだ使えるのに捨てられたもの」から始まります。代表の水上は、山梨大学大学院で小さな水インフラの「直しやすさ」も研究しています。' ),
-	array( 'LOCAL MAKING', '分散型・ローカルなものづくり', 'Fab City / Maker Movement',
+	array( 'LOCAL MAKING', '分散型・ローカルなものづくり', 'Fab City ／ メイカームーブメント',
 		'大きな工場や都市に集めるのではなく、地域で必要なものを地域でつくる。バルセロナから始まった「Fab City」など、ものづくりの力を地域に取り戻す動きが世界に広がっています。',
 		'ロボットアームと山梨の木材で、伝統の工法による建築や家具をつくる構想。加工場や店の設備も、自分たちで直し、つくります。水上は山梨県立大学 メイカーズ学科の客員教授として、この考え方を学生にも伝えています。' ),
-	array( 'SATOYAMA', '再生型の農業と里山', 'Regenerative Agriculture / SATOYAMA',
+	array( 'SATOYAMA', '再生型農業と里山', 'Regenerative ／ SATOYAMA',
 		'自然から奪うだけでなく、土地と地域を回復させながら営む農業へ。日本の「里山」は、2010年のCOP10（名古屋）から「SATOYAMAイニシアティブ」として国際的に知られる言葉になりました。',
 		'屋根のソーラーに加え、ぶどうの剪定枝や余った天ぷら油を燃やすストーブの自作にも取り組んでいます。人が使い続けることで保たれる中山間地域の風景を、農業と暮らしの両方から守ります。' ),
-	array( 'SMALL & FREE', '小さく稼いで、自由に生きる', 'FIRE / Post-growth',
+	array( 'SMALL & FREE', '小さく稼いで自由に生きる', 'FIRE ／ ポストグロース',
 		'早期リタイアを目指すFIREは、いま「Barista FIRE」「Slow FIRE」のように、小さな収入を組み合わせて自由に生きる形へ広がっています。成長だけを追わない「ポスト成長」の考え方も注目されています。',
 		'著書『資金300万円で農FIRE』は、これを日本の農業と地方で実践する方法をまとめた一冊です。大きな資本がなくても、土地と技術と仕組みがあれば、暮らしは立てられます。' ),
-	array( 'POLYWORK', '一人が何役もこなす働き方', 'Polywork / Portfolio Career',
+	array( 'POLYWORK', '一人が何役もこなす働き方', 'ポリワーク ／ ポートフォリオキャリア',
 		'一つの会社、一つの職種に縛られず、いくつもの仕事を組み合わせる働き方が、世界の若い世代に広がっています。',
 		'畑に出て、木を削り、店に立ち、AIで仕組みを書く。ホトトではこれを「現代の百姓」と呼んでいます。手を動かす人と仕組みを書く人が同じ、という点で、もう一歩先を目指しています。' ),
 );
@@ -30,6 +30,14 @@ $trends = array(
     <div class="rc-eyebrow"><span class="dot"></span>GLOBAL CONTEXT · 世界の流れの中のホトト</div>
     <h1 class="co-h1">世界の最先端を、<br><span class="shu">日本式に</span>、<br>山梨で実証する。</h1>
     <p class="co-lead">直して長く使う。地域でつくる。小さく稼いで、自由に生きる。いま世界の最先端で起きている5つの流れを、ホトトは山梨の中山間地域で、日本のやり方で、実際に動かして確かめています。机の上の構想ではなく、畑と加工場とお店と建築の現場で、毎日続けている実証実験です。</p>
+    <div class="tr-motto">「直す・地域でつくる・小さく自由に生きる」</div>
+    <ul class="tr-kw">
+      <li>修理する権利</li><li>Right to Repair</li><li>循環型経済</li><li>サーキュラーエコノミー</li>
+      <li>分散型ものづくり</li><li>ローカルなものづくり</li><li>Fab City</li><li>メイカームーブメント</li>
+      <li>再生型農業</li><li>Regenerative</li><li>里山</li><li>SATOYAMA</li>
+      <li>小さく稼いで自由に生きる</li><li>FIRE</li><li>ポストグロース</li>
+      <li>一人が何役もこなす働き方</li><li>ポリワーク</li><li>ポートフォリオキャリア</li>
+    </ul>
     <div class="tr-index">
       <?php foreach ( $trends as $i => $t ) : ?><a href="#t<?php echo $i + 1; ?>"><b><?php echo sprintf( '%02d', $i + 1 ); ?></b><?php echo esc_html( $t[1] ); ?></a><?php endforeach; ?>
     </div>

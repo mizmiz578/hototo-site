@@ -95,7 +95,7 @@ render('page-career.php', '/career/', 'ホトトで学べること｜20代のキ
 render('page-mizukami.php', '/mizukami/', '水上篤（みずかみあつし）プロフィール｜hototo代表・山梨県立大学 客員教授・『農FIRE』著者', '水上篤のプロフィール。1978年山梨県山梨市生まれ。株式会社hototo代表取締役、山梨県立大学 メイカーズ学科 客員教授、著書『農FIRE』。C+A、Rafael Viñoly Architects（NY）を経て帰郷。講演・取材のご依頼、メディア向けプロフィール。', 'page', [], [seo_person()]);
 
 // 世界の流れの中のホトト
-render('page-trends.php', '/trends/', '世界の最先端を、日本式に山梨で実証する｜世界の流れの中のホトト｜修理する権利・ローカルなものづくり・里山・農FIRE・現代の百姓｜hototo', '山梨の株式会社hototo（ホトト）と代表 水上篤の取り組みを、修理する権利と循環型経済、Fab Cityなどローカルなものづくり、再生型農業と里山、小さく稼いで自由に生きるFIRE、ポリワークという5つの世界的な流れから紹介します。', 'page', [], [seo_person()]);
+render('page-trends.php', '/trends/', '世界の最先端を、日本式に山梨で実証する｜世界の流れの中のホトト｜修理する権利・ローカルなものづくり・里山・農FIRE・現代の百姓｜hototo', '直す・地域でつくる・小さく自由に生きる。修理する権利（Right to Repair）・サーキュラーエコノミー、分散型・ローカルなものづくり（Fab City／メイカームーブメント）、再生型農業と里山（Regenerative／SATOYAMA）、FIRE・ポストグロース、ポリワーク・ポートフォリオキャリア。世界の最先端の流れを、山梨のhototo（ホトト）と水上篤が日本式に実証しています。', 'page', [], [seo_person()]);
 
 // 英語の紹介ページ
 $GLOBALS['LANG'] = 'en';
