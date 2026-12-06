@@ -71,11 +71,12 @@ $long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋�
 
 <section class="rc-sec">
   <div class="rc mz-book">
-    <div class="mz-book-cover" aria-hidden="true"><span>農</span><span>FIRE</span><small>水上 篤 ／ かんき出版</small></div>
+    <a class="mz-book-img" href="https://amzn.asia/d/8S5gcBj" target="_blank" rel="noopener"><img src="<?php echo esc_url( $img . '/book/nofire-cover.jpg' ); ?>" alt="水上篤『資金300万円で農FIRE』（かんき出版）の表紙" loading="lazy"></a>
     <div>
       <div class="rc-label"><b>03</b> &nbsp; BOOK</div>
-      <h2 class="rc-h2">『<span class="shu">農FIRE</span>』</h2>
-      <p class="mz-p">大きな資本がなくても、土地と技術と仕組みがあれば、暮らしは立てられる。会社に人生を預けずに、小さく稼いで自由に生きるための考え方と実践をまとめた一冊です。</p>
+      <h2 class="rc-h2">『資金300万円で<span class="shu">農FIRE</span>』</h2>
+      <p class="mz-p">「農業」で、経済的にも精神的にも自由な生活を手に入れる。ニューヨークで得られなかった幸せを、日本の地方で見つけた著者が、資金300万円から始める「農FIRE」の考え方と実践をまとめた一冊です（かんき出版）。</p>
+      <ul class="mz-points"><li>いきなり移住しない</li><li>住む前に住民と仲良くなる</li><li>都心部から120分以内で</li></ul>
       <p class="mz-p">1日見学に参加した方には、この本に書ききれなかったことと、すぐに現場で使えるノウハウをまとめた冊子『とらのまき』をお渡ししています。</p>
       <div class="pol-links"><a class="mz-btn" href="https://amzn.asia/d/8S5gcBj" target="_blank" rel="noopener">Amazonで見る ↗</a><a class="mz-btn mz-btn--line" href="<?php echo esc_url( home_url( '/lab/' ) ); ?>">見学・再生ラボへ →</a></div>
     </div>
