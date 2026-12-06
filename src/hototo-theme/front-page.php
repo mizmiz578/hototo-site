@@ -74,10 +74,11 @@ $theme_uri   = get_template_directory_uri();
   <div class="container">
     <span class="mq-mark">"</span>
     <p class="mq-text reveal">
-      ローカルに、<strong>正解はない。</strong><br>
-      その土地に<span class="shu">アジャストする</span>しかない。<br>
-      だから私たちは、教育もエネルギーも機械も、<br>
-      <span class="shu">ローカルで、自分たちの手でつくる。</span>
+      <span class="mq-l">ローカルに、<strong>正解はない。</strong></span>
+      <span class="mq-l">その土地に、<span class="shu">アジャストする</span>しかない。</span>
+      <span class="mq-l mq-gap">だから私たちは、</span>
+      <span class="mq-l">教育も、エネルギーも、機械も、</span>
+      <span class="mq-l"><span class="shu">ローカルで、自分たちの手でつくる。</span></span>
     </p>
     <div class="mq-meta">
       <div class="author">

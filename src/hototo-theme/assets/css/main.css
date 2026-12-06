@@ -3090,3 +3090,8 @@ a.rc-card:hover h3 { color: var(--shu); }
 .policy .rc-grid { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 1000px) { .policy .rc-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .policy .rc-grid { grid-template-columns: 1fr; } }
+
+/* トップの言葉：1行ずつ区切って、途中で変に折り返さないように */
+.mq-text .mq-l { display: block; }
+.mq-text .mq-l.mq-gap { margin-top: .6em; }
+@media (max-width: 700px) { .manifesto-quote .mq-text { font-size: 4.7vw !important; line-height: 1.9 !important; letter-spacing: .02em !important; } }
