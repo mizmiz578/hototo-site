@@ -3377,3 +3377,25 @@ nav .nav-lang::after { content: none !important; }
 .trend-band-in p { font-family: var(--mono); font-size: 12px; color: rgba(244,238,224,.6); letter-spacing: .04em; }
 .trend-band-in .more { display: inline-block; margin-top: 18px; color: var(--shu-soft); font-weight: 700; border-bottom: 1px solid var(--shu-soft); }
 @media (max-width: 900px) { .trend-band { padding: 0 20px 32px; } .trend-band-in { padding: 30px 24px; } }
+
+/* ---- 農FIRE・移住 ---- */
+.nf-book { max-width: 340px; justify-self: center; }
+.nf-ways { grid-template-columns: repeat(5, 1fr); margin-top: 24px; }
+.nf-ways::before, .nf-ways article::before { display: none; }
+.nf-ways .cr-tag { text-decoration: none; }
+.nf-note { margin-top: 28px; color: rgba(244,238,224,.7); font-size: 14px; }
+.nf-note a { color: var(--shu-soft); }
+.nf-for { grid-template-columns: repeat(3, 1fr); }
+.iju .rc-table th { white-space: nowrap; }
+@media (max-width: 1100px) { .nf-ways { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .nf-ways, .nf-for { grid-template-columns: 1fr; } }
+
+.entry-band { padding: 0 48px 56px; }
+.entry-in { max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.entry-in a { display: flex; flex-direction: column; gap: 8px; padding: 26px 28px; border: 1px solid var(--ink); border-radius: 10px; text-decoration: none; color: var(--ink); transition: background .25s, color .25s; }
+.entry-in a:hover { background: var(--shu); border-color: var(--shu); color: var(--paper); }
+.entry-in small { font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: var(--shu); }
+.entry-in a:hover small { color: var(--paper); }
+.entry-in b { font-family: var(--jp-serif); font-size: 21px; }
+.entry-in span { font-size: 13px; opacity: .75; }
+@media (max-width: 900px) { .entry-band { padding: 0 20px 40px; } .entry-in { grid-template-columns: 1fr; } }

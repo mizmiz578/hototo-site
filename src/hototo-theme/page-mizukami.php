@@ -81,7 +81,7 @@ $long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋�
       <p class="mz-p">「農業」で、経済的にも精神的にも自由な生活を手に入れる。ニューヨークで得られなかった幸せを、日本の地方で見つけた著者が、資金300万円から始める「農FIRE」の考え方と実践をまとめた一冊です（かんき出版）。</p>
       <ul class="mz-points"><li>いきなり移住しない</li><li>住む前に住民と仲良くなる</li><li>都心部から120分以内で</li></ul>
       <p class="mz-p">1日見学に参加した方には、この本に書ききれなかったことと、すぐに現場で使えるノウハウをまとめた冊子『とらのまき』をお渡ししています。</p>
-      <div class="pol-links"><a class="mz-btn" href="https://amzn.asia/d/8S5gcBj" target="_blank" rel="noopener">Amazonで見る ↗</a><a class="mz-btn mz-btn--line" href="<?php echo esc_url( home_url( '/lab/' ) ); ?>">見学・再生ラボへ →</a></div>
+      <div class="pol-links"><a class="mz-btn" href="https://amzn.asia/d/8S5gcBj" target="_blank" rel="noopener">Amazonで見る ↗</a><a class="mz-btn mz-btn--line" href="<?php echo esc_url( home_url( '/nofire/' ) ); ?>">農FIREを現場で学ぶ →</a></div>
     </div>
   </div>
 </section>

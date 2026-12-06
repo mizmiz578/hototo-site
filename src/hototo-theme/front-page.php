@@ -205,6 +205,15 @@ $theme_uri   = get_template_directory_uri();
   </a>
 </section>
 
+<!-- 検索から来た人の入口 -->
+<section class="entry-band">
+  <div class="entry-in">
+    <a class="reveal" href="<?php echo esc_url( home_url( '/iju/' ) ); ?>"><small>WORK</small><b>農業の仕事を探している</b><span>未経験から研修・正社員・独立へ →</span></a>
+    <a class="reveal" href="<?php echo esc_url( home_url( '/iju/' ) ); ?>"><small>LIVE</small><b>田舎に住みたい・人生を変えたい</b><span>山梨で働く・暮らす →</span></a>
+    <a class="reveal" href="<?php echo esc_url( home_url( '/nofire/' ) ); ?>"><small>LEARN</small><b>農FIREを学びたい</b><span>著者 水上篤の現場で見学・実践 →</span></a>
+  </div>
+</section>
+
 <!-- LOCAL REALISM (6つの原則) -->
 <section class="realism" id="realism">
   <div class="realism-head">

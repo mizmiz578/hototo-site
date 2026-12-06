@@ -214,7 +214,7 @@ $img = home_url( '/wp-content/uploads' );
       <div><b>STEP 3</b>採用・勤務スタート</div>
     </div>
     <a class="mail" href="https://docs.google.com/forms/d/e/1FAIpQLSe-W__gsaexuEsI-TjDfUqh_u8_tYnDZMDk1u2SlwhgaJy3w/viewform" target="_blank" rel="noopener">応募フォームへ進む →</a>
-    <p class="sub">ここで何が身につき、どんな将来につながるのかは <a href="<?php echo esc_url( home_url( '/career/' ) ); ?>">ホトトで学べること（キャリアマップ）</a> へ。<br>農業を学びたい方は <a href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>">研修生・インターン募集</a> もご覧ください。</p>
+    <p class="sub">ここで何が身につき、どんな将来につながるのかは <a href="<?php echo esc_url( home_url( '/career/' ) ); ?>">ホトトで学べること（キャリアマップ）</a>、移住や田舎暮らしについては <a href="<?php echo esc_url( home_url( '/iju/' ) ); ?>">山梨で働く・暮らす</a> へ。<br>農業を学びたい方は <a href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>">研修生・インターン募集</a> もご覧ください。</p>
   </div>
 </section>
 

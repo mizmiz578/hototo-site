@@ -151,7 +151,7 @@ $img = home_url( '/wp-content/uploads' );
     <div class="pol-links">
       <a class="mail" href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>">研修生・インターン →</a>
       <a class="mail" href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>">アルバイト・正社員 →</a>
-      <a class="mail" href="<?php echo esc_url( home_url( '/lab/' ) ); ?>">まずは見学 →</a>
+      <a class="mail" href="<?php echo esc_url( home_url( '/iju/' ) ); ?>">山梨で働く・暮らす →</a>
     </div>
   </div>
 </section>
