@@ -3154,3 +3154,52 @@ h1, h2, h3, .h-display, .rc-h1, .rc-h2, .rc-vh, .mq-text, .rc-quote blockquote p
   .cr-steps li { padding: 0 0 0 26px; }
   .cr-steps li::before { left: -11px; top: 2px; }
 }
+
+/* ---- 会社情報 ---- */
+.co-hero { padding: 170px 0 70px; position: relative; overflow: hidden; }
+.co-hero::after { content: "COMPANY"; position: absolute; right: -2vw; bottom: -3vw; font-family: var(--serif); font-size: clamp(120px, 18vw, 280px); line-height: .8; color: transparent; -webkit-text-stroke: 1px rgba(28,24,21,.08); pointer-events: none; }
+.co-h1 { font-family: var(--jp-serif); font-size: clamp(36px, 5.4vw, 76px); line-height: 1.25; margin: 22px 0 24px; }
+.co-h1 .shu { color: var(--shu); }
+.co-lead { max-width: 640px; color: var(--ink-soft); font-size: 17px; }
+.co-grid { display: grid; grid-template-columns: 1fr 2.2fr; gap: 56px; align-items: start; }
+.co-dl { margin: 0; border-top: 2px solid var(--ink); }
+.co-dl > div { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 22px 4px; border-bottom: 1px solid var(--line); transition: background .25s ease; }
+.co-dl > div:hover { background: var(--paper-soft); }
+.co-dl dt { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; color: var(--shu); padding-top: 4px; line-height: 1.6; }
+.co-dl dd { margin: 0; font-size: 16px; line-height: 1.8; }
+.co-dl a { color: var(--ink); }
+.co-mono { font-family: var(--mono); letter-spacing: .06em; }
+.co-map { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--shu) !important; }
+.co-places { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: rgba(244,238,224,.14); border: 1px solid rgba(244,238,224,.14); margin-top: 40px; }
+.co-places > div { background: var(--ink); padding: 30px 26px; display: flex; flex-direction: column; gap: 12px; }
+.co-places .rc-tag { align-self: flex-start; }
+.co-places h3 { font-family: var(--jp-serif); font-size: 20px; color: var(--paper); }
+.co-places p { font-size: 14px; color: rgba(244,238,224,.7); }
+.co-note { color: var(--ink-soft); font-size: 14px; margin: -10px 0 36px; }
+.co-rep { display: grid; grid-template-columns: .9fr 1.3fr; gap: 56px; align-items: start; }
+.co-rep img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; }
+.co-name { font-family: var(--jp-serif); font-size: 40px; line-height: 1.2; margin-bottom: 18px; }
+.co-name small { display: block; font-family: var(--jp-sans); font-size: 13px; color: var(--ink-soft); margin-top: 8px; letter-spacing: .08em; }
+.co-roles { list-style: none; margin: 0 0 26px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.co-roles li { border: 1px solid var(--ink); border-radius: 999px; padding: 6px 14px; font-size: 13px; }
+.co-roles li:first-child { background: var(--ink); color: var(--paper); }
+.co-rep-body p { color: var(--ink-soft); font-size: 15px; line-height: 2; margin: 0 0 16px; }
+.co-fields { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 64px; }
+.co-fields > div { background: var(--paper); padding: 26px 24px; display: flex; flex-direction: column; gap: 8px; }
+.co-fields b { font-family: var(--jp-serif); font-size: 18px; }
+.co-fields b::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--shu); margin-right: 10px; vertical-align: middle; }
+.co-fields span { font-size: 14px; color: var(--ink-soft); }
+.co-vision { margin: 72px 0 0; padding: 48px 0 0; border-top: 1px solid var(--line); }
+.co-vision p { font-family: var(--jp-serif); font-size: clamp(26px, 3.2vw, 44px); line-height: 1.5; margin: 0 0 20px; }
+.co-vision .shu { color: var(--shu); }
+.co-vision footer { max-width: 760px; color: var(--ink-soft); font-size: 15px; background: none; padding: 0; }
+@media (max-width: 900px) {
+  .co-grid, .co-rep { grid-template-columns: 1fr; gap: 32px; }
+  .co-fields { grid-template-columns: 1fr 1fr; }
+  .co-dl > div { grid-template-columns: 1fr; gap: 4px; }
+  .co-hero { padding: 130px 0 40px; }
+}
+@media (max-width: 560px) { .co-fields { grid-template-columns: 1fr; } }
+.co-places { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 1100px) { .co-places { grid-template-columns: repeat(2, 1fr); } .co-places > div:first-child { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .co-places { grid-template-columns: 1fr; } }

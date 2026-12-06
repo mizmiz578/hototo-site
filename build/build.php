@@ -69,7 +69,7 @@ foreach ($WP['pages'] as $p) {
         continue;
     }
     // 新しくデザインし直したページは専用テンプレートを使う
-    $custom = ['/アルバイト・正社員募集/' => 'page-recruit.php', '/研修生・インターン募集/' => 'page-intern.php', '/経営方針-2/' => 'page-policy.php'];
+    $custom = ['/アルバイト・正社員募集/' => 'page-recruit.php', '/研修生・インターン募集/' => 'page-intern.php', '/経営方針-2/' => 'page-policy.php', '/会社情報/' => 'page-company.php'];
     if (isset($custom[$p['path']])) { [$t, $d, $ld] = $SEO[$p['path']]; render($custom[$p['path']], $p['path'], $t, $d, 'page', [], $ld, $p['path'] === '/研修生・インターン募集/' ? '/wp-content/uploads/2021/05/img_8328-768x1024.jpg' : ''); continue; }
     if (trim($p['content']) === '') continue;
     if ($p['path'] === '/お問い合わせ・アクセス/') {
