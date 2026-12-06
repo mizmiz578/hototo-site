@@ -447,7 +447,7 @@ $theme_uri   = get_template_directory_uri();
     <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/lab/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2022/06/286759843_10224150157040125_8916737148559761288_n-485x323.jpg" alt="BASHIKA村に集まった人たち"><div class="body"><div class="tag">— GATHER</div><h4>BASHIKA Day</h4><div class="where">プロカメラマン撮影付きの一日</div></div></a>
     <a class="ws-card reveal" href="https://budou-nashi.com/" target="_blank" rel="noopener"><img src="https://hototo.jp/wp-content/uploads/2021/05/img_8328-scaled.jpg" alt="ツチと実のぶどう棚"><div class="body"><div class="tag">— FIELD CRAFT</div><h4>ぶどう狩り農園</h4><div class="where">畑の現場をひらく</div></div></a>
     <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2019/05/satuma002.jpg" alt="畑での作業"><div class="body"><div class="tag">— SEASON</div><h4>季節のバイト</h4><div class="where">短期で土に触れる</div></div></a>
-    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2022/07/294131015_411025811058069_7235639710901027327_n-485x364.jpg" alt="講演・ワークショップの様子"><div class="body"><div class="tag">— TEACH</div><h4>講演・ワークショップ</h4><div class="where">高校・大学・地域へ</div></div></a>
+    <a class="ws-card reveal" href="<?php echo esc_url( home_url( '/lab/#lecture' ) ); ?>"><img src="https://hototo.jp/wp-content/uploads/2022/07/294131015_411025811058069_7235639710901027327_n-485x364.jpg" alt="講演・ワークショップの様子"><div class="body"><div class="tag">— TEACH</div><h4>講演・ワークショップ</h4><div class="where">高校・大学・地域へ</div></div></a>
   </div>
 </section>
 
@@ -609,7 +609,7 @@ $theme_uri   = get_template_directory_uri();
       <a href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>" class="path"><div class="path-info"><div class="ttl">研修生・インターン</div><div class="desc">Trainee &amp; internship — learn by doing</div></div><div class="path-arr">↗</div></a>
       <a href="<?php echo esc_url( home_url( '/lab/' ) ); ?>" class="path"><div class="path-info"><div class="ttl">セルフビルド・ものづくり参加</div><div class="desc">Join us at the building site</div></div><div class="path-arr">↗</div></a>
       <a href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>" class="path"><div class="path-info"><div class="ttl">パートナーシップ・連携</div><div class="desc">Partner with us — projects &amp; advisory</div></div><div class="path-arr">↗</div></a>
-      <a href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>" class="path"><div class="path-info"><div class="ttl">講演・取材のご依頼</div><div class="desc">Talks, interviews, media</div></div><div class="path-arr">↗</div></a>
+      <a href="<?php echo esc_url( home_url( '/lab/#lecture' ) ); ?>" class="path"><div class="path-info"><div class="ttl">講演・取材のご依頼</div><div class="desc">Talks, interviews, media</div></div><div class="path-arr">↗</div></a>
     </div>
   </div>
 </section>

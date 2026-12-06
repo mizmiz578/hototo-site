@@ -33,6 +33,7 @@ function seo_person() {
     return [
         '@type' => 'Person', '@id' => SITE . '/#mizukami', 'name' => '水上篤', 'alternateName' => 'みずかみ あつし',
         'jobTitle' => '株式会社hototo 代表取締役',
+        'knowsAbout' => ['中山間地域', '農業', '6次産業', '教育', '子育て', '古民家再生', '地域づくり'],
         'affiliation' => ['@type' => 'CollegeOrUniversity', 'name' => '山梨県立大学', 'url' => 'https://makers.yamanashi-ken.ac.jp/'],
         'description' => '山梨県山梨市出身。C+A、Rafael Viñoly Architects（ニューヨーク）を経て帰郷。山梨県立大学 メイカーズ学科 客員教授。著書『農FIRE』（かんき出版）。',
         'sameAs' => ['https://note.com/hototomizukami', 'https://www.instagram.com/atsushi_mizukami_hototo/'],
