@@ -3095,3 +3095,10 @@ a.rc-card:hover h3 { color: var(--shu); }
 .mq-text .mq-l { display: block; }
 .mq-text .mq-l.mq-gap { margin-top: .6em; }
 @media (max-width: 700px) { .manifesto-quote .mq-text { font-size: 4.7vw !important; line-height: 1.9 !important; letter-spacing: .02em !important; } }
+
+/* 見出しの1行を途中で折り返さない（はみ出す幅なら文字を小さく） */
+.h-display .ln { display: block; white-space: nowrap; }
+.realism-head .h-display { font-size: clamp(26px, 3.4vw, 52px) !important; }
+@media (max-width: 700px) { .realism-head .h-display { font-size: 7.4vw !important; } }
+/* 日本語の見出しは、文節の切れ目で折り返す（Chrome・Edge） */
+h1, h2, h3, .h-display, .rc-h1, .rc-h2, .rc-vh, .mq-text, .rc-quote blockquote p { word-break: auto-phrase; text-wrap: balance; }

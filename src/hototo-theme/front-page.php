@@ -201,8 +201,8 @@ $theme_uri   = get_template_directory_uri();
     <div class="reveal">
       <div class="label"><span class="num">03</span> &nbsp; LOCAL REALISM</div>
       <h2 class="h-display">
-        私たちのローカルは、<br>
-        <span class="shu">リアル</span>でできている。
+        <span class="ln">私たちのローカルは、</span>
+        <span class="ln"><span class="shu">リアル</span>でできている。</span>
         <em>Six principles for adjusting and implementing — not narrating.</em>
       </h2>
     </div>
