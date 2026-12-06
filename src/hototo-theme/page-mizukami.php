@@ -6,7 +6,7 @@ get_header();
 $img  = home_url( '/wp-content/uploads' );
 $notes = function_exists( 'hototo_fetch_note_rss' ) ? hototo_fetch_note_rss( '', 3 ) : array();
 $short = '水上篤（みずかみ・あつし）1978年、山梨県山梨市生まれ。株式会社hototo代表取締役。山梨県立大学 メイカーズ学科 客員教授。C+A、Rafael Viñoly Architects（ニューヨーク）で建築に携わったのち、2010年に山梨へ戻りhototoを設立。著書『農FIRE』（かんき出版）。';
-$long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋」、加工場、古民家再生、ロボットアームによる木材加工まで、農業・食・建築・教育・テクノロジーを横断し、捨てられたものを直して地域で動く仕組みに変える「風土をデザインする事業家」。長野県・山梨県・茨城県の県庁、全国中山間地域協議会などで講演。';
+$long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋」、加工場、古民家再生、ロボットアームによる木材加工まで、農業・食・建築・教育・テクノロジーを横断し、捨てられたものを直して地域で動く仕組みに変える「風土をデザインする事業家」。奈良県・山梨県・茨城県の県庁、全国中山間地域協議会などで講演。';
 ?>
 
 <main class="mizukami">
@@ -107,7 +107,7 @@ $long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋�
       </div>
       <div>
         <h3>これまでの主な講演先</h3>
-        <ul class="mz-list"><li>長野県庁</li><li>山梨県庁</li><li>茨城県庁</li><li>全国中山間地域協議会</li><li>ほか、自治体・大学・高校・企業など</li></ul>
+        <ul class="mz-list"><li>奈良県庁</li><li>山梨県庁</li><li>茨城県庁</li><li>全国中山間地域協議会</li><li>ほか、自治体・大学・高校・企業など</li></ul>
         <a class="mz-btn" href="<?php echo esc_url( home_url( '/lab/#lecture' ) ); ?>">講演を依頼する →</a>
       </div>
     </div>

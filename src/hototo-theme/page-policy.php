@@ -120,7 +120,7 @@ $img = home_url( '/wp-content/uploads' );
       </a>
       <a class="rc-card" href="<?php echo esc_url( home_url( '/lab/#lecture' ) ); ?>">
         <img src="<?php echo esc_url( $img . '/2019/05/hototo001-752.jpg' ); ?>" alt="講演する水上篤" loading="lazy">
-        <div class="in"><span class="rc-tag">LEARN</span><h3>教育・講演 →</h3><p>山梨県立大学 メイカーズ学科 客員教授。長野県・山梨県・茨城県の県庁や全国中山間地域協議会などで、これからの地域と農業を話してきました。</p></div>
+        <div class="in"><span class="rc-tag">LEARN</span><h3>教育・講演 →</h3><p>山梨県立大学 メイカーズ学科 客員教授。奈良県・山梨県・茨城県の県庁や全国中山間地域協議会などで、これからの地域と農業を話してきました。</p></div>
       </a>
       <a class="rc-card" href="https://www.syunou.com/" target="_blank" rel="noopener">
         <img src="<?php echo esc_url( $img . '/2019/05/hototo001-970.jpg' ); ?>" alt="スクールの修了式" loading="lazy">
