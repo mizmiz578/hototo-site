@@ -188,7 +188,7 @@ $theme_uri   = get_template_directory_uri();
     </div>
     <div class="make-cell">
       <div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 6L4 12L16 18L28 12L16 6Z"/><path d="M8 14V20L16 24L24 20V14"/></svg></div>
-      <div class="num"><?php echo esc_html( hototo_option( 'hototo_make_taught_num', '1,000' ) ); ?><small><?php echo esc_html( hototo_option( 'hototo_make_taught_unit', '+ 人' ) ); ?></small></div>
+      <div class="num"><?php echo esc_html( hototo_option( 'hototo_make_taught_num', '800' ) ); ?><small><?php echo esc_html( hototo_option( 'hototo_make_taught_unit', '人' ) ); ?></small></div>
       <div class="ttl">育てた人材</div>
       <div class="desc">大学・スクール・現場で、土に触れる経験を渡したローカル人材。</div>
     </div>

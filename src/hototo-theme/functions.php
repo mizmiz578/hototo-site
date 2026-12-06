@@ -153,7 +153,7 @@ function hototo_customize_register( $wp_customize ) {
         'grapes' => array( 'label' => 'ぶどう園に来る人',     'default' => '2',     'unit' => '万人 / 年' ),
         'builds' => array( 'label' => 'セルフビルド建物', 'default' => '12',    'unit' => '棟' ),
         'shops'  => array( 'label' => '直営店舗数',       'default' => '4',     'unit' => '店舗' ),
-        'taught' => array( 'label' => '育てた人材数',     'default' => '1,000', 'unit' => '+ 人' ),
+        'taught' => array( 'label' => '育てた人材数',     'default' => '800', 'unit' => '人' ),
     );
     foreach ( $make_fields as $key => $f ) {
         $wp_customize->add_setting( "hototo_make_{$key}_num", array(
