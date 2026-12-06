@@ -41,6 +41,7 @@
   </div>
 
   <div class="nav-side">
+    <?php if ( ( $GLOBALS['LANG'] ?? 'ja' ) === 'en' ) : ?><a class="nav-lang" href="<?php echo esc_url( home_url( '/' ) ); ?>" lang="ja">日本語</a><?php else : ?><a class="nav-lang" href="<?php echo esc_url( home_url( '/en/' ) ); ?>" lang="en">EN</a><?php endif; ?>
     <a href="<?php echo esc_url( home_url( '/お問い合わせ・アクセス/' ) ); ?>" class="nav-contact"><span>お問い合わせ</span><i aria-hidden="true">→</i></a>
     <button class="nav-burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav-sheet"><span></span><span></span></button>
   </div>

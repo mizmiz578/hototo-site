@@ -16,7 +16,7 @@ function get_template_directory_uri() { return $GLOBALS['HB'] . '/assets/theme';
 function get_stylesheet_uri() { return $GLOBALS['HB'] . '/assets/theme/style.css'; }
 function get_template_directory() { return $GLOBALS['THEME_DIR']; }
 function get_theme_mod($k, $d = '') { return $d; }
-function language_attributes() { echo 'lang="ja"'; }
+function language_attributes() { echo 'lang="' . ($GLOBALS['LANG'] ?? 'ja') . '"'; }
 function bloginfo($k = '') { echo $k === 'charset' ? 'UTF-8' : 'hototo'; }
 function body_class() { echo 'class="' . esc_attr($GLOBALS['BODY_CLASS'] ?? '') . '"'; }
 function wp_body_open() {}

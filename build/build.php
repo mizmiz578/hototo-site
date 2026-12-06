@@ -94,6 +94,11 @@ render('page-career.php', '/career/', 'ホトトで学べること｜20代のキ
 // 水上篤のプロフィール
 render('page-mizukami.php', '/mizukami/', '水上篤（みずかみあつし）プロフィール｜hototo代表・山梨県立大学 客員教授・『農FIRE』著者', '水上篤のプロフィール。1978年山梨県山梨市生まれ。株式会社hototo代表取締役、山梨県立大学 メイカーズ学科 客員教授、著書『農FIRE』。C+A、Rafael Viñoly Architects（NY）を経て帰郷。講演・取材のご依頼、メディア向けプロフィール。', 'page', [], [seo_person()]);
 
+// 英語の紹介ページ
+$GLOBALS['LANG'] = 'en';
+render('page-en.php', '/en/', 'hototo — Farming, Food and Craft in Yamanashi, Japan | Atsushi Mizukami', 'hototo is a small farming company in Yamanashi, at the foot of Mt. Fuji. Grape picking at Tsuchi to Mi vineyard, hōtō noodles at Kanjukuya near Lake Kawaguchi, restored old Japanese houses, and founder Atsushi Mizukami.', 'page', [], [seo_org(), seo_person()]);
+$GLOBALS['LANG'] = 'ja';
+
 // よくある質問
 $faq = include "$THEME_DIR/inc/faq-data.php";
 $faq_ld = ['@type' => 'FAQPage', 'mainEntity' => []];

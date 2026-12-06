@@ -92,7 +92,7 @@ function seo_head() {
     if (!empty($GLOBALS['NOINDEX'])) $h .= "<meta name=\"robots\" content=\"noindex\">\n";
     else $h .= '<link rel="canonical" href="' . esc_attr($url) . "\">\n";
     foreach (['og:site_name' => SITE_NAME, 'og:type' => $path === '/' ? 'website' : (($GLOBALS['BODY_CLASS'] ?? '') === 'single' ? 'article' : 'website'),
-              'og:title' => $t, 'og:description' => $d, 'og:url' => $url, 'og:image' => $img, 'og:locale' => 'ja_JP'] as $k => $v)
+              'og:title' => $t, 'og:description' => $d, 'og:url' => $url, 'og:image' => $img, 'og:locale' => (($GLOBALS['LANG'] ?? 'ja') === 'en' ? 'en_US' : 'ja_JP')] as $k => $v)
         $h .= '<meta property="' . $k . '" content="' . esc_attr($v) . "\">\n";
     $h .= "<meta name=\"twitter:card\" content=\"summary_large_image\">\n";
     $ld = $GLOBALS['JSONLD'] ?? [];
