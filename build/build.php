@@ -88,6 +88,9 @@ foreach ($WP['posts'] as $p) {
         'author' => ['@id' => SITE . '/#mizukami', '@type' => 'Person', 'name' => '水上篤'], 'publisher' => ['@id' => SITE . '/#org', '@type' => 'Organization', 'name' => '株式会社hototo']]]);
 }
 
+// キャリアマップ（WordPress にはないページ）
+render('page-career.php', '/career/', 'ホトトで学べること｜20代のキャリアマップ（山梨の農業・食・建築・仕組みづくり）｜hototo', '山梨の株式会社hototo（ホトト）で働いて身につくこと（農業・食と加工・お店の運営・建築と修理・仕組みづくり・小さな経営）と、20代からの将来マップ。社員として事業をつくる、業務委託で独立、提携して自分の事業、地元で独立。', 'page');
+
 // 見つからないページ（GitHub Pages は 404.html を出す）
 render('page.php', '/404/', 'ページが見つかりません｜hototo（ホトト）', 'お探しのページは見つかりませんでした。', 'page',
   [['id' => 0, 'title' => 'ページが見つかりませんでした', 'path' => '/404/', 'date' => '', 'excerpt' => '', 'thumb' => '', 'cats' => [], 'tags' => [], 'parent' => 0,

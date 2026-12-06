@@ -94,7 +94,7 @@ $img = home_url( '/wp-content/uploads' );
     <h2 class="rc-h2">まずは、<span class="shu">フォーム</span>からどうぞ。</h2>
     <p>お名前、来られる時期と期間、研修でやってみたいことをフォームに書いて送ってください。受付のメールがすぐ届き、内容を確認して折り返しご連絡します。</p>
     <a class="mail" href="https://docs.google.com/forms/d/e/1FAIpQLSe-W__gsaexuEsI-TjDfUqh_u8_tYnDZMDk1u2SlwhgaJy3w/viewform" target="_blank" rel="noopener">応募フォームへ進む →</a>
-    <p class="sub">働く仕事を探している方は <a href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>">アルバイト・正社員募集</a> へ。</p>
+    <p class="sub">ここで何が身につき、どんな将来につながるのかは <a href="<?php echo esc_url( home_url( '/career/' ) ); ?>">ホトトで学べること（キャリアマップ）</a> へ。<br>働く仕事を探している方は <a href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>">アルバイト・正社員募集</a> へ。</p>
   </div>
 </section>
 
