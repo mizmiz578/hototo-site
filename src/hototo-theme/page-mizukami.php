@@ -27,6 +27,8 @@ $long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋�
         <a href="https://note.com/hototomizukami" target="_blank" rel="noopener">note ↗</a>
         <a href="https://www.instagram.com/atsushi_mizukami_hototo/" target="_blank" rel="noopener">Instagram ↗</a>
         <a href="https://amzn.asia/d/8S5gcBj" target="_blank" rel="noopener">『農FIRE』↗</a>
+        <a href="#media">掲載・出演 ↓</a>
+        <a href="#speaking">講演 ↓</a>
       </div>
     </div>
     <figure class="mz-photo"><img src="<?php echo esc_url( $img . '/2022/07/DSC8333-1024x683.jpg' ); ?>" alt="水上篤"></figure>
@@ -83,7 +85,7 @@ $long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋�
   </div>
 </section>
 
-<section class="rc-sec mz-media">
+<section class="rc-sec mz-media" id="media">
   <div class="rc">
     <div class="rc-label"><b>—</b> &nbsp; MEDIA</div>
     <h2 class="rc-h2">これまでの<span class="shu">掲載・出演</span>。</h2>
@@ -98,7 +100,7 @@ $long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋�
 <section class="rc-sec rc-dark">
   <div class="rc">
     <div class="rc-big" aria-hidden="true">04</div>
-    <div class="rc-label"><b>04</b> &nbsp; SPEAKING</div>
+    <div class="rc-label" id="speaking"><b>04</b> &nbsp; SPEAKING</div>
     <h2 class="rc-h2">講演・<span class="shu">お話</span>。</h2>
     <div class="mz-speak">
       <div>

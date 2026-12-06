@@ -521,6 +521,19 @@ $theme_uri   = get_template_directory_uri();
   </div>
 </section>
 
+<!-- MEDIA（掲載・出演） -->
+<section class="media-band">
+  <a class="media-band-in reveal" href="<?php echo esc_url( home_url( '/mizukami/#media' ) ); ?>">
+    <img src="<?php echo esc_url( home_url( '/wp-content/uploads/book/media-covers.jpg' ) ); ?>" alt="これまでに掲載された雑誌の表紙" loading="lazy">
+    <div>
+      <div class="label"><span class="num">—</span> &nbsp; MEDIA</div>
+      <h2>雑誌・テレビ・ラジオで、<br><span class="shu">紹介されてきました。</span></h2>
+      <p>いなかスイッチ、AERA with Kids、週刊ダイヤモンド、Daytona、NHK ほか。</p>
+      <span class="more">掲載・出演を見る →</span>
+    </div>
+  </a>
+</section>
+
 <?php if ( function_exists( 'hototo_ig_section' ) ) hototo_ig_section(); ?>
 
 <!-- WORDS (note.com RSS) -->

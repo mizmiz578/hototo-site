@@ -23,7 +23,12 @@ function wp_body_open() {}
 function has_nav_menu($l) { return $l === 'primary'; }
 // ヘッダーのメニュー（旧サイトの WordPress のメニューと同じ並び）
 $GLOBALS['PRIMARY_MENU'] = [
-  ['TOP', '/', 'HOME'], ['事業内容・PJ', '/経営方針-2/', 'BUSINESS'], ['hototoについて', '/hototo/', 'ABOUT'],
+  ['TOP', '/', 'HOME'], ['事業内容・PJ', '/経営方針-2/', 'BUSINESS'], ['hototoについて', [
+    ['hototoについて', '/hototo/', '会社の考え方・動画・写真'],
+    ['代表 水上篤', '/mizukami/', 'プロフィール・著書・講演'],
+    ['掲載・出演', '/mizukami/#media', '雑誌・テレビ・ラジオ'],
+    ['よくある質問', '/faq/', '採用・見学・講演'],
+  ], 'ABOUT'],
   ['掲載コラム', '/掲載コラム（農業ビジネスなど）/', 'COLUMN'],
   ['採用', [
     ['アルバイト・正社員募集', '/アルバイト・正社員募集/', '正社員 月給30万円〜・業務委託・アルバイト'],
@@ -32,7 +37,7 @@ $GLOBALS['PRIMARY_MENU'] = [
   ], 'JOIN'],
   ['見学・再生ラボ', '/lab/', 'LAB'], ['会社情報', '/会社情報/', 'COMPANY'],
 ];
-function hototo_is_cur($u) { return trim($GLOBALS['OUT_PATH'] ?? '', '/') === trim($u, '/'); }
+function hototo_is_cur($u) { if (strpos($u, '#') !== false) return false; return trim($GLOBALS['OUT_PATH'] ?? '', '/') === trim($u, '/'); }
 function wp_nav_menu($a = []) {
     if (($a['theme_location'] ?? '') !== 'primary') return;
     foreach ($GLOBALS['PRIMARY_MENU'] as $i => [$t, $u, $en]) {
