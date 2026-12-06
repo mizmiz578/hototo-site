@@ -43,7 +43,16 @@ $img = home_url( '/wp-content/uploads' );
       <article class="rc-vcard"><div class="no">百姓</div><h3>Hyakushō</h3><p>Literally "a hundred trades" — the old word for a farmer who could also build, repair and sell. Our team farms, cooks, builds and writes code. We call it the modern hyakushō.</p></article>
       <article class="rc-vcard"><div class="no">職人</div><h3>Shokunin</h3><p>The craftsman's devotion to doing one thing well, every day. Traditional joinery, hand-made miso, carefully grown grapes — and robots that learn from the craftsmen.</p></article>
     </div>
-  </div>
+    <h3 class="en-wh" style="margin-top:72px;font-family:var(--serif);font-size:clamp(26px,3vw,40px);color:var(--paper)">Where we stand in the <span style="color:var(--shu-soft)">world</span>.</h3>
+    <p class="rc-vlead">Five movements are shaping the future of how we live and work. In one small corner of Yamanashi, we are testing them all together — the Japanese way, as a real business, every day. Rural Japan faces depopulation before the rest of the world; what works here can work anywhere.</p>
+    <div class="en-trends">
+      <div><b>Right to Repair</b><p>From replacing to repairing. We fix broken machines and old houses, and our founder researches how to make small water systems easier to repair.</p></div>
+      <div><b>Local Making</b><p>Like the Fab City movement, we make what our region needs in our region — from timber buildings cut by robot arms to our own kitchen tools.</p></div>
+      <div><b>Satoyama</b><p>A landscape kept alive by people using it — a Japanese idea now known worldwide through the UN's Satoyama Initiative.</p></div>
+      <div><b>Small &amp; Free</b><p>A rural, farming version of FIRE: a free life built on small, combined incomes rather than endless growth.</p></div>
+      <div><b>Polywork</b><p>The modern hyakushō: one person who farms, builds, cooks and writes code.</p></div>
+    </div>
+    </div>
 </section>
 
 <section class="rc-sec">

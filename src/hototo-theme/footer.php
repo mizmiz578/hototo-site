@@ -126,6 +126,7 @@
           <li><a href="<?php echo esc_url( home_url( '/' ) ); ?>">トップ</a></li>
           <li><a href="<?php echo esc_url( home_url( '/hototo/' ) ); ?>">hototoについて</a></li>
           <li><a href="<?php echo esc_url( home_url( '/mizukami/' ) ); ?>">代表 水上篤</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/trends/' ) ); ?>">世界の流れの中のホトト</a></li>
           <li><a href="<?php echo esc_url( home_url( '/faq/' ) ); ?>">よくある質問</a></li>
           <li><a href="<?php echo esc_url( home_url( '/#manifesto' ) ); ?>">マニフェスト</a></li>
           <li><a href="<?php echo esc_url( home_url( '/#realism' ) ); ?>">6つの原則</a></li>

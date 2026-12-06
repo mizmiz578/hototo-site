@@ -68,7 +68,8 @@ $long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋�
       <figure><blockquote>「ホワイトでもブルーでもない、<br>現代の百姓へ。」</blockquote><figcaption>畑に出て、木を削り、店に立ち、AIで仕組みを書く。いくつもの仕事を組み合わせて生きる働き方が、これからの地方を強くする。</figcaption></figure>
       <figure><blockquote>「10点を目指せば、十分です。」</blockquote><figcaption>完璧を待たずに、不完全なまま表現し、動き出す。人に「外注」できない人生を生きるための、いちばんの近道。</figcaption></figure>
     </div>
-  </div>
+    <a class="mz-trend" href="<?php echo esc_url( home_url( '/trends/' ) ); ?>"><div><b>世界の最先端を、日本式に実証する</b><small>修理する権利、ローカルなものづくり、里山、小さく自由に生きる、現代の百姓。世界で起きている5つの流れを、山梨で実際に動かして確かめています。</small></div><span class="go">読む →</span></a>
+    </div>
 </section>
 
 <section class="rc-sec">
