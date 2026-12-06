@@ -47,6 +47,7 @@ $img = home_url( '/wp-content/uploads' );
           <li><a href="https://note.com/hototomizukami/n/n133a30522bd0" target="_blank" rel="noopener">現代における「百姓」の再定義と地域社会の未来に向けて</a></li>
           <li><a href="https://note.com/hototomizukami/n/na37871fa190d" target="_blank" rel="noopener">ホワイトでもブルーでもない、第三の道へ</a></li>
           <li><a href="https://note.com/hototomizukami" target="_blank" rel="noopener">水上篤の note をもっと読む</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/trends/' ) ); ?>">世界の流れの中のホトト（世界の最先端を、日本式に実証する）</a></li>
         </ul>
       </blockquote>
     </figure>

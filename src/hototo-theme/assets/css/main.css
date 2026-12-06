@@ -3367,3 +3367,13 @@ nav .nav-lang::after { content: none !important; }
 .tr-kw { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; max-width: 980px; }
 .tr-kw li { font-size: 12px; font-family: var(--mono); letter-spacing: .04em; color: var(--ink-soft); background: var(--paper-soft); border: 1px solid var(--line); border-radius: 4px; padding: 5px 10px; }
 .tr-kw li::before { content: '#'; color: var(--shu); margin-right: 2px; }
+
+.trend-band { padding: 0 48px 40px; }
+.trend-band-in { display: block; max-width: 1320px; margin: 0 auto; background: var(--ink); color: var(--paper); text-decoration: none; border-radius: 12px; padding: 44px 48px; transition: transform .3s ease; }
+.trend-band-in:hover { transform: translateY(-4px); }
+.trend-band-in .label { color: rgba(244,238,224,.55); }
+.trend-band-in h2 { font-family: var(--jp-serif); font-size: clamp(24px, 3vw, 42px); line-height: 1.45; margin: 14px 0 14px; color: var(--paper); }
+.trend-band-in h2 .shu { color: var(--shu-soft); }
+.trend-band-in p { font-family: var(--mono); font-size: 12px; color: rgba(244,238,224,.6); letter-spacing: .04em; }
+.trend-band-in .more { display: inline-block; margin-top: 18px; color: var(--shu-soft); font-weight: 700; border-bottom: 1px solid var(--shu-soft); }
+@media (max-width: 900px) { .trend-band { padding: 0 20px 32px; } .trend-band-in { padding: 30px 24px; } }

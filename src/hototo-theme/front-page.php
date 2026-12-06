@@ -195,6 +195,16 @@ $theme_uri   = get_template_directory_uri();
   </div>
 </section>
 
+<!-- 世界の流れの中のホトト への入口 -->
+<section class="trend-band">
+  <a class="trend-band-in reveal" href="<?php echo esc_url( home_url( '/trends/' ) ); ?>">
+    <div class="label"><span class="num">—</span> &nbsp; GLOBAL CONTEXT</div>
+    <h2>世界の最先端を、<span class="shu">日本式に</span>、山梨で実証する。</h2>
+    <p>#修理する権利 #サーキュラーエコノミー #Fab City #里山 #SATOYAMA #FIRE #ポストグロース #ポリワーク</p>
+    <span class="more">世界の流れの中のホトト →</span>
+  </a>
+</section>
+
 <!-- LOCAL REALISM (6つの原則) -->
 <section class="realism" id="realism">
   <div class="realism-head">
