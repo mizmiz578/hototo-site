@@ -3074,3 +3074,19 @@ a.contact-btn { background: var(--shu); border-radius: 999px; padding: 20px 26px
 a.contact-btn:hover { background: var(--ink); }
 a.contact-btn i { font-style: normal; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: rgba(244,238,224,.18); transition: transform .3s ease; }
 a.contact-btn:hover i { transform: translateX(4px); }
+
+/* ---- 事業内容・考え方ページ ---- */
+.policy .rc-vision::before { content: "ORIGIN"; }
+.rc-vgrid--light { background: var(--line); border-color: var(--line); }
+.rc-vgrid--light .rc-vcard { background: var(--paper); color: var(--ink); }
+.rc-vgrid--light .rc-vcard:hover { background: var(--paper-soft); }
+.rc-vgrid--light .rc-vcard p { color: var(--ink-soft); }
+.rc-vgrid--light .rc-vcard .no { -webkit-text-stroke-color: var(--shu); }
+a.rc-card { color: inherit; text-decoration: none; }
+a.rc-card h3 { transition: color .25s ease; }
+a.rc-card:hover h3 { color: var(--shu); }
+.pol-links { display: flex; flex-wrap: wrap; gap: 12px; }
+.pol-links .mail { margin-top: 24px !important; }
+.policy .rc-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1000px) { .policy .rc-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .policy .rc-grid { grid-template-columns: 1fr; } }
