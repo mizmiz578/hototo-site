@@ -428,7 +428,7 @@ $theme_uri   = get_template_directory_uri();
   </div>
 
   <div class="ws-hero reveal">
-    <div class="pic"><img src="https://hototo.jp/wp-content/uploads/2022/06/284919908_5170463069699950_6641252930539302770_n.jpg" alt="hototoのワークショップの様子"></div>
+    <div class="pic"><img src="https://hototo.jp/wp-content/uploads/2019/05/P1200301-1024x768.jpg" alt="手づくりの木のテラスと縁台"></div>
     <div class="info">
       <div>
         <div class="tag">— BUILT BY HAND, ON SITE</div>
