@@ -3286,3 +3286,7 @@ h1, h2, h3, .h-display, .rc-h1, .rc-h2, .rc-vh, .mq-text, .rc-quote blockquote p
 .mz-points li { background: var(--paper-soft); border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; font-size: 14px; font-weight: 700; }
 .mz-points li::before { content: '✓ '; color: var(--shu); }
 @media (max-width: 900px) { .mz-book-img { max-width: 260px; } }
+
+.mz-media-img { margin: 0 0 28px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
+.mz-media-img img { width: 100%; display: block; }
+.mz-chips--light li { color: var(--ink); border-color: var(--line); background: var(--paper-soft); }

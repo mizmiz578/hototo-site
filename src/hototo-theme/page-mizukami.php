@@ -83,6 +83,18 @@ $long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋�
   </div>
 </section>
 
+<section class="rc-sec mz-media">
+  <div class="rc">
+    <div class="rc-label"><b>—</b> &nbsp; MEDIA</div>
+    <h2 class="rc-h2">これまでの<span class="shu">掲載・出演</span>。</h2>
+    <p class="co-note">農業実践スクールやホトトの取り組みが、雑誌・テレビ・ラジオで紹介されてきました。</p>
+    <figure class="mz-media-img"><img src="<?php echo esc_url( $img . '/book/media-covers.jpg' ); ?>" alt="これまでに掲載された雑誌の表紙（いなかスイッチ、自休自足、週農本!、AERA with Kids、週刊ダイヤモンド、Daytona ほか）" loading="lazy"></figure>
+    <ul class="mz-chips mz-chips--light">
+      <li>いなかスイッチ</li><li>自休自足</li><li>週農本!</li><li>月刊ふるさとネットワーク</li><li>畑のじかん</li><li>農業 いまこそ</li><li>AERA with Kids</li><li>週刊ダイヤモンド</li><li>Daytona</li><li>東京1週間</li><li>Baby Life</li><li>育てて食べる野菜</li><li>NHK「ゆうどき」</li><li>ほか、テレビ・ラジオ</li>
+    </ul>
+  </div>
+</section>
+
 <section class="rc-sec rc-dark">
   <div class="rc">
     <div class="rc-big" aria-hidden="true">04</div>
