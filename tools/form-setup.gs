@@ -83,7 +83,7 @@ const LAB_COURSES = [
   '見学・半日（13:00〜17:00・8,000円）',
   '見学・1日（9:00〜16:00・20,000円／完熟屋ランチ・『とらのまき』付き）',
   '年間メンバー（250,000円・アトリエ利用 年20回＋講義）',
-  '個別日程（4名から・60,000円〜）',
+  '会社・団体での利用（4名から・全体で60,000円〜・割引あり・日時相談可）',
 ];
 
 function setupLab() {
@@ -103,7 +103,7 @@ function setupLab() {
   lab.addTextItem().setTitle('希望の開催日（第2希望まであれば）')
     .setHelpText('ページに出ている開催日から選んでください。年間メンバーの方は「年間」で大丈夫です。').setRequired(true);
   lab.addMultipleChoiceItem().setTitle('参加人数').setChoiceValues(['1人', '2人', '3人', '4人以上']).setRequired(true);
-  lab.addTextItem().setTitle('会社名・屋号（あれば）');
+  lab.addTextItem().setTitle('会社名・団体名・屋号（あれば）');
   lab.addCheckboxItem().setTitle('当てはまるもの')
     .setChoiceValues([
       '地方への移住・独立を考えている',
