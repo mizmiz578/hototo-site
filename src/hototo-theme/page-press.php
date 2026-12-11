@@ -31,7 +31,7 @@ $faq = include __DIR__ . '/inc/press-faq.php';
     <p class="co-lead">山梨の農業生産法人 株式会社hototo（ホトト）と代表 水上篤への取材を受け付けています。テレビ、新聞、雑誌、WEB、ラジオ、ポッドキャスト、書籍の企画まで。農業・食・建築・教育・地方創生をまたぐ現場なので、いろいろな切り口で取材していただけます。</p>
     <div class="pol-links pr-top">
       <a class="mail" href="<?php echo esc_url( $form ); ?>" target="_blank" rel="noopener">取材を申し込む →</a>
-      <a class="mail" href="#stories">取材のネタを見る ↓</a>
+      <a class="mail" href="#stories">お話しできること ↓</a>
       <a class="mail" href="#facts">基本情報 ↓</a>
     </div>
   </div>
@@ -40,8 +40,9 @@ $faq = include __DIR__ . '/inc/press-faq.php';
 <section class="rc-sec rc-dark" id="stories">
   <div class="rc">
     <div class="rc-big" aria-hidden="true">01</div>
-    <div class="rc-label"><b>01</b> &nbsp; STORY IDEAS</div>
-    <h2 class="rc-h2">いま、ホトトを<span class="shu">取材する理由</span>。</h2>
+    <div class="rc-label"><b>01</b> &nbsp; TOPICS</div>
+    <h2 class="rc-h2">こんなお話が、<span class="shu">できます</span>。</h2>
+    <p class="pr-sub">ご取材の切り口の参考になればうれしいです。</p>
     <div class="pr-stories">
       <?php foreach ( $stories as $i => $s ) : ?>
       <article class="rc-vcard">
