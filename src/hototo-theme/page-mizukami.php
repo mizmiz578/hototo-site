@@ -95,6 +95,7 @@ $long  = $short . 'ぶどう園「ツチと実」、ほうとうの「完熟屋�
     <ul class="mz-chips mz-chips--light">
       <li>いなかスイッチ</li><li>自休自足</li><li>週農本!</li><li>月刊ふるさとネットワーク</li><li>畑のじかん</li><li>農業 いまこそ</li><li>AERA with Kids</li><li>週刊ダイヤモンド</li><li>Daytona</li><li>東京1週間</li><li>Baby Life</li><li>育てて食べる野菜</li><li>NHK「ゆうどき」</li><li>ほか、テレビ・ラジオ</li>
     </ul>
+    <a class="mz-btn" href="<?php echo esc_url( home_url( '/press/' ) ); ?>" style="margin-top:24px">取材・メディアの方へ →</a>
   </div>
 </section>
 
