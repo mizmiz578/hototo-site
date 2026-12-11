@@ -203,6 +203,22 @@ $img = home_url( '/wp-content/uploads' );
   </div>
 </section>
 
+<section class="rc-sec">
+  <div class="rc">
+    <div class="rc-label"><b>Q&amp;A</b> &nbsp; FAQ</div>
+    <h2 class="rc-h2">山梨の農業法人で働く、<span class="shu">よくある質問</span>。</h2>
+    <div class="fq-list">
+      <?php foreach ( include __DIR__ . '/inc/recruit-faq.php' as $qa ) : ?>
+      <details>
+        <summary><span class="q">Q</span><?php echo esc_html( $qa[0] ); ?><i aria-hidden="true"></i></summary>
+        <p><span class="a">A</span><?php echo esc_html( $qa[1] ); ?></p>
+      </details>
+      <?php endforeach; ?>
+    </div>
+    <p style="margin-top:20px"><a href="<?php echo esc_url( home_url( '/career/' ) ); ?>">ホトトで学べること・キャリアマップ →</a>　<a href="<?php echo esc_url( home_url( '/iju/' ) ); ?>">山梨で働く・暮らす →</a></p>
+  </div>
+</section>
+
 <section class="rc-cta">
   <div class="rc">
     <div class="rc-label" style="color: rgba(244,238,224,.6)"><b>05</b> &nbsp; HOW TO APPLY</div>
