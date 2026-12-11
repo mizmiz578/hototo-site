@@ -107,8 +107,7 @@ render('page-iju.php', '/iju/', '山梨で農業の仕事・田舎暮らし｜�
 render('page-trends.php', '/trends/', '世界の最先端を、日本式に山梨で実証する｜世界の流れの中のホトト｜修理する権利・ローカルなものづくり・里山・農FIRE・現代の百姓｜hototo', '直す・地域でつくる・小さく自由に生きる。修理する権利（Right to Repair）・サーキュラーエコノミー、分散型・ローカルなものづくり（Fab City／メイカームーブメント）、再生型農業と里山（Regenerative／SATOYAMA）、FIRE・ポストグロース、ポリワーク・ポートフォリオキャリア。世界の最先端の流れを、山梨のhototo（ホトト）と水上篤が日本式に実証しています。', 'page', [], [seo_person()]);
 
 // 取材・メディアの方へ
-$pfaq = include "$THEME_DIR/inc/press-faq.php";
-render('page-press.php', '/press/', '取材・メディアの方へ｜山梨の農業法人 hototo（ホトト）と水上篤 取材のご案内（地方創生・古民家再生・修理・農FIRE・移住）', '山梨の農業生産法人 株式会社hototo（ホトト）と代表 水上篤（『資金300万円で農FIRE』著者・山梨県立大学 客員教授）への取材のご案内。捨てられたものを直して事業にする農業法人、NYの建築設計から山梨のぶどう農家へ、中山間地域を仕組みとAIで回す、地方創生・古民家再生・修理する権利・20代の地方キャリアなど。人手不足・物価高・空き家・農業の担い手不足・若者の地方移住・AIと仕事・インバウンドなど話題のテーマに合わせた現場、基本情報、季節ごとの撮影ポイント。写真・動画の貸し出しも対応。', 'page', [], [['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => array_map(fn($q) => ['@type' => 'Question', 'name' => $q[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q[1]]], $pfaq)], seo_org(), seo_person()]);
+render('page-press.php', '/press/', '取材・メディアの方へ｜山梨の農業法人 hototo（ホトト）・代表 水上篤への取材のご依頼', '山梨の農業生産法人 株式会社hototo（ホトト）と代表 水上篤（『資金300万円で農FIRE』著者・山梨県立大学 客員教授）への取材を受け付けています。テレビ・新聞・雑誌・WEB・ラジオ。写真・動画の貸し出しもご相談ください。', 'page', [], [seo_org(), seo_person()]);
 
 // 英語の紹介ページ
 $GLOBALS['LANG'] = 'en';
