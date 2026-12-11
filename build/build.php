@@ -108,7 +108,7 @@ render('page-trends.php', '/trends/', '世界の最先端を、日本式に山�
 
 // 取材・メディアの方へ
 $pfaq = include "$THEME_DIR/inc/press-faq.php";
-render('page-press.php', '/press/', '取材・メディアの方へ｜山梨の農業法人 hototo（ホトト）と水上篤 取材ネタ・プレス資料（地方創生・古民家再生・修理・農FIRE・移住）', '山梨の農業生産法人 株式会社hototo（ホトト）と代表 水上篤（『資金300万円で農FIRE』著者・山梨県立大学 客員教授）への取材のご案内。捨てられたものを直して事業にする農業法人、NYの建築設計から山梨のぶどう農家へ、中山間地域を仕組みとAIで回す、地方創生・古民家再生・修理する権利・20代の地方キャリアなどの取材ネタ、基本情報、季節ごとの撮影ポイント。', 'page', [], [['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => array_map(fn($q) => ['@type' => 'Question', 'name' => $q[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q[1]]], $pfaq)], seo_org(), seo_person()]);
+render('page-press.php', '/press/', '取材・メディアの方へ｜山梨の農業法人 hototo（ホトト）と水上篤 取材ネタ・プレス資料（地方創生・古民家再生・修理・農FIRE・移住）', '山梨の農業生産法人 株式会社hototo（ホトト）と代表 水上篤（『資金300万円で農FIRE』著者・山梨県立大学 客員教授）への取材のご案内。捨てられたものを直して事業にする農業法人、NYの建築設計から山梨のぶどう農家へ、中山間地域を仕組みとAIで回す、地方創生・古民家再生・修理する権利・20代の地方キャリアなどの取材ネタ、基本情報、季節ごとの撮影ポイント。写真・動画の貸し出しも対応。', 'page', [], [['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => array_map(fn($q) => ['@type' => 'Question', 'name' => $q[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q[1]]], $pfaq)], seo_org(), seo_person()]);
 
 // 英語の紹介ページ
 $GLOBALS['LANG'] = 'en';

@@ -70,6 +70,7 @@ $faq = include __DIR__ . '/inc/press-faq.php';
       <div><dt>大学</dt><dd>山梨県立大学 特任教授・メイカーズ学科 客員教授</dd></div>
       <div><dt>著書</dt><dd>『資金300万円で農FIRE』（かんき出版、2024年）</dd></div>
       <div><dt>講演</dt><dd>奈良県庁、山梨県庁、茨城県庁、全国中山間地域協議会 ほか</dd></div>
+      <div><dt>写真・動画</dt><dd>お貸しします（畑・加工場・お店・古民家再生や修理の現場）。お問い合わせください</dd></div>
       <div><dt>掲載・出演</dt><dd>いなかスイッチ、AERA with Kids、週刊ダイヤモンド、Daytona、NHK「ゆうどき」ほか（<a href="<?php echo esc_url( home_url( '/mizukami/#media' ) ); ?>">一覧</a>）</dd></div>
     </dl>
   </div>
@@ -106,7 +107,7 @@ $faq = include __DIR__ . '/inc/press-faq.php';
   <div class="rc">
     <div class="rc-label" style="color: rgba(244,238,224,.6)"><b>04</b> &nbsp; CONTACT</div>
     <h2 class="rc-h2">取材のご依頼は、<span class="shu">こちら</span>へ。</h2>
-    <p>お問い合わせフォームで「取材・講演のご依頼」を選び、媒体名・企画の内容・希望の日程をお書きください。メール（info@hototo.jp）、電話（0553-37-1265）でも受け付けています。</p>
+    <p>お問い合わせフォームで「取材・講演のご依頼」を選び、媒体名・企画の内容・希望の日程をお書きください。写真・動画の貸し出しもご相談ください。メール（info@hototo.jp）、電話（0553-37-1265）でも受け付けています。</p>
     <div class="pol-links">
       <a class="mail" href="<?php echo esc_url( $form ); ?>" target="_blank" rel="noopener">取材を申し込む →</a>
       <a class="mail" href="mailto:info@hototo.jp">info@hototo.jp →</a>
