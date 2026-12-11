@@ -12,9 +12,9 @@ $img = home_url( '/wp-content/uploads' );
   <div class="rc">
     <div class="rc-hero-grid">
       <div>
-        <div class="rc-eyebrow"><span class="dot"></span>RECRUIT · アルバイト・正社員・業務委託</div>
+        <div class="rc-eyebrow"><span class="dot"></span>RECRUIT · 山梨の農業法人の求人（正社員・アルバイト・業務委託）</div>
         <h1 class="rc-h1">山梨で、<br><span class="shu">ちゃんと稼げる</span><br>仕事を。</h1>
-        <p class="rc-lead">予約、レジ、シフト、仕込みの段取り。ホトトは手間のかかる仕事を自分たちの仕組みで減らし、その分を給料に回しています。経験がなくても大丈夫です。</p>
+        <p class="rc-lead">山梨の農業生産法人、株式会社hototo（ホトト）の求人です。予約、レジ、シフト、仕込みの段取り。ホトトは手間のかかる仕事を自分たちの仕組みで減らし、その分を給料に回しています。経験がなくても大丈夫です。</p>
       </div>
       <div class="rc-photos" aria-hidden="true">
         <img src="<?php echo esc_url( $img . '/2022/06/279129504_10223904943749946_8223422737211672901_n.jpg' ); ?>" alt="">
