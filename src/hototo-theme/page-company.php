@@ -45,7 +45,8 @@ $map = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode( '山�
     <div class="co-places">
       <div><span class="rc-tag">HEAD OFFICE · FARM</span><h3>本社・ぶどう園「ツチと実」</h3><p>〒404-0002<br>山梨県山梨市牧丘町杣口1010</p></div>
       <div><span class="rc-tag">SHOP</span><h3>完熟屋 本店</h3><p>〒404-0033<br>山梨県甲州市塩山赤尾671</p></div>
-      <div><span class="rc-tag">SHOP · OFFICE</span><h3>完熟屋 百間店（事務所）</h3><p>〒406-0004<br>山梨県笛吹市春日居町小松1169-2</p></div>
+      <div><span class="rc-tag">OFFICE</span><h3>東京事務所</h3><p>〒130-0024<br>東京都墨田区菊川1丁目13-8<br>五月女ビル 6F</p></div>
+      <div><span class="rc-tag">SHOP</span><h3>完熟屋 百間店</h3><p>〒406-0004<br>山梨県笛吹市春日居町小松1169-2</p></div>
       <div><span class="rc-tag">SHOP</span><h3>完熟屋 河口湖店</h3><p>〒401-0304<br>山梨県南都留郡富士河口湖町河口2866</p></div>
       <div><span class="rc-tag">KITCHEN</span><h3>まっさと加工場</h3><p>山梨県甲州市小屋敷</p></div>
     </div>
