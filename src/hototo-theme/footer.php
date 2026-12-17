@@ -178,6 +178,7 @@
         <ul>
           <li><a href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>">農業法人の求人（正社員・アルバイト・業務委託）</a></li>
           <li><a href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>">研修生・インターン</a></li>
+          <li><a href="<?php echo esc_url( home_url( '/core/' ) ); ?>">中核メンバー募集</a></li>
           <li><a href="<?php echo esc_url( home_url( '/career/' ) ); ?>">ホトトで学べること</a></li>
           <li><a href="<?php echo esc_url( home_url( '/iju/' ) ); ?>">山梨で働く・暮らす</a></li>
           <li><a href="<?php echo esc_url( home_url( '/nofire/' ) ); ?>">農FIREを学ぶ</a></li>

@@ -32,6 +32,12 @@ $img = home_url( '/wp-content/uploads' );
 
 <div class="rc-marquee" aria-hidden="true"><span>WORK LOCAL<i>／</i>山梨で働く<i>／</i>EARN WELL<i>／</i>ちゃんと稼ぐ<i>／</i>BUILD THE SYSTEM<i>／</i>仕組みをつくる<i>／</i></span><span>WORK LOCAL<i>／</i>山梨で働く<i>／</i>EARN WELL<i>／</i>ちゃんと稼ぐ<i>／</i>BUILD THE SYSTEM<i>／</i>仕組みをつくる<i>／</i></span></div>
 
+<a class="cm-band" href="<?php echo esc_url( home_url( '/core/' ) ); ?>">
+  <span class="cm-band-tag">NEW · 中核メンバー募集</span>
+  <span class="cm-band-t">事業統括マネージャー（COO候補）・現場監督・社長補佐　月額40〜52万円＋成果報酬</span>
+  <span class="cm-band-arr">→</span>
+</a>
+
 <section class="rc-vision">
   <div class="rc">
     <div class="rc-label"><b>00</b> &nbsp; VISION</div>

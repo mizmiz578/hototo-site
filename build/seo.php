@@ -111,3 +111,22 @@ function seo_sitemap($root, $paths) {
     file_put_contents("$root/sitemap.xml", str_replace(SITE, SITE_REAL, $x . "</urlset>\n"));
     file_put_contents("$root/robots.txt", "User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /build/\nDisallow: /tools/\nDisallow: /data/\n\nSitemap: " . SITE_REAL . "/sitemap.xml\n");
 }
+
+
+// 中核メンバー3職種の求人
+function seo_core_jobs() {
+    $org = ['@type' => 'Organization', 'name' => '株式会社hototo', 'sameAs' => SITE . '/', 'logo' => SITE . '/assets/theme/assets/images/logo_horizontal.png'];
+    $base = ['@context' => 'https://schema.org', '@type' => 'JobPosting', 'datePosted' => '2026-12-17', 'validThrough' => '2027-12-31T23:59', 'hiringOrganization' => $org, 'directApply' => false,
+        'employmentType' => ['FULL_TIME', 'CONTRACTOR'], 'jobLocation' => ['@type' => 'Place', 'address' => HQ]];
+    $jobs = [
+        ['事業統括マネージャー（COO候補）', 520000, '完熟屋3店舗、加工場・倉庫、ぶどう園の運営を統括する、会社の要となるポジション。月額52万円＋インセンティブ（全社の営業利益が前年を超えた分の5%）。'],
+        ['現場監督（施設・設備管理責任者）', 450000, '店舗・加工場・古民家の改修工事を段取りし、職人を動かすポジション。月額45万円＋インセンティブ（工事を予算内・期日内で完了したら1件5〜20万円）。'],
+        ['社長補佐（仕組み化推進担当）', 400000, '代表の構想をタスク・期日・担当に分け、マニュアルや仕組みにして現場に定着させるポジション。月額40万円＋インセンティブ。'],
+    ];
+    $out = [];
+    foreach ($jobs as [$t, $p, $d]) {
+        $out[] = $base + ['title' => $t, 'baseSalary' => ['@type' => 'MonetaryAmount', 'currency' => 'JPY', 'value' => ['@type' => 'QuantitativeValue', 'value' => $p, 'unitText' => 'MONTH']],
+            'description' => '<p>' . $d . '</p><p>株式会社hototo（山梨県山梨市）。ぶどう園「ツチと実」、ほうとう店「完熟屋」3店舗、加工場・倉庫「まっさと」を運営。応募はホームページの応募フォームから。</p>'];
+    }
+    return $out;
+}
