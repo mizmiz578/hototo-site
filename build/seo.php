@@ -69,7 +69,7 @@ function seo_jobs() {
     $out = [];
     foreach ($jobs as [$t, $type, $locs, $salary, $d]) {
         $out[] = $base + ['title' => $t, 'employmentType' => $type, 'jobLocation' => count($locs) === 1 ? $locs[0] : $locs, 'baseSalary' => $salary,
-            'description' => '<p>' . $d . '</p><p>応募はホームページの応募フォームから。株式会社hototo（山梨県山梨市牧丘町）。</p>'];
+            'description' => '<p>' . $d . '</p><p>応募はメール（info@hototo.jp）で。株式会社hototo（山梨県山梨市牧丘町）。</p>'];
     }
     return $out;
 }
@@ -138,7 +138,7 @@ function seo_core_jobs() {
     $out = [];
     foreach ($jobs as [$t, $p, $d]) {
         $out[] = $base + ['title' => $t, 'baseSalary' => ['@type' => 'MonetaryAmount', 'currency' => 'JPY', 'value' => ['@type' => 'QuantitativeValue', 'value' => $p, 'unitText' => 'MONTH']],
-            'description' => '<p>' . $d . '</p><p>株式会社hototo（山梨県山梨市）。ぶどう園「ツチと実」、ほうとう店「完熟屋」3店舗、加工場・倉庫「まっさと」を運営。応募はホームページの応募フォームから。</p>'];
+            'description' => '<p>' . $d . '</p><p>株式会社hototo（山梨県山梨市）。ぶどう園「ツチと実」、ほうとう店「完熟屋」3店舗、加工場・倉庫「まっさと」を運営。応募はメール（info@hototo.jp）で。</p>'];
     }
     return $out;
 }

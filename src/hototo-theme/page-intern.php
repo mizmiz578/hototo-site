@@ -93,7 +93,7 @@ $img = home_url( '/wp-content/uploads' );
     <div class="rc-label" style="color: rgba(244,238,224,.6)"><b>04</b> &nbsp; HOW TO APPLY</div>
     <h2 class="rc-h2">まずは、<span class="shu">フォーム</span>からどうぞ。</h2>
     <p>お名前、来られる時期と期間、研修でやってみたいことをフォームに書いて送ってください。受付のメールがすぐ届き、内容を確認して折り返しご連絡します。</p>
-    <a class="mail" href="https://docs.google.com/forms/d/e/1FAIpQLSe-W__gsaexuEsI-TjDfUqh_u8_tYnDZMDk1u2SlwhgaJy3w/viewform" target="_blank" rel="noopener">応募フォームへ進む →</a>
+    <a class="mail" href="mailto:info@hototo.jp?subject=%E3%80%90%E5%BF%9C%E5%8B%9F%E3%80%91%E7%A0%94%E4%BF%AE%E7%94%9F%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3&body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%B5%E3%82%8A%E3%81%8C%E3%81%AA%EF%BC%9A%0A%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%EF%BC%9A%0A%E5%B9%B4%E9%BD%A2%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E8%81%B7%E7%A8%AE%EF%BC%9A%E7%A0%94%E4%BF%AE%E7%94%9F%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3%EF%BC%88%E6%9D%A5%E3%82%89%E3%82%8C%E3%82%8B%E6%99%82%E6%9C%9F%E3%81%A8%E6%9C%9F%E9%96%93%EF%BC%9A%E3%80%80%E3%80%80%EF%BC%89%0A%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E7%B5%8C%E9%A8%93%EF%BC%9A%0A%0A%E3%81%94%E8%B3%AA%E5%95%8F%E3%81%AA%E3%81%A9%EF%BC%9A%0A">メールで応募する →</a>
     <p class="sub">ここで何が身につき、どんな将来につながるのかは <a href="<?php echo esc_url( home_url( '/career/' ) ); ?>">ホトトで学べること（キャリアマップ）</a> へ。<br>働く仕事を探している方は <a href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>">アルバイト・正社員募集</a> へ。</p>
   </div>
 </section>
