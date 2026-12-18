@@ -4,7 +4,7 @@
  */
 get_header();
 $img  = home_url( '/wp-content/uploads' );
-$form = 'mailto:info@hototo.jp?subject=%E3%80%90%E5%BF%9C%E5%8B%9F%E3%80%91%E4%B8%AD%E6%A0%B8%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%8B%9F%E9%9B%86&body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%B5%E3%82%8A%E3%81%8C%E3%81%AA%EF%BC%9A%0A%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%EF%BC%9A%0A%E5%B9%B4%E9%BD%A2%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E8%81%B7%E7%A8%AE%EF%BC%9A%EF%BC%88%E4%BA%8B%E6%A5%AD%E7%B5%B1%E6%8B%AC%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%EF%BC%8F%E7%8F%BE%E5%A0%B4%E7%9B%A3%E7%9D%A3%EF%BC%8F%E7%A4%BE%E9%95%B7%E8%A3%9C%E4%BD%90%EF%BC%89%0A%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E7%B5%8C%E9%A8%93%EF%BC%9A%0A%0A%E3%81%94%E8%B3%AA%E5%95%8F%E3%81%AA%E3%81%A9%EF%BC%9A%0A';
+$form = 'https://docs.google.com/forms/d/e/1FAIpQLSe-W__gsaexuEsI-TjDfUqh_u8_tYnDZMDk1u2SlwhgaJy3w/viewform';
 $roles = array(
 	array(
 		'id' => 'coo', 'en' => 'CHIEF OPERATING', 'name' => '事業統括マネージャー', 'sub' => 'COO候補',
@@ -124,8 +124,8 @@ $roles = array(
     <div class="cm-label">PROCESS · 選考の流れ</div>
     <h2 class="cm-h2">応募から、契約まで。</h2>
     <ol class="cm-steps">
-      <li><b>01</b><h3>応募</h3><p>メールで。希望職種とこれまでの経験をお書きください。</p></li>
-      <li><b>02</b><h3>面接日のご案内</h3><p>折り返し、面接日をご連絡します。</p></li>
+      <li><b>01</b><h3>応募</h3><p>応募フォームから。希望職種とこれまでの経験をご記入ください。</p></li>
+      <li><b>02</b><h3>面接日のご案内</h3><p>自動返信メールで、面接日をご案内します。</p></li>
       <li><b>03</b><h3>代表との面接</h3><p>代表の水上と直接お話しします。</p></li>
       <li><b>04</b><h3>現場の見学</h3><p>店舗・加工場・農園を実際にご覧いただきます。</p></li>
       <li><b>05</b><h3>条件のすり合わせ・契約</h3><p>報酬とインセンティブの計算方法を、書面で取り決めます。</p></li>
@@ -137,8 +137,8 @@ $roles = array(
   <div class="rc">
     <p class="cm-cta-kicker">JOIN THE CORE</p>
     <h2>hototoを、<br><em>次の段階へ</em>。</h2>
-    <a class="cm-btn" href="<?php echo esc_url( $form ); ?>">メールで応募する <span>→</span></a>
-    <p class="cm-cta-sub">ご質問も、同じメールで<wbr>受け付けています。</p>
+    <a class="cm-btn" href="<?php echo esc_url( $form ); ?>" target="_blank" rel="noopener">応募フォームへ進む <span>→</span></a>
+    <p class="cm-cta-sub">ご質問も、応募フォームから<wbr>受け付けています。</p>
     <p class="cm-cta-sub2">店舗・加工場・農園での求人は<br><a href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>">アルバイト・正社員募集 →</a></p>
   </div>
 </section>

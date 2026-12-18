@@ -231,11 +231,11 @@ $img = home_url( '/wp-content/uploads' );
     <h2 class="rc-h2">まずは、<span class="shu">フォーム</span>からどうぞ。</h2>
     <p>お名前、希望する仕事、働ける曜日と時間をフォームに書いて送ってください。受付のメールがすぐ届き、内容を確認して折り返しご連絡します。</p>
     <div class="rc-steps">
-      <div><b>STEP 1</b>メールで応募</div>
+      <div><b>STEP 1</b>フォームで応募</div>
       <div><b>STEP 2</b>面接・職場の見学</div>
       <div><b>STEP 3</b>採用・勤務スタート</div>
     </div>
-    <a class="mail" href="mailto:info@hototo.jp?subject=%E3%80%90%E5%BF%9C%E5%8B%9F%E3%80%91%E3%82%A2%E3%83%AB%E3%83%90%E3%82%A4%E3%83%88%E3%83%BB%E6%AD%A3%E7%A4%BE%E5%93%A1%E5%8B%9F%E9%9B%86&body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%B5%E3%82%8A%E3%81%8C%E3%81%AA%EF%BC%9A%0A%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%EF%BC%9A%0A%E5%B9%B4%E9%BD%A2%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E8%81%B7%E7%A8%AE%EF%BC%9A%EF%BC%88%E6%AD%A3%E7%A4%BE%E5%93%A1%EF%BC%8F%E6%A5%AD%E5%8B%99%E5%A7%94%E8%A8%97%EF%BC%8F%E8%81%B7%E4%BA%BA%EF%BC%8F%E3%82%A2%E3%83%AB%E3%83%90%E3%82%A4%E3%83%88%EF%BC%89%0A%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E7%B5%8C%E9%A8%93%EF%BC%9A%0A%0A%E3%81%94%E8%B3%AA%E5%95%8F%E3%81%AA%E3%81%A9%EF%BC%9A%0A">メールで応募する →</a>
+    <a class="mail" href="https://docs.google.com/forms/d/e/1FAIpQLSe-W__gsaexuEsI-TjDfUqh_u8_tYnDZMDk1u2SlwhgaJy3w/viewform" target="_blank" rel="noopener">応募フォームへ進む →</a>
     <p class="sub">ここで何が身につき、どんな将来につながるのかは <a href="<?php echo esc_url( home_url( '/career/' ) ); ?>">ホトトで学べること（キャリアマップ）</a>、移住や田舎暮らしについては <a href="<?php echo esc_url( home_url( '/iju/' ) ); ?>">山梨で働く・暮らす</a> へ。<br>農業を学びたい方は <a href="<?php echo esc_url( home_url( '/研修生・インターン募集/' ) ); ?>">研修生・インターン募集</a> もご覧ください。</p>
   </div>
 </section>
