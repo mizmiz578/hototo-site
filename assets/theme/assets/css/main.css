@@ -3589,3 +3589,8 @@ nav .nav-lang::after { content: none !important; }
 .cm-band-t { font-weight: 700; line-height: 1.6; }
 .cm-band-arr { margin-left: auto; font-size: 22px; }
 @media (max-width: 900px) { .cm-band { flex-direction: column; align-items: flex-start; gap: 8px; } .cm-band-arr { display: none; } }
+
+.cm-cta-sub { word-break: keep-all; }
+.cm-cta-sub2 { margin-top: 18px; font-size: 14px; line-height: 2; opacity: .92; }
+.cm-cta-sub2 a { display: inline-block; margin-top: 4px; white-space: nowrap; color: #fff !important; text-decoration: none !important; border-bottom: 1px solid rgba(255,255,255,.7); padding-bottom: 2px; font-weight: 700; }
+@media (max-width: 900px) { .cm-cta { padding: 72px 0 80px; } .cm-cta-sub { font-size: 13px; } }

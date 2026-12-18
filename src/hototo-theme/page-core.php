@@ -138,7 +138,8 @@ $roles = array(
     <p class="cm-cta-kicker">JOIN THE CORE</p>
     <h2>hototoを、<br><em>次の段階へ</em>。</h2>
     <a class="cm-btn" href="<?php echo esc_url( $form ); ?>" target="_blank" rel="noopener">応募フォームへ進む <span>→</span></a>
-    <p class="cm-cta-sub">ご質問も応募フォームから受け付けています。<br>店舗・加工場・農園での求人は <a href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>">アルバイト・正社員募集</a> へ。</p>
+    <p class="cm-cta-sub">ご質問も、応募フォームから<wbr>受け付けています。</p>
+    <p class="cm-cta-sub2">店舗・加工場・農園での求人は<br><a href="<?php echo esc_url( home_url( '/アルバイト・正社員募集/' ) ); ?>">アルバイト・正社員募集 →</a></p>
   </div>
 </section>
 
