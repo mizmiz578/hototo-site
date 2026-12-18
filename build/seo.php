@@ -24,7 +24,7 @@ function seo_org() {
         'name' => '株式会社hototo', 'alternateName' => ['ホトト', 'hototo', '農業生産法人 株式会社ホトト'],
         'url' => SITE . '/', 'logo' => SITE . '/assets/theme/assets/images/logo_horizontal.png',
         'description' => '山梨県山梨市牧丘町の農業生産法人。ぶどう園「ツチと実」、ほうとうの店「完熟屋」、加工場、古民家再生・ものづくり、教育。',
-        'address' => HQ, 'location' => [['@type' => 'Place', 'name' => '東京事務所', 'address' => ['@type' => 'PostalAddress', 'streetAddress' => '菊川1丁目13-8 五月女ビル 6F', 'addressLocality' => '墨田区', 'addressRegion' => '東京都', 'postalCode' => '130-0024', 'addressCountry' => 'JP']]], 'areaServed' => '山梨県',
+        'address' => HQ, 'telephone' => '+81-553-37-1265', 'faxNumber' => '+81-55-213-0067', 'email' => 'info@hototo.jp', 'foundingDate' => '2010-02-12', 'location' => [['@type' => 'Place', 'name' => '東京事務所', 'address' => ['@type' => 'PostalAddress', 'streetAddress' => '菊川1丁目13-8 五月女ビル 6F', 'addressLocality' => '墨田区', 'addressRegion' => '東京都', 'postalCode' => '130-0024', 'addressCountry' => 'JP']]], 'areaServed' => '山梨県',
         'founder' => seo_person(),
         'sameAs' => ['https://note.com/hototomizukami', 'https://budou-nashi.com/', 'https://kanjyukuya.jp/'],
     ];
@@ -107,7 +107,19 @@ function seo_head() {
 // サイトマップと robots.txt
 function seo_sitemap($root, $paths) {
     $x = '<?xml version="1.0" encoding="UTF-8"?>' . "\n" . '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
-    foreach ($paths as $p => $pri) $x .= '  <url><loc>' . htmlspecialchars(seo_url($p)) . '</loc><lastmod>' . date('Y-m-d') . "</lastmod><priority>$pri</priority></url>\n";
+    // 更新日：ページ本文（<main>）が前回から変わったときだけ、今日の日付にする
+    $dbf = "$root/data/lastmod.json"; $db = is_file($dbf) ? json_decode(file_get_contents($dbf), true) : [];
+    $new = [];
+    foreach ($paths as $p => $pri) {
+        $f = trim($p, '/') === '' ? "$root/index.html" : "$root/" . trim($p, '/') . '/index.html';
+        $h = is_file($f) ? file_get_contents($f) : '';
+        $h = preg_match('#<main\b.*</main>#s', $h, $m) ? $m[0] : $h;
+        $hash = md5($h);
+        $date = (isset($db[$p]) && $db[$p][0] === $hash) ? $db[$p][1] : date('Y-m-d');
+        $new[$p] = [$hash, $date];
+        $x .= '  <url><loc>' . htmlspecialchars(seo_url($p)) . '</loc><lastmod>' . $date . "</lastmod><priority>$pri</priority></url>\n";
+    }
+    file_put_contents($dbf, json_encode($new, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) . "\n");
     file_put_contents("$root/sitemap.xml", str_replace(SITE, SITE_REAL, $x . "</urlset>\n"));
     file_put_contents("$root/robots.txt", "User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /build/\nDisallow: /tools/\nDisallow: /data/\n\nSitemap: " . SITE_REAL . "/sitemap.xml\n");
 }

@@ -113,6 +113,12 @@
       <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/logo_horizontal.png' ); ?>" alt="<?php bloginfo( 'name' ); ?>">
       <div class="tag">Adjust × Implement.</div>
       <div class="desc">農業生産法人 株式会社ホトト。山梨の土地に根ざし、教育・エネルギー・機械・食・人材まで、地域に必要なものをローカルで実装する会社です。</div>
+      <address class="ft-nap">
+        <strong>農業生産法人 株式会社hototo</strong><br>
+        〒404-0002 山梨県山梨市牧丘町杣口1010<br>
+        TEL <a href="tel:0553371265">0553-37-1265</a>　／　<a href="mailto:info@hototo.jp">info@hototo.jp</a><br>
+        東京事務所　〒130-0024 東京都墨田区菊川1丁目13-8 五月女ビル 6F
+      </address>
       <div class="addr">YAMANASHI · JAPAN — EST. 2010</div>
     </div>
 

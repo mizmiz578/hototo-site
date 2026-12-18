@@ -54,8 +54,33 @@ $SEO = [
   '/経営方針-2/' => ['事業内容と考え方｜hototo（ホトト）捨てられたものから、次の風景をつくる', '山梨の中山間地域で、捨てられた機械や古い家、売れない作物を直して使い、農業・食・建築・教育をまたいで仕組みにしてきた株式会社hototo（ホトト）の考え方と事業。ぶどう園「ツチと実」、ほうとう「完熟屋」、加工場、古民家再生、講演。', [seo_person()]],
   '/会社情報/' => ['会社情報｜農業生産法人 株式会社hototo（山梨県山梨市牧丘町）', '株式会社hototo（ホトト）の会社情報。山梨県山梨市牧丘町杣口1010。ぶどう園、ほうとう店「完熟屋」、加工場、建築・古民家再生、教育事業。', [seo_org()]],
   '/お問い合わせ・アクセス/' => ['お問い合わせ・アクセス｜hototo（ホトト）山梨市牧丘町', '株式会社hototo（ホトト）へのお問い合わせ・アクセス。取材・講演のご依頼、見学・牧丘再生ラボ、お取引のご相談はフォームから。', []],
-  '/hototo/' => ['hototoについて｜山梨の農業生産法人 ホトトの考え方', '株式会社hototo（ホトト）について。山梨県山梨市牧丘町で、農業・建築・飲食・教育をまたいで、捨てられたものを直し、地域で動く仕組みに変える会社です。', [seo_person()]],
+  '/hototo/' => ['hototoについて｜山梨の農業生産法人 ホトトの考え方', '株式会社hototo（ホトト）について。山梨県山梨市牧丘町で、農業・建築・飲食・教育をまたいで、捨てられたものを直し、地域で動く仕組みに変える会社です。', [seo_org(), seo_person()]],
 ];
+
+
+// 意味のないURL・古いページの整理（旧URL → 新URL）。旧URLには転送用のページを置く
+$RENAME = [
+  '/経営方針-2/' => '/philosophy/',
+  '/menu/elementor-2308/' => '/menu/hope-for-living/',
+  '/menu/elementor-2287/' => '/menu/mizukami-atsushi/',
+  '/menu/elementor-1988/' => '/menu/shine-muscat-season/',
+  '/ブログ記事/elementor-1949/' => '/ブログ記事/local-is-just-beginning/',
+  '/ブログ記事/elementor-627/' => '/ブログ記事/kanjyukuya-kawaguchiko-open/',
+  '/menu/menu05/' => '/menu/column/',
+];
+// 中身が薄い・ほかのページと重なるページは、新しいページへ転送だけする
+$MOVED = [
+  '/menu/menu04/' => '/mizukami/#media',
+  '/メディア・出版/' => '/mizukami/#media',
+  '/menu/menu10/' => '/研修生・インターン募集/',
+  '/menu/menu02/' => '/hototo/',
+  '/menu/menu07/' => '/循環型農業/',
+];
+foreach (['pages', 'posts'] as $k) foreach ($WP[$k] as $i => $p) {
+    if (isset($MOVED[$p['path']])) { unset($WP[$k][$i]); continue; }
+    if (isset($RENAME[$p['path']])) $WP[$k][$i]['path'] = $RENAME[$p['path']];
+}
+$SEO['/philosophy/'] = $SEO['/経営方針-2/'];
 
 // トップ
 render('front-page.php', '/', 'hototo（ホトト）｜山梨の農業生産法人 ― ぶどう園・ほうとう・ものづくり', $desc_site, 'home', [],
@@ -69,7 +94,7 @@ foreach ($WP['pages'] as $p) {
         continue;
     }
     // 新しくデザインし直したページは専用テンプレートを使う
-    $custom = ['/アルバイト・正社員募集/' => 'page-recruit.php', '/研修生・インターン募集/' => 'page-intern.php', '/経営方針-2/' => 'page-policy.php', '/会社情報/' => 'page-company.php'];
+    $custom = ['/アルバイト・正社員募集/' => 'page-recruit.php', '/研修生・インターン募集/' => 'page-intern.php', '/philosophy/' => 'page-policy.php', '/会社情報/' => 'page-company.php'];
     if (isset($custom[$p['path']])) { [$t, $d, $ld] = $SEO[$p['path']]; render($custom[$p['path']], $p['path'], $t, $d, 'page', [], $ld, $p['path'] === '/研修生・インターン募集/' ? '/wp-content/uploads/2021/05/img_8328-768x1024.jpg' : ''); continue; }
     if (trim($p['content']) === '') continue;
     if ($p['path'] === '/お問い合わせ・アクセス/') {
@@ -121,7 +146,7 @@ $GLOBALS['LANG'] = 'ja';
 $faq = include "$THEME_DIR/inc/faq-data.php";
 $faq_ld = ['@type' => 'FAQPage', 'mainEntity' => []];
 foreach ($faq as $items) foreach ($items as [$q, $a]) $faq_ld['mainEntity'][] = ['@type' => 'Question', 'name' => $q, 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $a]];
-render('page-faq.php', '/faq/', 'よくある質問｜hototo（ホトト）採用・見学・講演について', '株式会社hototo（ホトト）によくある質問。未経験でも働けるか、給与と働き方、研修生の寮、独立、見学の料金と申し込み、会社・団体の見学、講演の依頼について。', 'page', [], [$faq_ld]);
+render('page-faq.php', '/faq/', 'よくある質問｜hototo（ホトト）採用・見学・講演について', '株式会社hototo（ホトト）によくある質問。未経験でも働けるか、給与と働き方、研修生の寮、独立、見学の料金と申し込み、会社・団体の見学、講演の依頼について。', 'page', [], [$faq_ld, seo_org()]);
 
 // 見つからないページ（GitHub Pages は 404.html を出す）
 render('page.php', '/404/', 'ページが見つかりません｜hototo（ホトト）', 'お探しのページは見つかりませんでした。', 'page',
@@ -134,6 +159,32 @@ $lab = file_get_contents("$root/lab/index.html");
 $ig = hototo_ig_urls();
 $igh = $ig ? '<section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 28px"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px"><div><div style="font-family: \'JetBrains Mono\', monospace; font-size: 13px; color: #ff8a3d; letter-spacing: 0.12em">FIELD FILM ／ 現場の様子</div><h2 style="margin: 8px 0 0; font-size: 32px; font-weight: 900">見に来る前に、少しだけ。</h2></div><a href="https://www.instagram.com/atsushi_mizukami_hototo/" target="_blank" rel="noopener" style="color: #b9b8b2; font-size: 14px">Instagram でもっと見る →</a></div><div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; align-items: start">' . str_replace('class="ig-cell"', 'style="background:#fff;border-radius:8px;overflow:hidden"', hototo_ig_embeds(array_slice($ig, 0, 3))) . '</div></section>' : '';
 file_put_contents("$root/lab/index.html", preg_replace('#<!-- IG:START -->.*?<!-- IG:END -->#s', '<!-- IG:START -->' . $igh . '<!-- IG:END -->', $lab));
+
+
+// 旧URLに転送ページを置き、サイト内のリンクを新URLに書き換える
+$ALLMOVE = $RENAME + $MOVED;
+foreach ($ALLMOVE as $old => $new) {
+    $to = SITE_REAL . $new;
+    $f = "$root/" . trim($old, '/') . '/index.html';
+    @mkdir(dirname($f), 0777, true);
+    file_put_contents($f, '<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>移動しました｜hototo</title>'
+      . '<meta name="robots" content="noindex"><link rel="canonical" href="' . htmlspecialchars($to) . '">'
+      . '<meta http-equiv="refresh" content="0; url=' . htmlspecialchars($to) . '"><script>location.replace(' . json_encode($to) . ')</script></head>'
+      . '<body><p>このページは移動しました。<a href="' . htmlspecialchars($to) . '">新しいページへ</a></p></body></html>');
+}
+$enc = fn($u) => implode('/', array_map('rawurlencode', explode('/', $u)));
+foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($root, FilesystemIterator::SKIP_DOTS)) as $f) {
+    $fn = (string)$f;
+    if (substr($fn, -5) !== '.html' || preg_match('#/(src|build|tools|data|\.git)/#', $fn)) continue;
+    $h = file_get_contents($fn); $o = $h;
+    if (strpos($h, 'http-equiv="refresh"') !== false) continue;
+    foreach ($ALLMOVE as $old => $new) foreach ([SITE_REAL . $old, $old] as $pre) {
+        $h = str_replace('href="' . $pre . '"', 'href="' . (strpos($pre, 'http') === 0 ? SITE_REAL : '') . $new . '"', $h);
+        $e = (strpos($pre, 'http') === 0 ? SITE_REAL : '') . $enc($old);
+        $h = str_ireplace('href="' . $e . '"', 'href="' . (strpos($pre, 'http') === 0 ? SITE_REAL : '') . $new . '"', $h);
+    }
+    if ($h !== $o) file_put_contents($fn, $h);
+}
 
 // サイトマップ（見学・再生ラボは手書きのページなので足す）
 $SITEMAP['/lab/'] = '0.9';

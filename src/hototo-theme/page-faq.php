@@ -21,7 +21,7 @@ $faq = include __DIR__ . '/inc/faq-data.php';
       <div class="fq-list">
         <?php foreach ( $items as $qa ) : ?>
         <details>
-          <summary><span class="q">Q</span><?php echo esc_html( $qa[0] ); ?><i aria-hidden="true"></i></summary>
+          <summary><span class="q">Q</span><h3 class="fq-q"><?php echo esc_html( $qa[0] ); ?></h3><i aria-hidden="true"></i></summary>
           <p><span class="a">A</span><?php echo esc_html( $qa[1] ); ?></p>
         </details>
         <?php endforeach; ?>

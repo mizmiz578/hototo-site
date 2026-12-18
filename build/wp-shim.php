@@ -23,7 +23,7 @@ function wp_body_open() {}
 function has_nav_menu($l) { return $l === 'primary'; }
 // ヘッダーのメニュー（旧サイトの WordPress のメニューと同じ並び）
 $GLOBALS['PRIMARY_MENU'] = [
-  ['TOP', '/', 'HOME'], ['事業内容・PJ', '/経営方針-2/', 'BUSINESS'], ['hototoについて', [
+  ['TOP', '/', 'HOME'], ['事業内容・PJ', '/philosophy/', 'BUSINESS'], ['hototoについて', [
     ['hototoについて', '/hototo/', '会社の考え方・動画・写真'],
     ['代表 水上篤', '/mizukami/', 'プロフィール・著書・講演'],
     ['掲載・出演', '/mizukami/#media', '雑誌・テレビ・ラジオ'],
