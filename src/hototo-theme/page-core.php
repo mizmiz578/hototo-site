@@ -4,7 +4,7 @@
  */
 get_header();
 $img  = home_url( '/wp-content/uploads' );
-$form = 'https://docs.google.com/forms/d/e/1FAIpQLSe-W__gsaexuEsI-TjDfUqh_u8_tYnDZMDk1u2SlwhgaJy3w/viewform';
+$form = 'https://docs.google.com/forms/d/1nLdKgxMptmf5UhhjtM19OegS3FLlu5DtBtmNE7w88tY/viewform';
 $roles = array(
 	array(
 		'id' => 'coo', 'en' => 'CHIEF OPERATING', 'name' => '事業統括マネージャー', 'sub' => 'COO候補',
