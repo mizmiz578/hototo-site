@@ -190,3 +190,20 @@ function onSubmit(e) {
     { name: FROM_NAME, replyTo: NOTIFY_TO }
   );
 }
+
+/**
+ * 外の人が開けるようにする（ログイン不要・回答受付中・公開）。
+ * Apps Script の画面で、この関数「fixAccess」を選んで「実行」を押すだけ。
+ * 実行ログに、各フォームの編集用URLも表示されます。
+ */
+function fixAccess() {
+  const files = DriveApp.searchFiles("mimeType = 'application/vnd.google-apps.form' and title contains 'hototo' and trashed = false");
+  while (files.hasNext()) {
+    const f = files.next();
+    const form = FormApp.openById(f.getId());
+    try { form.setRequireLogin(false); } catch (e) { Logger.log('ログイン設定は変更できませんでした: ' + e); }
+    form.setAcceptingResponses(true);
+    try { if (form.setPublished) form.setPublished(true); } catch (e) {}
+    Logger.log(f.getName() + '\n  編集: ' + form.getEditUrl() + '\n  回答: ' + form.getPublishedUrl());
+  }
+}
